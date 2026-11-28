@@ -2,6 +2,14 @@
  {
   "date": "2026-11-28",
   "observed": "2026-11-28",
+  "provider": "DreamHost",
+  "kind": "promo price change",
+  "summary": "VPS page now shows a Black Friday sale (“Ends Nov 30”): first 2 years at $3.99/mo (Stack 4), $6.99 (Stack 8), $11.99 (Stack 16), $23.99 (Stack 32); auto-renews at $10.99, $14.99, $23.49, $39.99/mo after 2 years. Page says the full term plus taxes is charged at checkout. The 3-month intro we logged on Nov 7 is no longer shown.",
+  "source": "https://www.dreamhost.com/hosting/vps/"
+ },
+ {
+  "date": "2026-11-28",
+  "observed": "2026-11-28",
   "provider": "RackNerd",
   "kind": "promo price change",
   "summary": "Black Friday VPS Deals page now lists 1 GB $15.98/yr (was $21.99 on Nov 7), 2.5 GB $27.98 (replaces the 2 GB at $35.99), 4 GB $47.98 (was $59.99; now 4 vCPU / 60 GB / 10 TB), 6 GB $74.98 (was $89.99), 8 GB $94.98 (was $119.99; now 6 vCPU / 140 GB). FAQ still says specials renew at the same rate.",
