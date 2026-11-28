@@ -1,6 +1,6 @@
 # VPSLedger
 
-> True monthly VPS cost (base + IPv4 + backups + overage), 41 plans, 35 verified, 15 providers, checked 2026-11-07.
+> True monthly VPS cost (base + IPv4 + backups + overage), 43 plans, 39 verified, 15 providers, checked 2026-11-28.
 
 ## Methodology
 Prices come only from each provider's own pricing page or official public API. Verified rows were hand-checked on the date shown. We never invent a price. EUR→USD uses ECB reference 1.1188 (2026-10-26). Details: https://vpsledger.pages.dev/methodology
@@ -44,6 +44,7 @@ Prices come only from each provider's own pricing page or official public API. V
 - [Hetzner VPS pricing](https://vpsledger.pages.dev/guides/hetzner-pricing)
 - [Kamatera VPS pricing](https://vpsledger.pages.dev/guides/kamatera-pricing)
 - [UpCloud VPS pricing](https://vpsledger.pages.dev/guides/upcloud-pricing)
+- [IONOS VPS pricing](https://vpsledger.pages.dev/guides/ionos-pricing)
 - [DreamHost VPS pricing](https://vpsledger.pages.dev/guides/dreamhost-pricing)
 - [Methodology](https://vpsledger.pages.dev/methodology)
 - [Data](https://vpsledger.pages.dev/data)
@@ -60,5 +61,5 @@ Prices come only from each provider's own pricing page or official public API. V
 - OVHcloud VPS-1: $5.35/mo (https://api.us.ovhcloud.com/v1/order/catalog/public/vps?ovhSubsidiary=US, 2026-10-31)
 - DigitalOcean Basic 1 GB: $6.00/mo (https://www.digitalocean.com/pricing/droplets, 2026-11-07)
 - UpCloud Premium 1 GB: $6.00/mo (https://upcloud.com/global/pricing/, 2026-10-31)
+- IONOS VPS S+: $6.00/mo (https://www.ionos.com/servers/vps, 2026-11-28)
 - Vultr vc2-1c-0.5gb: $8.50/mo (https://api.vultr.com/v2/plans?type=vc2, 2026-11-07)
-- DigitalOcean Basic 512 MiB: $9.00/mo (https://www.digitalocean.com/pricing/droplets, 2026-11-07)

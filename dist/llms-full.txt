@@ -1,6 +1,6 @@
 # VPSLedger — full ledger
 
-41 plans, 35 verified, 15 providers. Checked through 2026-11-07. FX: 1.1188 USD/EUR on 2026-10-26.
+43 plans, 39 verified, 15 providers. Checked through 2026-11-28. FX: 1.1188 USD/EUR on 2026-10-26.
 
 ## Providers
 ### DigitalOcean
@@ -473,42 +473,62 @@
 ### IONOS VPS S+
 - id: ionos-vps-s
 - specs: 1 vCPU / 2 GB / 60 GB disk / ? TB
-- price_mo: null USD
+- price_mo: 6 USD
 - promo_mo: none
-- status: unverified
-- availability: in_stock (checked 2026-11-07)
-- source: https://www.ionos.com/servers/vps (2026-11-07)
-- notes: Term/promo display ambiguous; regular price not read
+- status: verified
+- availability: in_stock (checked 2026-11-28)
+- source: https://www.ionos.com/servers/vps (2026-11-28)
+- notes: Listed as “Only $6/month · Cancel anytime.” 1 vCore / 2 GB / 60 GB NVMe. 30-day money-back. No 1-year term shown on the pricing card. Optional Cloud Backup from $0.065/GB/month. 1 Gbps with no overage fees stated.
 
 ### IONOS VPS M+
 - id: ionos-vps-m
 - specs: 2 vCPU / 4 GB / 120 GB disk / ? TB
-- price_mo: 5 USD
+- price_mo: 14 USD
 - promo_mo: none
-- status: unverified
-- availability: in_stock (checked 2026-11-07)
-- source: https://www.ionos.com/servers/vps (2026-11-07)
-- notes: $5/month shown with 1-year term; confirm
+- status: verified
+- availability: in_stock (checked 2026-11-28)
+- source: https://www.ionos.com/servers/vps (2026-11-28)
+- notes: Listed as “Only $14/month · Cancel anytime.” 2 vCores / 4 GB / 120 GB NVMe. 30-day money-back. The Nov 7 unverified row of $5/mo with a 1-year term is no longer shown on the pricing cards.
+
+### IONOS VPS L+
+- id: ionos-vps-l
+- specs: 4 vCPU / 8 GB / 240 GB disk / ? TB
+- price_mo: 25 USD
+- promo_mo: none
+- status: verified
+- availability: in_stock (checked 2026-11-28)
+- source: https://www.ionos.com/servers/vps (2026-11-28)
+- notes: Listed as “Only $25/month · Cancel anytime.” 4 vCores / 8 GB / 240 GB NVMe. 30-day money-back. Optional Cloud Backup from $0.065/GB/month. 1 Gbps with no overage fees stated.
+
+### IONOS VPS XL+
+- id: ionos-vps-xl
+- specs: 8 vCPU / 16 GB / 480 GB disk / ? TB
+- price_mo: 47 USD
+- promo_mo: none
+- status: verified
+- availability: in_stock (checked 2026-11-28)
+- source: https://www.ionos.com/servers/vps (2026-11-28)
+- notes: Listed as “Only $47/month · Cancel anytime.” 8 vCores / 16 GB / 480 GB NVMe. 30-day money-back. Optional Cloud Backup from $0.065/GB/month. 1 Gbps with no overage fees stated.
 
 ### DreamHost Stack 4
 - id: dreamhost-stack-4
 - specs: 2 vCPU / 4 GB / 75 GB disk / ? TB
-- price_mo: 15.99 USD
-- promo_mo: 8.99
+- price_mo: 10.99 USD
+- promo_mo: 3.99
 - status: verified
-- availability: in_stock (checked 2026-11-07)
-- source: https://www.dreamhost.com/hosting/vps/ (2026-11-07)
-- notes: Promo $8.99 first 3 months; renews $15.99
+- availability: in_stock (checked 2026-11-28)
+- source: https://www.dreamhost.com/hosting/vps/ (2026-11-28)
+- notes: Black Friday sale (page: “Ends Nov 30”): first 2 years at $3.99/mo, auto-renews at $10.99/mo after 2 years. “The full term plus taxes are charged at checkout” (24-month prepay). The Nov 7 3-month intro ($8.99 then $15.99) is no longer shown. 2 vCPU / 4 GB / 75 GB NVMe, unmetered bandwidth.
 
 ### DreamHost Stack 16
 - id: dreamhost-stack-16
 - specs: 4 vCPU / 16 GB / 250 GB disk / ? TB
-- price_mo: 34.99 USD
-- promo_mo: 22.99
+- price_mo: 23.49 USD
+- promo_mo: 11.99
 - status: verified
-- availability: in_stock (checked 2026-11-07)
-- source: https://www.dreamhost.com/hosting/vps/ (2026-11-07)
-- notes: Promo $22.99 first 3 months; renews $34.99
+- availability: in_stock (checked 2026-11-28)
+- source: https://www.dreamhost.com/hosting/vps/ (2026-11-28)
+- notes: Black Friday sale (page: “Ends Nov 30”): first 2 years at $11.99/mo, auto-renews at $23.49/mo after 2 years. “The full term plus taxes are charged at checkout” (24-month prepay). The Nov 7 3-month intro ($22.99 then $34.99) is no longer shown. 4 vCPU / 16 GB / 250 GB NVMe, unmetered bandwidth.
 
 ### Hetzner CCX13 (EU)
 - id: hetzner-ccx13
@@ -544,7 +564,7 @@
 - notes: Excl. VAT; Hetzner General Purpose page price labelled “Price incl. IPv4”: € 138.99 per month (€ 0.2227/hour), 8 dedicated AMD vCPU / 32 GB / 240 GB NVMe, 30 TB EU traffic. Orderable on Hetzner’s General Purpose page (no “not available” badge), checked 2026-11-07. June 15 2026 list: € 138.49 excl. IPv4 (was € 62.49 before June 15). Singapore € 174.99; US € 141.49.
 
 ## Data study: VPS price per GB RAM / per vCPU
-Across 35 verified VPS plans from 12 providers (checked through 2026-11-07), list price per GB of RAM ranges from $1.21/GB/mo (OVHcloud VPS-3) to $10.06/GB/mo (Hetzner CPX11 (US)) — 8.3× apart; the median is $5.59/GB. Hetzner CX23 and Hetzner CX33 would rank lower per GB but are sold out as of 2026-11-07, so they are left out of these figures. Per vCPU, OVHcloud VPS-3 is cheapest at $2.42/vCPU/mo vs a $8.00 median. Intro prices hide renewal jumps of up to +85% (Hostinger VPS KVM 1).
+Across 39 verified VPS plans from 13 providers (checked through 2026-11-28), list price per GB of RAM ranges from $1.21/GB/mo (OVHcloud VPS-3) to $10.06/GB/mo (Hetzner CPX11 (US)) — 8.3× apart; the median is $5.00/GB. Hetzner CX23 and Hetzner CX33 would rank lower per GB but are sold out as of 2026-11-07, so they are left out of these figures. Per vCPU, OVHcloud VPS-3 is cheapest at $2.42/vCPU/mo vs a $7.00 median. Intro prices hide renewal jumps of up to +175% (DreamHost Stack 4).
 - Page: https://vpsledger.pages.dev/study/vps-price-per-gb-ram
 - CSV: https://vpsledger.pages.dev/api/study-vps-price-per-gb.csv
 
@@ -574,9 +594,12 @@ Across 35 verified VPS plans from 12 providers (checked through 2026-11-07), lis
 - [Hetzner VPS pricing](https://vpsledger.pages.dev/guides/hetzner-pricing)
 - [Kamatera VPS pricing](https://vpsledger.pages.dev/guides/kamatera-pricing)
 - [UpCloud VPS pricing](https://vpsledger.pages.dev/guides/upcloud-pricing)
+- [IONOS VPS pricing](https://vpsledger.pages.dev/guides/ionos-pricing)
 - [DreamHost VPS pricing](https://vpsledger.pages.dev/guides/dreamhost-pricing)
 
 ## Changes
+- 2026-11-28 IONOS (correction): Ledger correction: VPS M+ was listed at $5/mo unverified (Nov 7, with a 1-year term note) and VPS S+ had no price. Re-read ionos.com/servers/vps on 2026-11-28: pricing cards show “Cancel anytime” at VPS S+ $6/mo (1 vCore / 2 GB / 60 GB NVMe), M+ $14/mo (2 vCores / 4 GB / 120 GB), L+ $25/mo (4 vCores / 8 GB / 240 GB), and XL+ $47/mo (8 vCores / 16 GB / 480 GB). No 1-year term is shown on those cards. S+ and M+ marked verified; L+ and XL+ rows added. [https://www.ionos.com/servers/vps]
+- 2026-11-28 DreamHost (correction): Ledger correction: Stack 4 and Stack 16 rows still had the Nov 7 3-month intros ($8.99 then $15.99; $22.99 then $34.99). Re-read dreamhost.com/hosting/vps/ on 2026-11-28: Black Friday sale (“Ends Nov 30”) lists first 2 years at $3.99/mo (Stack 4) and $11.99/mo (Stack 16), auto-renewing at $10.99 and $23.49 after 2 years. The page says “The full term plus taxes are charged at checkout.” The 3-month intro is no longer shown. [https://www.dreamhost.com/hosting/vps/]
 - 2026-11-28 DreamHost (promo price change): VPS page now shows a Black Friday sale (“Ends Nov 30”): first 2 years at $3.99/mo (Stack 4), $6.99 (Stack 8), $11.99 (Stack 16), $23.99 (Stack 32); auto-renews at $10.99, $14.99, $23.49, $39.99/mo after 2 years. Page says the full term plus taxes is charged at checkout. The 3-month intro we logged on Nov 7 is no longer shown. [https://www.dreamhost.com/hosting/vps/]
 - 2026-11-28 RackNerd (promo price change): Black Friday VPS Deals page now lists 1 GB $15.98/yr (was $21.99 on Nov 7), 2.5 GB $27.98 (replaces the 2 GB at $35.99), 4 GB $47.98 (was $59.99; now 4 vCPU / 60 GB / 10 TB), 6 GB $74.98 (was $89.99), 8 GB $94.98 (was $119.99; now 6 vCPU / 140 GB). FAQ still says specials renew at the same rate. [https://www.racknerd.com/specials/]
 - 2026-11-28 Devoster (promo status): Black Friday sale is live (Nov 20 – Dec 2, 2026 UTC, code BF2026); first-term discount only, renews at the regular plan price. [https://devoster.com/black-friday/]
@@ -681,8 +704,8 @@ Hetzner raised cloud prices twice in 2026: on Apr 1, 2026 for every server (EU C
 - Rescale EU CPX32 down to CPX22: €14.49 → €19.99/mo (+€5.50; €198.00 over 36 months)
 - Rescale US CPX11 up to CPX21: €6.49 → €32.49/mo (+€26.00; €936.00 over 36 months)
 - Rescale US CPX21 down to CPX11: €12.49 → €17.99/mo (+€5.50; €198.00 over 36 months)
-- 2 vCPU/4 GB all-in at 2 TB with backups: keep Hetzner CPX22 EU $11.40; keep Hetzner CPX21 US $16.77; new Hetzner CPX22 (EU) $26.84; new Hetzner CPX21 (US) $43.62; OVHcloud VPS-1 $5.35; DreamHost Stack 4 $15.99; UpCloud Starter 4 GB / 2 vCPU $16.80; Vultr vc2-2c-4gb $24.00; AWS Lightsail Linux 4 GB $24.00/mo
-- 4 vCPU/8 GB all-in at 2 TB with backups: keep Hetzner CPX32 EU $19.45; new Hetzner CPX32 (EU) $48.32; OVHcloud VPS-2 $10.00; OVHcloud VPS-3 $14.50; DreamHost Stack 16 $34.99/mo
+- 2 vCPU/4 GB all-in at 2 TB with backups: keep Hetzner CPX22 EU $11.40; keep Hetzner CPX21 US $16.77; new Hetzner CPX22 (EU) $26.84; new Hetzner CPX21 (US) $43.62; OVHcloud VPS-1 $5.35; DreamHost Stack 4 $10.99; IONOS VPS M+ $14.00; UpCloud Starter 4 GB / 2 vCPU $16.80; Vultr vc2-2c-4gb $24.00/mo
+- 4 vCPU/8 GB all-in at 2 TB with backups: keep Hetzner CPX32 EU $19.45; new Hetzner CPX32 (EU) $48.32; OVHcloud VPS-2 $10.00; OVHcloud VPS-3 $14.50; DreamHost Stack 16 $23.49; IONOS VPS L+ $25.00; IONOS VPS XL+ $47.00/mo
 
 ### Dedicated CCX
 - CCX13 (EU): pre-June €15.99, Jun 15 €42.99 excl. VAT/IPv4; today €43.49 incl. IPv4 (in_stock)
@@ -702,7 +725,7 @@ Hetzner raised cloud prices twice in 2026: on Apr 1, 2026 for every server (EU C
 - Q: Do I have to migrate?
   A: No. Hetzner: “Existing server contracts will keep their terms and conditions and remain active.” A server ordered before Jun 15, 2026 keeps its price (EU CPX22 €8.49/mo incl. IPv4) until you rescale it, restore it after deleting it, or move it to a project in another currency. Rebuilding it or moving it to a same-currency project does not change the price.
 - Q: Is Hetzner still the cheapest?
-  A: Not for new servers. For 2 vCPU / 4 GB at 2 TB egress with backups, a new CPX22 (EU) is $26.84/mo all-in and ranks #8 of 13 orderable plans we track; the cheapest is OVHcloud VPS-1 at $5.35. A pre-June CPX22 you keep is $11.40/mo on the same basis; 2 orderable plans are cheaper even than that (OVHcloud VPS-1 $5.35, OVHcloud VPS-2 $10.00), so weigh the saving against the work of migrating.
+  A: Not for new servers. For 2 vCPU / 4 GB at 2 TB egress with backups, a new CPX22 (EU) is $26.84/mo all-in and ranks #10 of 15 orderable plans we track; the cheapest is OVHcloud VPS-1 at $5.35. A pre-June CPX22 you keep is $11.40/mo on the same basis; 3 orderable plans are cheaper even than that (OVHcloud VPS-1 $5.35, OVHcloud VPS-2 $10.00, DreamHost Stack 4 $10.99), so weigh the saving against the work of migrating.
 - Q: Can I scale down to save money?
   A: No. Hetzner's billing FAQ lists “Rescaling (regardless of whether the server is scaled up or down)” as an action that moves a server to current pricing. Scaling a pre-June CPX32 (€14.49) down to CPX22 bills €19.99/mo, €5.50 more each month.
 - Q: What does a rescale cost me?
