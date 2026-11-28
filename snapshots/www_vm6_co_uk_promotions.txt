@@ -1,6 +1,5 @@
 # Source: https://www.vm6.co.uk/promotions
-# Read: 2026-11-07 05:15 ET (curl)
-# Note: Black Friday 2026 VM6 Networks promotions page. GBP list prices; USD in ledger via Frankfurter.
+# Read: 2026-11-28 15:30 ET (curl)
 
 Black Friday 2026: Up to 60% Off VPS & Web Hosting | VM6 Networks
 Skip to content
@@ -8,8 +7,6 @@ Looking Glass
 Service Status
 Client Login
 Register
-VM6
-Networks
 Home
 Web Hosting
 cPanel Hosting
@@ -41,10 +38,7 @@ Knowledgebase
 Service Status
 Report Abuse
 Contact Us
-0
 Deploy a VPS
-VM6
-Networks
 Home
 Web Hosting
 cPanel Hosting
@@ -102,7 +96,6 @@ VM6 NETWORKS
 BF·2026
 Up to
 60
-%
 off UK VPS & web hosting
 EPYC E4 · 4 GB · yearly
 £27
@@ -150,10 +143,10 @@ Save £72
 5 TB at 10 Gbps
 Norwich, UK · 1 IPv4
 Code
-BFVPS55
+Sorry Sold Out
 Copy
 Code
-BFVPS60
+Sorry Sold Out
 Copy
 Claim E4 deal
 Price locked:
@@ -182,10 +175,10 @@ Save £129.60
 8 TB at 10 Gbps
 Norwich, UK · 1 IPv4
 Code
-BFVPS55
+Sorry Sold Out
 Copy
 Code
-BFVPS60
+Sorry Sold Out
 Copy
 Claim E8 deal
 Price locked:
@@ -213,10 +206,10 @@ Save £244.80
 12 TB at 10 Gbps
 Norwich, UK · 1 IPv4
 Code
-BFVPS55
+Sorry Sold Out
 Copy
 Code
-BFVPS60
+Sorry Sold Out
 Copy
 Claim E16 deal
 Price locked:
@@ -300,7 +293,6 @@ renews at this price for as long as you keep it.
 14-day money-back guarantee
 still apply.
 Full web hosting details
-.
 How to claim
 Four steps to your Black Friday deal
 Pick a plan
@@ -377,8 +369,6 @@ Black Friday stock is limited
 Up to 60% off UK EPYC VPS and web hosting. Once the slots are gone, these prices are gone too.
 Grab a deal
 Ask a question
-VM6
-Networks
 Independent UK hosting. AMD Ryzen 9 and EPYC nodes in UK datacentres, built and supported by the engineers who run them.
 VM6 Networks Ltd · Company No. 16553775
 Registered in England & Wales
@@ -418,7 +408,6 @@ Cookies
 We use essential cookies to run the site, and analytics cookies to understand how it's used.
 Analytics stay off unless you accept.
 Privacy Policy
-·
 Cookie Policy
 Reject
 Accept

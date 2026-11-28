@@ -134,3 +134,5 @@ body.embed main,#embed-main{padding-top:12px}
 /* RT-20261031-90: multi-vendor BF table — long quotes wrap; cards never overflow at 390px */
 .tbl.bf-deals td.wrap,.tbl td.wrap{white-space:normal;min-width:180px}.tbl.bf-deals td.q{min-width:260px}
 @media(max-width:600px){.tbl.cards td>span{min-width:0;overflow-wrap:anywhere}.tbl.cards td.wrap,.tbl.cards td.q{min-width:0}}
+
+.bfbar{background:var(--surface);border-bottom:1px solid var(--line);font-size:.9rem}.bfbar .wrap{padding-top:8px;padding-bottom:8px}.bfbar a{text-decoration:none}.bfbar a:hover{text-decoration:underline}

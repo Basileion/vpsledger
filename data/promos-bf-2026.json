@@ -1,12 +1,12 @@
 {
- "checked": "2026-11-07",
+ "checked": "2026-11-28",
  "season": "Black Friday / Cyber Monday 2026",
  "sale_window": {
   "start": "2026-10-19",
   "end": "2026-12-14",
   "quote": "The Hostinger Black Friday sale runs from October 19 to December 14, 2026.",
   "source": "https://www.hostinger.com/black-friday",
-  "checked": "2026-11-07"
+  "checked": "2026-11-28"
  },
  "no_prepay_note": "Cheapest verified, in-stock plan per RAM tier in plans.json that bills monthly with no commitment (deal vendor excluded). OVHcloud re-read 2026-10-31 on the OVH US public catalog API: default monthly pricing, no commitment.",
  "deals": [
@@ -34,7 +34,7 @@
    "includes": "free weekly backups",
    "quote": "Today you pay $155.76 for 24 months. Renews at $11.99/mo for the same term.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -61,7 +61,7 @@
    "includes": "free weekly backups",
    "quote": "Today you pay $210.96 for 24 months. Renews at $14.99/mo for the same term.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -88,7 +88,7 @@
    "includes": "free weekly backups",
    "quote": "Today you pay $311.76 for 24 months. Renews at $28.99/mo for the same term.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -115,138 +115,8 @@
    "includes": "free weekly backups",
    "quote": "Today you pay $623.76 for 24 months. Renews at $49.99/mo for the same term.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
-  },
-  {
-   "provider_id": "racknerd",
-   "provider": "RackNerd",
-   "plan": "1 GB KVM VPS special",
-   "vcpu": 1,
-   "ram_gb": 1,
-   "disk_gb": 20,
-   "disk": "SSD",
-   "transfer_tb": 3,
-   "status": "special",
-   "label": "VPS special, live now (racknerd.com/BlackFriday redirects here; page does not say “Black Friday”)",
-   "sale_mo": 1.83,
-   "term_months": 12,
-   "pay_today": 21.99,
-   "renew_mo": 1.83,
-   "renew_months": 12,
-   "renew_total": 21.99,
-   "renews_same": "yes",
-   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you decide to keep the service.",
-   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
-   "includes": "1 IPv4, 1 Gbps port",
-   "quote": "1 GB KVM VPS $ 21.99 /year",
-   "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-07",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
-  },
-  {
-   "provider_id": "racknerd",
-   "provider": "RackNerd",
-   "plan": "2 GB KVM VPS special",
-   "vcpu": 2,
-   "ram_gb": 2,
-   "disk_gb": 35,
-   "disk": "SSD",
-   "transfer_tb": 5,
-   "status": "special",
-   "label": "VPS special, live now (racknerd.com/BlackFriday redirects here; page does not say “Black Friday”)",
-   "sale_mo": 3.0,
-   "term_months": 12,
-   "pay_today": 35.99,
-   "renew_mo": 3.0,
-   "renew_months": 12,
-   "renew_total": 35.99,
-   "renews_same": "yes",
-   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you decide to keep the service.",
-   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
-   "includes": "1 IPv4, 1 Gbps port",
-   "quote": "2 GB KVM VPS $ 35.99 /year",
-   "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-07",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
-  },
-  {
-   "provider_id": "racknerd",
-   "provider": "RackNerd",
-   "plan": "4 GB KVM VPS special",
-   "vcpu": 3,
-   "ram_gb": 4,
-   "disk_gb": 60,
-   "disk": "SSD",
-   "transfer_tb": 7,
-   "status": "special",
-   "label": "VPS special, live now (racknerd.com/BlackFriday redirects here; page does not say “Black Friday”)",
-   "sale_mo": 5.0,
-   "term_months": 12,
-   "pay_today": 59.99,
-   "renew_mo": 5.0,
-   "renew_months": 12,
-   "renew_total": 59.99,
-   "renews_same": "yes",
-   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you decide to keep the service.",
-   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
-   "includes": "1 IPv4, 1 Gbps port",
-   "quote": "4 GB KVM VPS $ 59.99 /year",
-   "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-07",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
-  },
-  {
-   "provider_id": "racknerd",
-   "provider": "RackNerd",
-   "plan": "6 GB KVM VPS special",
-   "vcpu": 6,
-   "ram_gb": 6,
-   "disk_gb": 100,
-   "disk": "SSD",
-   "transfer_tb": 12,
-   "status": "special",
-   "label": "VPS special, live now (racknerd.com/BlackFriday redirects here; page does not say “Black Friday”)",
-   "sale_mo": 7.5,
-   "term_months": 12,
-   "pay_today": 89.99,
-   "renew_mo": 7.5,
-   "renew_months": 12,
-   "renew_total": 89.99,
-   "renews_same": "yes",
-   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you decide to keep the service.",
-   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
-   "includes": "1 IPv4, 1 Gbps port",
-   "quote": "6 GB KVM VPS $ 89.99 /year",
-   "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-07",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
-  },
-  {
-   "provider_id": "racknerd",
-   "provider": "RackNerd",
-   "plan": "8 GB KVM VPS special",
-   "vcpu": 7,
-   "ram_gb": 8,
-   "disk_gb": 150,
-   "disk": "SSD",
-   "transfer_tb": 20,
-   "status": "special",
-   "label": "VPS special, live now (racknerd.com/BlackFriday redirects here; page does not say “Black Friday”)",
-   "sale_mo": 10.0,
-   "term_months": 12,
-   "pay_today": 119.99,
-   "renew_mo": 10.0,
-   "renew_months": 12,
-   "renew_total": 119.99,
-   "renews_same": "yes",
-   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you decide to keep the service.",
-   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
-   "includes": "1 IPv4, 1 Gbps port",
-   "quote": "8 GB KVM VPS $ 119.99 /year",
-   "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-07",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
   },
   {
    "provider_id": "scalahosting",
@@ -271,7 +141,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #1 2 cores / 4 GB / 50 GB $54.95/mo $22.46/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -297,7 +167,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #1 2 cores / 4 GB / 50 GB $54.95/mo $22.46/mo (59% off) $29.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -323,7 +193,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #2 4 cores / 8 GB / 100 GB $96.95/mo $33.71/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -349,7 +219,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #2 4 cores / 8 GB / 100 GB $96.95/mo $33.71/mo (65% off) $61.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -375,7 +245,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #3 8 cores / 16 GB / 150 GB $170.95/mo $52.46/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -401,7 +271,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #3 8 cores / 16 GB / 150 GB $170.95/mo $52.46/mo (69% off) $115.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -427,7 +297,7 @@
    "includes": "KVM, dedicated IP",
    "quote": "$17.49 first month",
    "source": "https://awakehost.com/black-friday/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/awakehost_com_black_friday_.txt"
   },
   {
@@ -453,7 +323,7 @@
    "includes": "KVM, dedicated IP",
    "quote": "$34.99 first month",
    "source": "https://awakehost.com/black-friday/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/awakehost_com_black_friday_.txt"
   },
   {
@@ -479,7 +349,7 @@
    "includes": "KVM, dedicated IP",
    "quote": "$69.99 first month",
    "source": "https://awakehost.com/black-friday/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/awakehost_com_black_friday_.txt"
   },
   {
@@ -505,86 +375,8 @@
    "includes": "KVM, dedicated IP",
    "quote": "$139.99 first month",
    "source": "https://awakehost.com/black-friday/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/awakehost_com_black_friday_.txt"
-  },
-  {
-   "provider_id": "bluehost",
-   "provider": "Bluehost",
-   "plan": "Self-Managed NVMe 4",
-   "vcpu": 2,
-   "ram_gb": 4,
-   "disk_gb": 100,
-   "disk": "NVMe",
-   "transfer_tb": null,
-   "status": "intro",
-   "label": "Intro price, not labelled Black Friday",
-   "sale_mo": 9.49,
-   "term_months": 24,
-   "pay_today": 227.76,
-   "renew_mo": 11.99,
-   "renew_months": 24,
-   "renew_total": 287.76,
-   "renews_same": "no",
-   "renew_quote": "Renews at $ 11.99 /mo",
-   "renew_assumption": "Page doesn’t state the renewal term; we assume the same 24 months billed up front (if billed monthly instead, 3-year cash is $371.64).",
-   "includes": "unmetered bandwidth",
-   "quote": "For 24 month term, Due Today: $ 227.76",
-   "source": "https://www.bluehost.com/vps-hosting",
-   "checked": "2026-11-07",
-   "snapshot": "snapshots/www_bluehost_com_vps_hosting.txt"
-  },
-  {
-   "provider_id": "bluehost",
-   "provider": "Bluehost",
-   "plan": "Self-Managed NVMe 8",
-   "vcpu": 4,
-   "ram_gb": 8,
-   "disk_gb": 200,
-   "disk": "NVMe",
-   "transfer_tb": null,
-   "status": "intro",
-   "label": "Intro price, not labelled Black Friday",
-   "sale_mo": 12.99,
-   "term_months": 24,
-   "pay_today": 311.76,
-   "renew_mo": 28.99,
-   "renew_months": 24,
-   "renew_total": 695.76,
-   "renews_same": "no",
-   "renew_quote": "Renews at $ 28.99 /mo",
-   "renew_assumption": "Page doesn’t state the renewal term; we assume the same 24 months billed up front (if billed monthly instead, 3-year cash is $659.64).",
-   "includes": "unmetered bandwidth",
-   "quote": "For 24 month term, Due Today: $ 311.76",
-   "source": "https://www.bluehost.com/vps-hosting",
-   "checked": "2026-11-07",
-   "snapshot": "snapshots/www_bluehost_com_vps_hosting.txt"
-  },
-  {
-   "provider_id": "bluehost",
-   "provider": "Bluehost",
-   "plan": "Self-Managed NVMe 16",
-   "vcpu": 8,
-   "ram_gb": 16,
-   "disk_gb": 450,
-   "disk": "NVMe",
-   "transfer_tb": null,
-   "status": "intro",
-   "label": "Intro price, not labelled Black Friday",
-   "sale_mo": 25.99,
-   "term_months": 24,
-   "pay_today": 623.76,
-   "renew_mo": 49.99,
-   "renew_months": 24,
-   "renew_total": 1199.76,
-   "renews_same": "no",
-   "renew_quote": "Renews at $ 49.99 /mo",
-   "renew_assumption": "Page doesn’t state the renewal term; we assume the same 24 months billed up front (if billed monthly instead, 3-year cash is $1,223.64).",
-   "includes": "unmetered bandwidth",
-   "quote": "For 24 month term, Due Today: $ 623.76",
-   "source": "https://www.bluehost.com/vps-hosting",
-   "checked": "2026-11-07",
-   "snapshot": "snapshots/www_bluehost_com_vps_hosting.txt"
   },
   {
    "provider_id": "devoster",
@@ -595,8 +387,8 @@
    "disk_gb": 75,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "upcoming",
-   "label": "Announced: runs Nov 20 – Dec 2, 2026 (UTC), code BF2026",
+   "status": "live",
+   "label": "Black Friday sale, live now: Nov 20 – Dec 2, 2026 (UTC), code BF2026",
    "sale_mo": 5.03,
    "term_months": 12,
    "pay_today": 60.4,
@@ -609,7 +401,7 @@
    "includes": "unlimited bandwidth, Utah USA",
    "quote": "$86.28 $60.40 first year",
    "source": "https://devoster.com/black-friday/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/devoster_com_black_friday_.txt"
   },
   {
@@ -621,8 +413,8 @@
    "disk_gb": 125,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "upcoming",
-   "label": "Announced: runs Nov 20 – Dec 2, 2026 (UTC), code BF2026",
+   "status": "live",
+   "label": "Black Friday sale, live now: Nov 20 – Dec 2, 2026 (UTC), code BF2026",
    "sale_mo": 8.81,
    "term_months": 12,
    "pay_today": 105.76,
@@ -635,7 +427,7 @@
    "includes": "unlimited bandwidth, Utah USA",
    "quote": "$151.08 $105.76 first year",
    "source": "https://devoster.com/black-friday/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/devoster_com_black_friday_.txt"
   },
   {
@@ -647,8 +439,8 @@
    "disk_gb": 175,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "upcoming",
-   "label": "Announced: runs Nov 20 – Dec 2, 2026 (UTC), code BF2026",
+   "status": "live",
+   "label": "Black Friday sale, live now: Nov 20 – Dec 2, 2026 (UTC), code BF2026",
    "sale_mo": 15.74,
    "term_months": 12,
    "pay_today": 188.92,
@@ -661,7 +453,7 @@
    "includes": "unlimited bandwidth, Utah USA",
    "quote": "$269.88 $188.92 first year",
    "source": "https://devoster.com/black-friday/",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/devoster_com_black_friday_.txt"
   },
   {
@@ -688,7 +480,7 @@
    "includes": "2 vCPU · AMD EPYC 7642 · 4 GB ECC DDR4 · 60 GB NVMe · 5 TB · Norwich UK · 1 IPv4; list £27/yr (was £60/yr); USD = GBP × Frankfurter 1.3385 on 2026-11-06 (https://api.frankfurter.dev/v1/latest?base=GBP&symbols=USD)",
    "quote": "£27 a year",
    "source": "https://www.vm6.co.uk/promotions",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
   },
   {
@@ -715,7 +507,7 @@
    "includes": "4 vCPU · AMD EPYC 7642 · 8 GB ECC DDR4 · 120 GB NVMe · 8 TB · Norwich UK · 1 IPv4; list £48.6/yr (was £108/yr); USD = GBP × Frankfurter 1.3385 on 2026-11-06 (https://api.frankfurter.dev/v1/latest?base=GBP&symbols=USD)",
    "quote": "£48.60 a year",
    "source": "https://www.vm6.co.uk/promotions",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
   },
   {
@@ -742,8 +534,138 @@
    "includes": "6 vCPU · AMD EPYC 7642 · 16 GB ECC DDR4 · 240 GB NVMe · 12 TB · Norwich UK · 1 IPv4; list £91.8/yr (was £204/yr); USD = GBP × Frankfurter 1.3385 on 2026-11-06 (https://api.frankfurter.dev/v1/latest?base=GBP&symbols=USD)",
    "quote": "£91.80 a year",
    "source": "https://www.vm6.co.uk/promotions",
-   "checked": "2026-11-07",
+   "checked": "2026-11-28",
    "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
+  },
+  {
+   "provider_id": "racknerd",
+   "provider": "RackNerd",
+   "plan": "1 GB KVM VPS special",
+   "vcpu": 1,
+   "ram_gb": 1,
+   "disk_gb": 20,
+   "disk": "SSD",
+   "transfer_tb": 3,
+   "status": "live",
+   "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
+   "sale_mo": 1.33,
+   "term_months": 12,
+   "pay_today": 15.98,
+   "renew_mo": 1.33,
+   "renew_months": 12,
+   "renew_total": 15.98,
+   "renews_same": "yes",
+   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you keep the service.",
+   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
+   "includes": "1 IPv4, 1 Gbps port",
+   "quote": "1 GB KVM VPS $ 15.98 /year",
+   "source": "https://www.racknerd.com/specials/",
+   "checked": "2026-11-28",
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+  },
+  {
+   "provider_id": "racknerd",
+   "provider": "RackNerd",
+   "plan": "2.5 GB KVM VPS special",
+   "vcpu": 2,
+   "ram_gb": 2.5,
+   "disk_gb": 30,
+   "disk": "SSD",
+   "transfer_tb": 6,
+   "status": "live",
+   "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
+   "sale_mo": 2.33,
+   "term_months": 12,
+   "pay_today": 27.98,
+   "renew_mo": 2.33,
+   "renew_months": 12,
+   "renew_total": 27.98,
+   "renews_same": "yes",
+   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you keep the service.",
+   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
+   "includes": "1 IPv4, 1 Gbps port",
+   "quote": "2.5 GB KVM VPS $ 27.98 /year",
+   "source": "https://www.racknerd.com/specials/",
+   "checked": "2026-11-28",
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+  },
+  {
+   "provider_id": "racknerd",
+   "provider": "RackNerd",
+   "plan": "4 GB KVM VPS special",
+   "vcpu": 4,
+   "ram_gb": 4,
+   "disk_gb": 60,
+   "disk": "SSD",
+   "transfer_tb": 10,
+   "status": "live",
+   "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
+   "sale_mo": 4.0,
+   "term_months": 12,
+   "pay_today": 47.98,
+   "renew_mo": 4.0,
+   "renew_months": 12,
+   "renew_total": 47.98,
+   "renews_same": "yes",
+   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you keep the service.",
+   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
+   "includes": "1 IPv4, 1 Gbps port",
+   "quote": "4 GB KVM VPS Most popular $ 47.98 /year",
+   "source": "https://www.racknerd.com/specials/",
+   "checked": "2026-11-28",
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+  },
+  {
+   "provider_id": "racknerd",
+   "provider": "RackNerd",
+   "plan": "6 GB KVM VPS special",
+   "vcpu": 6,
+   "ram_gb": 6,
+   "disk_gb": 85,
+   "disk": "SSD",
+   "transfer_tb": 15,
+   "status": "live",
+   "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
+   "sale_mo": 6.25,
+   "term_months": 12,
+   "pay_today": 74.98,
+   "renew_mo": 6.25,
+   "renew_months": 12,
+   "renew_total": 74.98,
+   "renews_same": "yes",
+   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you keep the service.",
+   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
+   "includes": "1 IPv4, 1 Gbps port",
+   "quote": "6 GB KVM VPS $ 74.98 /year",
+   "source": "https://www.racknerd.com/specials/",
+   "checked": "2026-11-28",
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+  },
+  {
+   "provider_id": "racknerd",
+   "provider": "RackNerd",
+   "plan": "8 GB KVM VPS special",
+   "vcpu": 6,
+   "ram_gb": 8,
+   "disk_gb": 140,
+   "disk": "SSD",
+   "transfer_tb": 20,
+   "status": "live",
+   "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
+   "sale_mo": 7.92,
+   "term_months": 12,
+   "pay_today": 94.98,
+   "renew_mo": 7.92,
+   "renew_months": 12,
+   "renew_total": 94.98,
+   "renews_same": "yes",
+   "renew_quote": "Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you keep the service.",
+   "renew_assumption": "Renews every 12 months at the same annual price (vendor FAQ).",
+   "includes": "1 IPv4, 1 Gbps port",
+   "quote": "8 GB KVM VPS $ 94.98 /year",
+   "source": "https://www.racknerd.com/specials/",
+   "checked": "2026-11-28",
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
   }
  ],
  "alternatives": {
@@ -835,10 +757,6 @@
    "url": "https://www.hetzner.com/cloud/"
   },
   {
-   "provider": "OVHcloud",
-   "url": "https://www.ovhcloud.com/en/vps/"
-  },
-  {
    "provider": "DreamHost",
    "url": "https://www.dreamhost.com/hosting/vps/"
   },
@@ -847,20 +765,12 @@
    "url": "https://www.ionos.com/servers/vps"
   },
   {
-   "provider": "Contabo",
-   "url": "https://contabo.com/en/vps/"
-  },
-  {
    "provider": "GreenCloud",
    "url": "https://greencloudvps.com/"
   },
   {
    "provider": "ColoCrossing",
    "url": "https://www.colocrossing.com/"
-  },
-  {
-   "provider": "Servarica",
-   "url": "https://servarica.com/"
   },
   {
    "provider": "Onidel",
@@ -895,21 +805,21 @@
    "provider": "netcup",
    "status": "announced, no prices yet",
    "url": "https://www.netcup.com/en/deals/black-friday",
-   "note": "Page says “Black Friday 2026 · Stay tuned”; its FAQ describes a Black Week (Nov 24–28) and says “the price of the promotion is permanently valid” (same price at renewal, except general price increases under its terms). No VPS deal or price shown yet.",
+   "note": "Page says “Black Friday 2026 · Stay tuned”; its FAQ describes a Black Week (Nov 24–28) and says “the price of the promotion is permanently valid” (same price at renewal, except general price increases under its terms). No VPS deal or price shown yet. Re-read 2026-11-28: page still says “Stay tuned”; no VPS price shown.",
    "renews_same": "yes"
   },
   {
    "provider": "Contabo",
-   "status": "Black Friday page live, no Black Friday price yet",
+   "status": "Black Friday product listed: Cloud VPS Plus 2, renewal price not stated",
    "url": "https://contabo.com/en-us/black-friday/",
-   "note": "Shows regular VPS prices and a newsletter reminder; no discounted Black Friday VPS price.",
+   "note": "Its Black Friday page (read 2026-11-28) lists Cloud VPS Plus 2 (2 AMD EPYC vCPU / 4 GB RAM / 75 GB NVMe) at €9.00/mo for the first 24 months including taxes, marked “this weekend only”. The page does not state the price after the first term, so it is not in the table.",
    "renews_same": "unknown"
   },
   {
    "provider": "Devoster",
-   "status": "announced with prices (rows above)",
+   "status": "live, rows above",
    "url": "https://devoster.com/black-friday/",
-   "note": "Prices apply from Nov 20, 2026; not orderable at these prices today.",
+   "note": "Page says “Live now”; runs Nov 20 – Dec 2, 2026 (UTC) with code BF2026.",
    "renews_same": "no"
   },
   {
@@ -935,20 +845,51 @@
   },
   {
    "provider": "YouStable",
-   "status": "not verified",
+   "status": "live, INR prices, not listed",
    "url": "https://www.youstable.com/",
-   "note": "Third-party sites say a sale lands Nov 27; nothing on youstable.com on Oct 31.",
+   "note": "Its page shows “Black Friday · Extra 10% OFF · BFCM10” with prices in Indian rupees (₹) on 2026-11-28; not converted or listed.",
+   "renews_same": "unknown"
+  },
+  {
+   "provider": "Bluehost",
+   "status": "not re-verified on 2026-11-28 (bot check blocked our page read)",
+   "url": "https://www.bluehost.com/vps-hosting",
+   "note": "On 2026-11-07 its VPS page showed intro prices from $9.49/mo (Self-Managed NVMe 4, 24-month term, $227.76 due today) renewing at $11.99/mo. Its page returned a bot-verification challenge on 2026-11-28, so those rows are removed until they can be read again. Not labelled Black Friday.",
+   "renews_same": "no"
+  },
+  {
+   "provider": "Servarica",
+   "status": "Black Friday prices on a page with conflicting banners; not in the table",
+   "url": "https://servarica.com/black-friday/",
+   "note": "Its Black Friday page (read 2026-11-28) says “every Black Friday price is recurring, not a first-month discount” and lists 45 plans, e.g. V2 Shared Slim Slice 4 (4 shared vCPU, 4 GB, 120 GB NVMe) at $6/mo or $66/yr. The same page shows banners that disagree (“opens tonight”, “has ended”, “Ends Sat, Dec 26”), and its CPU is shared, so we list no row until the dates are clear.",
+   "renews_same": "yes"
+  },
+  {
+   "provider": "OVHcloud",
+   "status": "Black Friday page: free VPS backup months, no VPS price cut",
+   "url": "https://www.ovhcloud.com/en/black-friday/",
+   "note": "Its Black Friday page (read 2026-11-28) offers backup options free for up to 3 months on any VPS order. It shows no discounted VPS price, so the OVHcloud VPS-1 monthly price used in the table is unchanged.",
    "renews_same": "unknown"
   }
  ],
  "rechecks": [
   {
-   "date": "2026-11-27",
-   "label": "Black Friday"
-  },
-  {
    "date": "2026-11-30",
    "label": "Cyber Monday"
+  },
+  {
+   "date": "2026-12-02",
+   "label": "Devoster sale end"
   }
- ]
+ ],
+ "changed_since": {
+  "date": "2026-11-07",
+  "items": [
+   "RackNerd now headlines these as “Black Friday VPS Deals” with different plans and prices: 1 GB $21.99 → $15.98/yr, 4 GB $59.99 → $47.98/yr (now 4 vCPU, 60 GB, 10 TB), 6 GB $89.99 → $74.98/yr, 8 GB $119.99 → $94.98/yr (now 6 vCPU, 140 GB). The 2 GB plan ($35.99) is now a 2.5 GB plan at $27.98/yr. Renewal wording unchanged.",
+   "Devoster’s sale is now live (it was announced on Nov 7): Nov 20 – Dec 2, 2026 (UTC), code BF2026.",
+   "Contabo added a Black Friday product (Cloud VPS Plus 2, €9.00/mo for the first 24 months, “this weekend only”). It does not state the price after that term, so it is under Watching, not in the table.",
+   "Bluehost rows removed: its page now shows a bot-verification screen to our checker, so we can’t re-read it.",
+   "Hostinger, ScalaHosting, AwakeHost and VM6 prices and renewal quotes were re-read and are unchanged."
+  ]
+ }
 }
