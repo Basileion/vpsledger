@@ -3,16 +3,17 @@
 // RT-20261031-91: 3-year cash = prepay + same-term renewals as each vendor states them (assumptions printed per row); no unstated renewal term is invented.
 // RT-20261031-92: tables carry data-label so <600px renders them as stacked labelled cards (.tbl.cards in style.css).
 // RT-20261031-90: multi-vendor deals (Hostinger, RackNerd, ScalaHosting, AwakeHost, Bluehost; Devoster announced) with a "Renews at same price?" answer + vendor quote per row.
-// Deal-row guard (dealGuard below, run on every build): every row needs an https source, checked == B.checked, a snapshot file under snapshots/ that contains its price + renewal quotes, renews_same in {yes,no,unknown}. VPSL_NEGTEST_BFROW=1 breaks one row to prove it fails.
+// Deal-row guard (dealGuard below, run on every build): every row needs an https source, checked == B.checked (sold_out rows may have a later check date), a snapshot file under snapshots/ that contains its price + renewal quotes, renews_same in {yes,no,unknown}. VPSL_NEGTEST_BFROW=1 breaks one row to prove it fails.
 // Price-parity guard (build.mjs) checks every data-bf-lowest claim equals the min of its tier/period cells (data-bf). VPSL_NEGTEST_BF=1 reproduces the old cherry-pick to prove the guard fails.
 import fs from 'node:fs';
 export function dealGuard(B,root){const bad=[];const ns=s=>String(s||'').replace(/\s+/g,'');
  if(!/^\d{4}-\d{2}-\d{2}$/.test(B.checked||''))bad.push('promos-bf-2026.json: checked date missing');
  B.deals.forEach((d,i)=>{const id=`deal #${i} ${d.provider} ${d.plan}`;
   if(!/^https:\/\/[^\s]+$/.test(d.source||''))bad.push(`${id}: no https source URL`);
-  if(d.checked!==B.checked)bad.push(`${id}: checked ${d.checked} != ${B.checked}`);
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(d.checked||''))bad.push(`${id}: checked date missing`);
+  if(d.checked!==B.checked && d.status!=='sold_out')bad.push(`${id}: checked ${d.checked} != ${B.checked}`);
   if(!['yes','no','unknown'].includes(d.renews_same))bad.push(`${id}: renews_same "${d.renews_same}" not in {yes,no,unknown}`);
-  if(!['live','special','intro','upcoming'].includes(d.status))bad.push(`${id}: status "${d.status}"`);
+  if(!['live','special','intro','upcoming','sold_out'].includes(d.status))bad.push(`${id}: status "${d.status}"`);
   for(const k of ['sale_mo','term_months','pay_today','renew_mo','renew_months','renew_total','ram_gb'])if(!(typeof d[k]==='number'&&d[k]>0))bad.push(`${id}: ${k} missing`);
   const sp=d.snapshot&&root+'/'+d.snapshot;
   if(!d.snapshot||!/^snapshots\/[A-Za-z0-9_]+\.txt$/.test(d.snapshot)||!fs.existsSync(sp))bad.push(`${id}: snapshot file missing (${d.snapshot||'none'})`);
@@ -38,8 +39,8 @@ const altCost=(a,n)=>a.mo*n;
 const SAME={yes:'Yes',no:'No',unknown:'Unknown'};
 const termTxt=d=>d.term_months===1?'monthly':`${d.term_months} mo`;
 const all=B.deals.map(d=>{const c=[12,24,36].map(n=>dealCash(d,n));return {d,c,cov3:dealCovers(d,36),jump:Math.round((d.renew_mo/d.sale_mo-1)*100),name:`${d.provider} ${d.plan}`}});
-const ORD={live:0,special:0,intro:1,upcoming:2},RS={yes:0,unknown:1,no:2},PO={hostinger:0};all.sort((a,b)=>ORD[a.d.status]-ORD[b.d.status]||RS[a.d.renews_same]-RS[b.d.renews_same]||(PO[a.d.provider_id]??1)-(PO[b.d.provider_id]??1)||a.d.provider.localeCompare(b.d.provider)||a.d.ram_gb-b.d.ram_gb||a.d.term_months-b.d.term_months);
-const buyable=all.filter(x=>x.d.status!=='upcoming'),upcoming=all.filter(x=>x.d.status==='upcoming');
+const ORD={live:0,special:0,intro:1,upcoming:2,sold_out:3},RS={yes:0,unknown:1,no:2},PO={hostinger:0};all.sort((a,b)=>ORD[a.d.status]-ORD[b.d.status]||RS[a.d.renews_same]-RS[b.d.renews_same]||(PO[a.d.provider_id]??1)-(PO[b.d.provider_id]??1)||a.d.provider.localeCompare(b.d.provider)||a.d.ram_gb-b.d.ram_gb||a.d.term_months-b.d.term_months);
+const buyable=all.filter(x=>x.d.status!=='upcoming'&&x.d.status!=='sold_out'),upcoming=all.filter(x=>x.d.status==='upcoming'),soldOut=all.filter(x=>x.d.status==='sold_out');
 const vendorsOf=xs=>[...new Set(xs.map(x=>x.d.provider))];
 const H=B.deals.filter(d=>d.provider_id==='hostinger');
 const dealIds=new Set(B.deals.map(d=>d.provider_id));
@@ -74,12 +75,12 @@ const faq=[
  ['When was this checked?',`${B.checked}. Each row links the vendor page we read and we keep a text snapshot of it. We re-check every vendor on ${recheck}. Sales change daily; re-check the vendor page before you pay.`]
 ];
 const L=(label,inner,attrs='',cls='')=>`<td${cls?` class="${cls}"`:''} data-label="${label}"${attrs}><span>${inner}</span></td>`;
-const stLabel={live:'Live · Black Friday',special:'Live · special',intro:'Live · intro price',upcoming:'Announced'};
+const stLabel={live:'Live · Black Friday',special:'Live · special',intro:'Live · intro price',upcoming:'Announced',sold_out:'Sold out'};
 const dealRow=x=>{const d=x.d;return `<tr data-deal="${esc(d.provider_id)}" data-deal-src="${esc(d.source)}" data-deal-checked="${d.checked}" data-deal-snap="${esc(d.snapshot)}" data-deal-renew="${d.renews_same}">${L('Plan',`<b>${esc(d.provider)} ${esc(d.plan)}</b>`)}${L('Same price at renewal?',`<b>${SAME[d.renews_same]}</b> <span class="note">“${esc(d.renew_quote)}”</span>`,'','wrap q')}${L('Term',termTxt(d))}${L('Sale price',`${m$(d.sale_mo)}/mo`,'','n')}${L('Pay today',m$(d.pay_today),'','n')}${L('Renews at',`${m$(d.renew_mo)}/mo${x.jump>0?` <span class="note">+${x.jump}%</span>`:''}`,'','n')}${L('3 years (cash)',`${m$(x.c[2])} <span class="note">covers ${x.cov3} mo</span>`,'','n')}${L('1 year',m$(x.c[0]),'','n')}${L('2 years',m$(x.c[1]),'','n')}${L('Status',`${stLabel[d.status]}<br><span class="note">${esc(d.label)}</span>`,'','wrap')}${L('Assumption',esc(d.renew_assumption),'','wrap note')}${L('Specs',`${d.vcpu} vCPU · ${d.ram_gb} GB · ${d.disk_gb} GB ${d.disk}`)}${L('Source',`<a href="${d.source}" rel="noopener">vendor page</a> · ${d.checked}`,'','src')}</tr>`};
 const dealHead=`<thead><tr><th>Plan</th><th>Same price at renewal?</th><th>Term</th><th class="n">Sale price</th><th class="n">Pay today</th><th class="n">Renews at</th><th class="n">3 years (cash)</th><th class="n">1 year</th><th class="n">2 years</th><th>Status</th><th>Assumption</th><th>Specs</th><th>Source</th></tr></thead>`;
 page({file,og:'changes',title:`Black Friday VPS deals 2026: renewal prices from ${liveV.length} vendors (checked ${B.checked}) | ${NAME}`,desc:`Black Friday VPS deals 2026 from ${liveV.join(', ')}${upcoming.length?` (+${vendorsOf(upcoming).join(', ')} announced)`:''}: sale price, term, renewal price, “renews at the same price?” with the vendor's own words, and 1/2/3-year cash vs no-prepay plans. Checked ${B.checked}.`,ld:[
  ORG,crumbLd([{label:'Home',href:'/'},{label:'Guides',href:'/guides/'},{label:'Black Friday VPS 2026',href:'/guides/black-friday-vps-deals-2026'}]),
- {'@context':'https://schema.org','@type':'Article',headline:'Black Friday VPS deals 2026: what you pay after the promo',datePublished:'2026-10-31',dateModified:B.checked,author:{'@id':SITE+'/#org'},publisher:{'@id':SITE+'/#org'},mainEntityOfPage:url,citation:[...new Set([...B.deals.map(d=>d.source),...(SW?[SW.source]:[]),...rows.flatMap(r=>r.alts.map(a=>a.source))])]},
+ {'@context':'https://schema.org','@type':'Article',headline:'Black Friday VPS deals 2026: what you pay after the promo',datePublished:'2026-10-31',dateModified:[B.checked,...B.deals.map(d=>d.checked)].sort().at(-1),author:{'@id':SITE+'/#org'},publisher:{'@id':SITE+'/#org'},mainEntityOfPage:url,citation:[...new Set([...B.deals.map(d=>d.source),...(SW?[SW.source]:[]),...rows.flatMap(r=>r.alts.map(a=>a.source))])]},
  {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}
 ],body:`
 ${crumbs([{href:'/',label:'Home'},{href:'/guides/',label:'Guides'},{href:'/guides/black-friday-vps-deals-2026',label:'Black Friday VPS 2026'}])}
@@ -87,7 +88,7 @@ ${crumbs([{href:'/',label:'Home'},{href:'/guides/',label:'Guides'},{href:'/guide
 <p class="lede"><b>Answer:</b> ${esc(answer)}</p></section>
 ${mailBox('gbft','Get newly verified Black Friday VPS prices, with renewal math, in your inbox.','Send me the weekly ledger')}
 <div class="panel"><div class="eyebrow">Key stats</div><ul style="margin:10px 0 0;padding-left:18px">
-<li><b>Vendors with a price verified on their own page:</b> ${liveV.length} (${liveV.join(', ')}), ${buyable.length} plans${upcoming.length?`; plus ${vendorsOf(upcoming).join(', ')} announced (${upcoming.length} plans, starts later)`:''}</li>
+<li><b>Vendors with a price verified on their own page:</b> ${liveV.length} (${liveV.join(', ')}), ${buyable.length} plans${soldOut.length?`; plus ${vendorsOf(soldOut).join(', ')} sold out (${soldOut.length} plans, not counted as still selling)`:''}${upcoming.length?`; plus ${vendorsOf(upcoming).join(', ')} announced (${upcoming.length} plans, starts later)`:''}</li>
 <li><b>Renews at the same price:</b> ${sameYes.length?sameYes.join(', '):'none'} · <b>renews higher:</b> ${sameNo.join(', ')}</li>
 ${SW?`<li><b>Hostinger sale window:</b> ${saleTxt} (<a href="${SW.source}" rel="noopener">Hostinger’s Black Friday page</a>, read ${SW.checked})</li>`:''}
 <li><b>Hostinger renewal jump:</b> +${Math.min(...rows.map(r=>r.jump))}% to +${big.jump}%, billed for the same 24-month term</li>
@@ -98,12 +99,13 @@ ${B.changed_since?`<div class="panel" data-bf-changed="1"><div class="eyebrow">W
 <p class="micro" style="margin:12px 0 0" data-cta="bf-pro-inline">Buying a deal with an intro price? <a href="/pro?from=bf-guide">Get an alert if a plan you watch changes its renewal price →</a> <span class="note">(Pro, weekly check)</span></p>
 <h2>Lowest cash cost per RAM tier</h2>
 <ul class="bf-lowest">${lowestLines.map(({r,txt})=>`<li data-bf-lowest="${r.d.ram_gb}|0|${r.best[0].toFixed(2)}" data-bf-lowest2="${r.d.ram_gb}|1|${r.best[1].toFixed(2)}" data-bf-lowest3="${r.d.ram_gb}|2|${r.best[2].toFixed(2)}">${esc(txt)}</li>`).join('')}</ul>
-<p class="note">Across every row in the per-RAM table below: each live deal with that RAM, plus the cheapest verified, in-stock, no-prepay plan in our ledger. Announced deals that start later (${vendorsOf(upcoming).join(', ')||'none'}) are not counted.</p>
+<p class="note">Across every row in the per-RAM table below: each live deal with that RAM, plus the cheapest verified, in-stock, no-prepay plan in our ledger. Announced deals that start later (${vendorsOf(upcoming).join(', ')||'none'}) are not counted.${soldOut.length?` Sold-out deals (${vendorsOf(soldOut).join(', ')}) are listed but not counted as lowest cash cost or as still selling.`:''}</p>
 <h2>Every verified deal: does it renew at the same price?</h2>
 <p class="mut">USD, before tax. “Pay today” is the first term, billed up front. “1/2/3 years” is cash out of pocket if you keep the server that long, including each renewal billed up front for its renewal term (the “Assumption” column says how each vendor renews). Leaving early after a prepay still costs the full prepay (money-back windows aside). “Same price at renewal?” quotes the vendor’s own page.</p>
 <div class="tbl cards bf-deals"><table>${dealHead}<tbody>
 ${buyable.map(dealRow).join('')}
 </tbody></table></div>
+${soldOut.length?`<h3 class="h3" style="margin-top:20px">Sold out</h3><p class="mut">These sale prices were verified on the vendor’s page, but the promo codes read “Sorry Sold Out” on the check date. They stay in the table for history and are not counted as lowest cash cost or as still selling.</p><div class="tbl cards bf-deals"><table>${dealHead}<tbody>${soldOut.map(dealRow).join('')}</tbody></table></div>`:''}
 ${upcoming.length?`<h3 class="h3" style="margin-top:20px">Announced, not live yet</h3><p class="mut">Prices the vendor already publishes for a sale that starts later. You can’t buy at these prices today.</p><div class="tbl cards bf-deals"><table>${dealHead}<tbody>${upcoming.map(dealRow).join('')}</tbody></table></div>`:''}
 <p class="note">Hostinger quote: “${esc(H[0].quote)}” Per month of service over 48 months: ${rows.map(r=>`${r.d.plan} ${m$(r.c3/r.cov3)}`).join(', ')}. Hostinger shows crossed-out prices (${rows.map(r=>`${r.d.plan} ${m$(r.d.strike_mo)}`).join(', ')}); we don’t use them as a baseline. RackNerd’s /BlackFriday address redirects to its “VPS specials” page, which now heads the VPS prices “Black Friday VPS Deals”; the page shows no end date. ScalaHosting’s sale covers managed cloud only. Devoster’s and AwakeHost’s codes take the discount off the first term only.</p>
 <h2>Same RAM, every option: 1, 2 and 3 years</h2>

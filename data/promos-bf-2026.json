@@ -465,8 +465,8 @@
    "disk_gb": 60,
    "disk": "NVMe",
    "transfer_tb": 5,
-   "status": "live",
-   "label": "Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
+   "status": "sold_out",
+   "label": "Sold out as of 2026-11-29 (every code on the vendor page read “Sorry Sold Out”). Was Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
    "sale_mo": 3.01,
    "strike_mo": 6.69,
    "term_months": 12,
@@ -480,7 +480,7 @@
    "includes": "2 vCPU · AMD EPYC 7642 · 4 GB ECC DDR4 · 60 GB NVMe · 5 TB · Norwich UK · 1 IPv4; list £27/yr (was £60/yr); USD = GBP × Frankfurter 1.3385 on 2026-11-06 (https://api.frankfurter.dev/v1/latest?base=GBP&symbols=USD)",
    "quote": "£27 a year",
    "source": "https://www.vm6.co.uk/promotions",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
   },
   {
@@ -492,8 +492,8 @@
    "disk_gb": 120,
    "disk": "NVMe",
    "transfer_tb": 8,
-   "status": "live",
-   "label": "Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
+   "status": "sold_out",
+   "label": "Sold out as of 2026-11-29 (every code on the vendor page read “Sorry Sold Out”). Was Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
    "sale_mo": 5.42,
    "strike_mo": 12.05,
    "term_months": 12,
@@ -507,7 +507,7 @@
    "includes": "4 vCPU · AMD EPYC 7642 · 8 GB ECC DDR4 · 120 GB NVMe · 8 TB · Norwich UK · 1 IPv4; list £48.6/yr (was £108/yr); USD = GBP × Frankfurter 1.3385 on 2026-11-06 (https://api.frankfurter.dev/v1/latest?base=GBP&symbols=USD)",
    "quote": "£48.60 a year",
    "source": "https://www.vm6.co.uk/promotions",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
   },
   {
@@ -519,8 +519,8 @@
    "disk_gb": 240,
    "disk": "NVMe",
    "transfer_tb": 12,
-   "status": "live",
-   "label": "Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
+   "status": "sold_out",
+   "label": "Sold out as of 2026-11-29 (every code on the vendor page read “Sorry Sold Out”). Was Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
    "sale_mo": 10.24,
    "strike_mo": 22.75,
    "term_months": 12,
@@ -534,7 +534,7 @@
    "includes": "6 vCPU · AMD EPYC 7642 · 16 GB ECC DDR4 · 240 GB NVMe · 12 TB · Norwich UK · 1 IPv4; list £91.8/yr (was £204/yr); USD = GBP × Frankfurter 1.3385 on 2026-11-06 (https://api.frankfurter.dev/v1/latest?base=GBP&symbols=USD)",
    "quote": "£91.80 a year",
    "source": "https://www.vm6.co.uk/promotions",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
   },
   {
@@ -985,6 +985,7 @@
  "changed_since": {
   "date": "2026-11-07",
   "items": [
+   "Nov 29: Every VM6 promo code on the vendor page (E4, E8 and E16, annual and biennial) read “Sorry Sold Out”. The historical sale and renewal prices stay in the table, labeled sold out, and are no longer counted as lowest cash cost or as still selling. Of the 7 vendors in this guide, only RackNerd is still selling a price that does not expire.",
    "RackNerd now headlines these as “Black Friday VPS Deals” with different plans and prices: 1 GB $21.99 → $15.98/yr, 4 GB $59.99 → $47.98/yr (now 4 vCPU, 60 GB, 10 TB), 6 GB $89.99 → $74.98/yr, 8 GB $119.99 → $94.98/yr (now 6 vCPU, 140 GB). The 2 GB plan ($35.99) is now a 2.5 GB plan at $27.98/yr. Renewal wording unchanged.",
    "DreamHost added: its VPS page now shows a Black Friday sale (ends Nov 30): first 2 years at $3.99/mo for Stack 4 (2 vCPU / 4 GB), auto-renewing at $10.99/mo after 2 years; Stack 8, 16 and 32 are listed too. The full 24-month term is charged at checkout. Our ledger rows for DreamHost Stack 4 and 16 (3-month intro $8.99 and $22.99, read Nov 7) were not re-read; the page no longer shows that intro.",
    "Devoster’s sale is now live (it was announced on Nov 7): Nov 20 – Dec 2, 2026 (UTC), code BF2026.",
