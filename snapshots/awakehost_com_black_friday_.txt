@@ -1,292 +1,168 @@
 # Source: https://awakehost.com/black-friday/
-# Read: 2026-11-28 15:30 ET (curl)
+# Read: 2026-11-29 16:35 ET (curl)
 
-Black Friday Hosting Deals 2026: VPS & Shared | AwakeHost
-Skip to content
-Limited Time Offer! Get up to 50% off VPS and Shared Hosting. Deploy in minutes.
-View offer
-Domains
-Web Hosting
-VPS Hosting
-Build closer to your audience.
+Black Friday Hosting Deals 2026: VPS & Shared | AwakeHost Skip to content Limited Time Offer! Get up to 50% off VPS and Shared Hosting. Deploy in minutes.
+View offer ↗
+Domains Web Hosting VPS Hosting Build closer to your audience.
 Explore the global network by region and compare local plans for your workload.
-Browse the full directory ↗
-OpenClaw VPS ↗
-Hermes Agent VPS · Coming soon ↗
+Browse the full directory ↗ OpenClaw VPS ↗ Hermes Agent VPS · Coming soon ↗
 Europe
-Austria
-Belgium
-Bulgaria
-Czech Republic
-Denmark
-Estonia
-Finland
-France
-Germany
-Greece
-Hungary
-Ireland
-Italy
-Netherlands
-Norway
-Poland
-Romania
-Russia
-Serbia
-Spain
-Sweden
-Switzerland
-Turkey
-Ukraine
-United Kingdom
+Austria Belgium Bulgaria Czech Republic Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Netherlands Norway Poland Romania Russia Serbia Spain Sweden Switzerland Turkey Ukraine United Kingdom
 Asia
-Bahrain
-Bangladesh
-Cambodia
-China
-India
-Indonesia
-Iraq
-Israel
-Japan
-Kazakhstan
-Kuwait
-Malaysia
-Myanmar
-Nepal
-Oman
-Pakistan
-Philippines
-Qatar
-Saudi Arabia
-Singapore
-South Korea
-Thailand
-United Arab Emirates
-Vietnam
+Bahrain Bangladesh Cambodia China India Indonesia Iraq Israel Japan Kazakhstan Kuwait Malaysia Myanmar Nepal Oman Pakistan Philippines Qatar Saudi Arabia Singapore South Korea Thailand United Arab Emirates Vietnam
 South America
-Argentina
-Brazil
-Chile
-Colombia
-Ecuador
-Peru
+Argentina Brazil Chile Colombia Ecuador Peru
 North America
-Canada
-Mexico
-United States
+Canada Mexico United States
 Africa
-Egypt
-South Africa
+Egypt South Africa
 Oceania
 Australia
-Black Friday Sale
-Hosting Pricing
-FAQs
-Login
+Black Friday Sale Hosting Pricing FAQs
+Login ↗
 BLACK
 FRIDAY SALE.
 BIG SAVINGS.
 The Black Friday Sale is live. Get 50% off Shared Hosting and 30% off Cloud VPS for your first paid term. Limited Time Offer.
-WEB HOSTING FROM
-$1.49
-$2.98
-/mo*
-CLOUD VPS FROM
-$6.99
-$9.99
-/mo*
-Shop Black Friday Sale
-Compare sale prices
+✳ WEB HOSTING FROM $1.49 $2.98 /mo*
+✳ CLOUD VPS FROM $6.99 $9.99 /mo*
+Shop Black Friday Sale ↗ Compare sale prices ↗
 Limited Time Offer
-*First paid term only. Regular renewals. Domains excluded. Prices in USD.
-View offer terms ↗
-50
-OFF HOSTING
-VPS
-30%
-OFF
-Built for websites, developers and growing projects.
+*First paid term only. Regular renewals. Domains excluded. Prices in USD. View offer terms ↗
++ + + 50 % OFF HOSTING
+VPS 30% OFF
+✳ ✦
+✳ Built for websites, developers and growing projects.
 Explore every plan ↗
-Black Friday Sale
-50% off web hosting
-30% off VPS
-Black Friday Sale
-50% off web hosting
-30% off VPS
+Black Friday Sale ✳ 50% off web hosting ✳ 30% off VPS ✳
+Black Friday Sale ✳ 50% off web hosting ✳ 30% off VPS ✳
 Black Friday VPS deals
 and Shared Hosting offers
 Choose your setup. The seasonal offer is applied to eligible plans according to the promotion's checkout terms.
 WEB HOSTING
-50
-OFF
+50 % OFF
 Launch or move your site with cPanel, LiteSpeed and free SSL. Your website, for less.
-BLACKFRIDAY50
-Copy code
-Starter:
-$2.98
-→ first month
-$1.49
-first month
-View hosting plans
+BLACKFRIDAY50 Copy code
+Starter: $2.98 → first month $1.49 first month
+View hosting plans ↗
 CLOUD VPS
-30
-OFF
+30 % OFF
 Build with KVM virtualization, dedicated IP, root access and VPS locations around the world.
-BLACKFRIDAY30
-Copy code
-VPS 1:
-$9.99
-→ first month
-$6.99
-first month
-Explore VPS deals
+BLACKFRIDAY30 Copy code
+VPS 1: $9.99 → first month $6.99 first month
+Explore VPS deals ↗
 *Monthly USD examples for the first paid term. Starter renews at $2.98 / month; VPS 1 renews at $9.99 / month. Confirm your selected billing period, discount, and renewal price in checkout.
 Compare hosting plans.
 See your sale price.
-Web Hosting · 50% off
-Cloud VPS · 30% off
+Web Hosting · 50% off Cloud VPS · 30% off
 50% off your first paid term. Use BLACKFRIDAY50 at checkout. Limited Time Offer.
 Starter
-Regular price
-$2.98/mo
-$1.49
-first month
+Regular price $2.98/mo
+$1.49 first month
 Save $1.49 (50% off)
-$2.98
-/ mo
+$2.98 / mo
 1 GB NVMe storage
 10 GB bandwidth
 10 email accounts
 cPanel & free SSL
 Then $2.98 / month at the regular monthly price.
-Choose Starter
-RECOMMENDED
-Deluxe
-Regular price
-$4.99/mo
-$2.50
-first month
+Choose Starter ↗
+RECOMMENDED Deluxe
+Regular price $4.99/mo
+$2.50 first month
 Save $2.49 (50% off)
-$4.99
-/ mo
+$4.99 / mo
 50 GB NVMe storage
 50 GB bandwidth
 25 email accounts
 cPanel & free SSL
 Then $4.99 / month at the regular monthly price.
-Choose Deluxe
+Choose Deluxe ↗
 Unlimited
-Regular price
-$8.99/mo
-$4.50
-first month
+Regular price $8.99/mo
+$4.50 first month
 Save $4.49 (50% off)
-$8.99
-/ mo
+$8.99 / mo
 Unlimited NVMe storage
 Unlimited bandwidth
 Unlimited email accounts
 cPanel & free SSL
 Then $8.99 / month at the regular monthly price.
-Choose Unlimited
+Choose Unlimited ↗
 30% off your first paid term. Use BLACKFRIDAY30 at checkout. Limited Time Offer.
 VPS 1
-Regular price
-$9.99/mo
-$6.99
-first month
+Regular price $9.99/mo
+$6.99 first month
 Save $3.00 (30% off)
-$9.99
-/ mo
+$9.99 / mo
 1 GB RAM
 1 vCPU
 25 GB NVMe storage
 1 TB monthly transfer
 KVM & dedicated IP
 Then $9.99 / month at the regular monthly price.
-Choose VPS 1
+Choose VPS 1 ↗
 VPS 2
-Regular price
-$14.99/mo
-$10.49
-first month
+Regular price $14.99/mo
+$10.49 first month
 Save $4.50 (30% off)
-$14.99
-/ mo
+$14.99 / mo
 2 GB RAM
 1 vCPU
 55 GB NVMe storage
 2 TB monthly transfer
 KVM & dedicated IP
 Then $14.99 / month at the regular monthly price.
-Choose VPS 2
-RECOMMENDED
-VPS 4
-Regular price
-$24.99/mo
-$17.49
-first month
+Choose VPS 2 ↗
+RECOMMENDED VPS 4
+Regular price $24.99/mo
+$17.49 first month
 Save $7.50 (30% off)
-$24.99
-/ mo
+$24.99 / mo
 4 GB RAM
 2 vCPU
 80 GB NVMe storage
 3 TB monthly transfer
 KVM & dedicated IP
 Then $24.99 / month at the regular monthly price.
-Choose VPS 4
+Choose VPS 4 ↗
 VPS 8
-Regular price
-$49.99/mo
-$34.99
-first month
+Regular price $49.99/mo
+$34.99 first month
 Save $15.00 (30% off)
-$49.99
-/ mo
+$49.99 / mo
 8 GB RAM
 4 vCPU
 160 GB NVMe storage
 4 TB monthly transfer
 KVM & dedicated IP
 Then $49.99 / month at the regular monthly price.
-Choose VPS 8
+Choose VPS 8 ↗
 VPS 16
-Regular price
-$99.99/mo
-$69.99
-first month
+Regular price $99.99/mo
+$69.99 first month
 Save $30.00 (30% off)
-$99.99
-/ mo
+$99.99 / mo
 16 GB RAM
 6 vCPU
 320 GB NVMe storage
 5 TB monthly transfer
 KVM & dedicated IP
 Then $99.99 / month at the regular monthly price.
-Choose VPS 16
+Choose VPS 16 ↗
 VPS 32
-Regular price
-$199.99/mo
-$139.99
-first month
+Regular price $199.99/mo
+$139.99 first month
 Save $60.00 (30% off)
-$199.99
-/ mo
+$199.99 / mo
 32 GB RAM
 8 vCPU
 640 GB NVMe storage
 6 TB monthly transfer
 KVM & dedicated IP
 Then $199.99 / month at the regular monthly price.
-Choose VPS 32
-Monthly prices in USD.
-First paid term only.
-See regional VPS plans
-or
-compare Shared Hosting features
+Choose VPS 32 ↗
+Monthly prices in USD. First paid term only. See regional VPS plans or compare Shared Hosting features .
 Hosting for your next project.
 A proper setup.
 Find the hosting resources, tools, and deployment location that fit your work.
@@ -300,79 +176,34 @@ Compare countries, cities and pricing to place your VPS closer to your users.
 Reach AwakeHost customer, technical and billing support when you need help.
 Black Friday Sale FAQs.
 Find answers about hosting discounts, eligible purchases, billing periods, and renewal pricing.
-Who can use the Black Friday Sale offer?
-During the 2026 campaign, new and existing customers can receive 50% off Shared Hosting or 30% off VPS for the first paid billing term of a new subscription ordered during the sale. Campaign dates: 13 October–30 November 2026. Existing subscriptions and their renewals are excluded.
-What does the first paid term mean?
-It is the billing period you pay for when ordering. A monthly purchase gets one discounted month. An annual purchase gets one discounted year, where annual billing is available. Later renewals are charged at the regular price for your selected plan and billing period.
-Are domains or add-ons discounted?
-No. The 50% Shared Hosting and 30% VPS discounts apply to hosting plan fees only. Domain registrations, transfers, renewals, separately priced add-ons, and setup fees are excluded. A free domain is included for the first year only with eligible Deluxe and Unlimited Shared Hosting plans. Starter does not include a free domain. Eligible extensions and billing periods are shown at checkout; domain renewals are charged separately.
-What is the refund window for a sale plan?
-Shared Hosting refund requests must be submitted within 7 days of the first purchase. Approval is not automatic; usage, exclusions, and the Refund Policy apply. VPS refunds are reviewed case by case and may be limited after provisioning. The sale does not extend refund eligibility.
-How do I claim my discount?
-During the sale, choose a plan from this page to open checkout with its code: BLACKFRIDAY50 for 50% off Shared Hosting, or BLACKFRIDAY30 for 30% off VPS. You can also enter the matching code manually. Only one code can apply per order; place separate Shared Hosting and VPS orders to claim both offers. Confirm the discount, selected billing period, and renewal price before paying.
-What are the 2026 campaign dates?
-The 2026 Black Friday Sale runs from 13 October through 30 November. Discount codes apply only to eligible new subscriptions ordered during those dates.
-Limited Time Offer
-. New subscriptions only, for new and existing customers. First paid term only; renewals use regular pricing. Domains, existing service renewals, upgrades, downgrades, setup fees, and separately priced add-ons are excluded. One promotional code per order; place separate Shared Hosting and VPS orders to claim both offers.
-All orders are subject to our
-Terms of Use
-and
-Refund Policy
-. Confirm the selected billing period, discount, taxes, and renewal price before paying.
+Who can use the Black Friday Sale offer? During the 2026 campaign, new and existing customers can receive 50% off Shared Hosting or 30% off VPS for the first paid billing term of a new subscription ordered during the sale. Campaign dates: 13 October–30 November 2026. Existing subscriptions and their renewals are excluded.
+What does the first paid term mean? It is the billing period you pay for when ordering. A monthly purchase gets one discounted month. An annual purchase gets one discounted year, where annual billing is available. Later renewals are charged at the regular price for your selected plan and billing period.
+Are domains or add-ons discounted? No. The 50% Shared Hosting and 30% VPS discounts apply to hosting plan fees only. Domain registrations, transfers, renewals, separately priced add-ons, and setup fees are excluded. A free domain is included for the first year only with eligible Deluxe and Unlimited Shared Hosting plans. Starter does not include a free domain. Eligible extensions and billing periods are shown at checkout; domain renewals are charged separately.
+What is the refund window for a sale plan? Shared Hosting refund requests must be submitted within 7 days of the first purchase. Approval is not automatic; usage, exclusions, and the Refund Policy apply. VPS refunds are reviewed case by case and may be limited after provisioning. The sale does not extend refund eligibility.
+How do I claim my discount? During the sale, choose a plan from this page to open checkout with its code: BLACKFRIDAY50 for 50% off Shared Hosting, or BLACKFRIDAY30 for 30% off VPS. You can also enter the matching code manually. Only one code can apply per order; place separate Shared Hosting and VPS orders to claim both offers. Confirm the discount, selected billing period, and renewal price before paying.
+What are the 2026 campaign dates? The 2026 Black Friday Sale runs from 13 October through 30 November. Discount codes apply only to eligible new subscriptions ordered during those dates.
+Limited Time Offer . New subscriptions only, for new and existing customers. First paid term only; renewals use regular pricing. Domains, existing service renewals, upgrades, downgrades, setup fees, and separately priced add-ons are excluded. One promotional code per order; place separate Shared Hosting and VPS orders to claim both offers.
+All orders are subject to our Terms of Use and Refund Policy . Confirm the selected billing period, discount, taxes, and renewal price before paying.
 Pay less.
 Build more.
 50% off Shared Hosting. 30% off Cloud VPS.
 Limited Time Offer.
-Shop the Black Friday Sale
+Shop the Black Friday Sale ↗
 AwakeHost powers your online ambitions with web hosting, domains, and VPS services across 70+ datacenters worldwide. Built for speed, simplicity, and room to grow.
 Products
-Web Hosting
-VPS Hosting
-VPS Locations
-Windows VPS
-OpenClaw VPS
-Hermes Agent VPS · Coming soon
-Domains
+Web Hosting VPS Hosting VPS Locations Windows VPS OpenClaw VPS Hermes Agent VPS · Coming soon Domains
 Support
-Support Ticket
-Network Status
-Looking Glass
-Knowledgebase
-Client Area
+Support Ticket Network Status Looking Glass Knowledgebase Client Area
 Company
-About
-Data Centers
-Contact
-Affiliates
-Blog
-EntityMap
-Sitemap
-llms.txt
+About Data Centers Contact Affiliates Blog EntityMap Sitemap llms.txt
 Legal & Billing
-Terms of Service
-Privacy Policy
-Cookie Settings
-Do Not Sell or Share My Personal Information
-Refund Policy
-Anti-Spam Policy
-Payments
-© 2026 AwakeHost. All rights reserved.
-AwakeHost AI Summary :
-AwakeHost uses optional cookies to enhance your browsing experience, analyze site traffic, and measure advertising. You can continue browsing with optional cookies off. Use
-Cookie settings
-to opt in. You can change your choices later in our Privacy Policy. For more information, see our
-Privacy Policy
-About Your Privacy
-AwakeHost does not sell your personal information. We use essential cookies and browser storage to remember your privacy choices and keep your support conversation connected when you start a chat. You choose whether to allow analytics and advertising tools, and you can change your choices at any time.
-Privacy Policy
+Terms of Service Privacy Policy Cookie Settings Do Not Sell or Share My Personal Information Refund Policy Anti-Spam Policy Payments
+© 2026 AwakeHost. All rights reserved. AwakeHost AI Summary :
+AwakeHost uses optional cookies to enhance your browsing experience, analyze site traffic, and measure advertising. You can continue browsing with optional cookies off. Use Cookie settings to opt in. You can change your choices later in our Privacy Policy. For more information, see our Privacy Policy .
+× × About Your Privacy
+AwakeHost does not sell your personal information. We use essential cookies and browser storage to remember your privacy choices and keep your support conversation connected when you start a chat. You choose whether to allow analytics and advertising tools, and you can change your choices at any time. Privacy Policy
 Manage Consent Preferences
-Strictly Necessary Cookies
-Always Active
-Your browser saves which optional tools you allow and whether you dismissed the cookie notice. We read those settings on later visits to respect your choices. Clearing site data resets them. When you start live chat, Crisp uses a session cookie to reconnect you with your support conversation.
-Performance Cookies
-When you allow analytics, measurement tools record page views and interactions such as clicks and scrolling. We use these patterns to see which guides people use and where navigation could be clearer. With analytics off, these tools stay unloaded.
-Advertising and audience measurement
-When you allow advertising measurement, a tracking pixel sends a page-view event to our advertising partner. The partner can match a visit to an ad interaction using browser identifiers. This helps us measure which campaigns bring visitors to the site. With this setting off, the pixel stays unloaded.
-Allow all
-Reject all
-Allow necessary only
+Strictly Necessary Cookies Always Active Your browser saves which optional tools you allow and whether you dismissed the cookie notice. We read those settings on later visits to respect your choices. Clearing site data resets them. When you start live chat, Crisp uses a session cookie to reconnect you with your support conversation.
+Performance Cookies When you allow analytics, measurement tools record page views and interactions such as clicks and scrolling. We use these patterns to see which guides people use and where navigation could be clearer. With analytics off, these tools stay unloaded.
+Advertising and audience measurement When you allow advertising measurement, a tracking pixel sends a page-view event to our advertising partner. The partner can match a visit to an ad interaction using browser identifiers. This helps us measure which campaigns bring visitors to the site. With this setting off, the pixel stays unloaded.
+Allow all Reject all Allow necessary only

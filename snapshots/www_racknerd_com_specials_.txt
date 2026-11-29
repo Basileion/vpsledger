@@ -1,52 +1,30 @@
 # Source: https://www.racknerd.com/specials/
-# Read: 2026-11-28 15:30 ET (curl)
+# Read: 2026-11-29 16:35 ET (curl)
 
 Black Friday 2026 Hosting Deals | RackNerd
 Skip to Black Friday deals
 Return to main site
-RackNerd Black Friday Event
-2026
-Black Friday
-.
+RackNerd Black Friday Event 2026
+Black Friday .
 Great hosting. A better deal.
 Complete your order within:
-00
-Days
-:
-11
-Minutes
-:
-55
-Seconds
+00 Days
+16 Minutes
+26 Seconds
 View deals
-Choose your hosting
-Select a category to explore the deals
-VPS
-Root access & flexibility
-From
-$15.98
-/year
-Shared Hosting
-For your website
-From
-$9.49
-/year
-Reseller Hosting
-For your hosting business
-From
-$29.88
-/year
-Dedicated Servers
-Dedicated hardware
-From
-$64
-/month
+Choose your hosting Select a category to explore the deals
+VPS Root access & flexibility
+From $15.98 /year
+Shared Hosting For your website
+From $9.49 /year
+Reseller Hosting For your hosting business
+From $29.88 /year
+Dedicated Servers Dedicated hardware
+From $64 /month
 Black Friday VPS Deals
 Launch a KVM VPS and choose from Ubuntu, Debian, AlmaLinux, and more! Full root SSH access included, and custom ISO installs are also available upon request via a support ticket.
 1 GB KVM VPS
-$
-15.98
-/year
+$ 15.98 /year
 1 vCPU Core
 20 GB SSD Storage
 1 GB RAM
@@ -59,9 +37,7 @@ KVM / ctrl Panel
 Deploy in Multiple Locations
 Order Now
 2.5 GB KVM VPS
-$
-27.98
-/year
+$ 27.98 /year
 2 vCPU Cores
 30 GB SSD Storage
 2.5 GB RAM
@@ -74,10 +50,7 @@ KVM / ctrl Panel
 Deploy in Multiple Locations
 Order Now
 4 GB KVM VPS
-Most popular
-$
-47.98
-/year
+Most popular $ 47.98 /year
 4 vCPU Cores
 60 GB SSD Storage
 4 GB RAM
@@ -90,9 +63,7 @@ KVM / ctrl Panel
 Deploy in Multiple Locations
 Order Now
 6 GB KVM VPS
-$
-74.98
-/year
+$ 74.98 /year
 6 vCPU Cores
 85 GB SSD Storage
 6 GB RAM
@@ -105,9 +76,7 @@ KVM / ctrl Panel
 Deploy in Multiple Locations
 Order Now
 8 GB KVM VPS
-$
-94.98
-/year
+$ 94.98 /year
 6 vCPU Cores
 140 GB SSD Storage
 8 GB RAM
@@ -176,8 +145,7 @@ Ubuntu LTS
 4 GB RAM
 40 GB
 Manage
-Virtual Servers
-/ Manage
+Virtual Servers / Manage
 ai-builder.demo
 203.0.113.42 · Los Angeles, USA
 Online
@@ -191,47 +159,29 @@ Firewall
 Reset Root Pass
 Upgrade
 Ubuntu LTS
-Node:
-LAX-KVM-07
-· KVM
-8 GB
-Memory
-80 GB
-Disk space
-5 TB
-Bandwidth
-Bandwidth Usage
-34%
+Node: LAX-KVM-07 · KVM
+8 GB Memory
+80 GB Disk space
+5 TB Bandwidth
+Bandwidth Usage 34%
 1.72 TB of 5 TB Used / 3.28 TB Free
-Disk Usage
-41%
+Disk Usage 41%
 32.8 GB of 80 GB Used / 47.2 GB Free
-↻
-Reboot
-⏹
-Shutdown
-▶
-Boot
-⏻
-Power Off
-🖥
-Console/VNC
-⧉
-Reinstall
-⑂
-Reconfigure Network
-🛟
-Rescue Mode
-Virtual Servers
-/
-Manage
-/
+↻ Reboot
+⏹ Shutdown
+▶ Boot
+⏻ Power Off
+🖥 Console/VNC
+⧉ Reinstall
+⑂ Reconfigure Network
+🛟 Rescue Mode
+Virtual Servers /
+Manage /
 Reinstall
 Reinstall ai-builder.demo
 203.0.113.42 · Choose a fresh OS template
 Back to Manage
-Warning:
-Reinstalling will permanently erase all data on this virtual server, including the operating system, applications, and files. This action cannot be undone.
+Warning: Reinstalling will permanently erase all data on this virtual server, including the operating system, applications, and files. This action cannot be undone.
 Ubuntu
 Popular general-purpose Linux. Great for apps, Docker, and one-click installs.
 Debian
@@ -245,10 +195,8 @@ Enterprise Linux family widely used for servers and development.
 Preparing OS template…
 Back
 Reinstall
-Virtual Servers
-/
-Manage
-/
+Virtual Servers /
+Manage /
 Console
 ai-builder.demo
 HTML5 VNC console preview
@@ -258,10 +206,8 @@ vnc · ai-builder.demo · 203.0.113.42
 ● connected
 root@ai-builder:~#
 Open HTML5 VNC Console
-Virtual Servers
-/
-Manage
-/
+Virtual Servers /
+Manage /
 One-Click Apps
 One-Click Apps
 Back to Manage
@@ -272,8 +218,7 @@ Coolify install in progress
 Usually finishes in about 15 minutes. This status bar will update once complete.
 Cancel install
 For your convenience, RackNerd offers several applications that can be deployed with a single click. Don’t see what you need? Full root SSH is included.
-Warning:
-Proceeding with a one-click application install will permanently erase all existing data on this virtual server, including the operating system, applications, and files.
+Warning: Proceeding with a one-click application install will permanently erase all existing data on this virtual server, including the operating system, applications, and files.
 AdminBolt
 Popular
 Minimum Requirements:
@@ -341,10 +286,8 @@ Minimum Requirements:
 1+ vCPU · 1+ GB RAM
 WireGuard VPN with the wg-easy web UI for creating clients, QR codes, and managing peers.
 Install WireGuard (wg-easy)
-Virtual Servers
-/
-Manage
-/
+Virtual Servers /
+Manage /
 ctrl Network Firewall
 ctrl Network Firewall
 203.0.113.42 · Optional inbound filter in front of your VPS
@@ -358,25 +301,15 @@ You can turn this off anytime. Saved rules are kept.
 Enable Firewall
 Re-enable with saved rules
 You have saved rules from earlier in this demo. Re-enable them, or enable as new instead.
-Status:
-Active
-· Mode: Recommended
-Inbound traffic passes through the
-ctrl Network Firewall
-before reaching your VPS and its OS firewall (such as UFW, firewalld, or iptables). If a port is blocked, you may need to allow it in
-both
-places.
+Status: Active · Mode: Recommended
+Inbound traffic passes through the ctrl Network Firewall before reaching your VPS and its OS firewall (such as UFW, firewalld, or iptables). If a port is blocked, you may need to allow it in both places.
 Learn more: ctrl Network Firewall vs. OS firewall
 ctrl Network Firewall (this page)
 Runs on our side of the network, outside your VPS. It can block inbound traffic before your server receives it.
 OS firewall (inside your VPS)
 Your second layer, using tools such as UFW, firewalld, or iptables when you have one set up. Use it for finer control this page does not cover, for example source-IP limits or outbound filtering.
 Traffic flow
-Internet →
-ctrl Network Firewall
-→
-OS firewall
-(if applicable) → application
+Internet → ctrl Network Firewall → OS firewall (if applicable) → application
 Console access
 Console / VNC does not pass through the ctrl Network Firewall, so you can still correct mistakes from the panel.
 Quick setup
@@ -388,11 +321,8 @@ You’re on a custom allow list. Pick a preset above to replace it, or keep edit
 Apply preset
 Allowed inbound ports
 Only listed ports are allowed. Everything else inbound is blocked while Active.
-0 / 12
-rules used. A port range counts as one rule.
-Protocol
-Port
-Note
+0 / 12 rules used. A port range counts as one rule.
+Protocol Port Note
 Add allow rule
 Protocol
 TCP
@@ -400,8 +330,7 @@ UDP
 ICMP (ping)
 Port
 to
-Note
-(optional)
+Note (optional)
 Add rule
 Disable ctrl Network Firewall (allow all ports)
 Turns the filter off immediately in this demo. Saved rules are kept if you want to re-enable later.
@@ -412,19 +341,15 @@ Profile
 Password
 Security
 Your Name
-[email protected]
+[email protected]
 Your Company
 Last login (before this session): 2 hours ago from 203.0.113.88
 Profile
 Update your name, email, and login alerts
-→
 Password
 Change your ctrl panel login password
-→
 Security
-Two-factor authentication is
-enabled
-→
+Two-factor authentication is enabled
 Profile
 Keep your contact details current so we can reach you about your services.
 First name
@@ -446,36 +371,29 @@ Security
 Two-factor authentication
 Add an extra layer of protection with a code from your authenticator app.
 Enabled
-Recovery codes remaining:
-8
+Recovery codes remaining: 8
 Generate new recovery codes
 Disable two-factor
 Login history
 Date / time (UTC)
 IP address
-Nov 28, 2026 18:08
-(2 hours ago)
+Nov 29, 2026 19:23 (2 hours ago)
 203.0.113.88
-Nov 27, 2026 20:08
-(1 day ago)
+Nov 28, 2026 21:23 (1 day ago)
 198.51.100.44
-Nov 25, 2026 20:08
-(3 days ago)
+Nov 26, 2026 21:23 (3 days ago)
 203.0.113.88
-Nov 21, 2026 20:08
-(1 week ago)
+Nov 22, 2026 21:23 (1 week ago)
 192.0.2.17
 Back to overview
-Featured
-One-Click App
+Featured One-Click App
 Launch AdminBolt from ctrl’s One-Click Apps
 AdminBolt is a modern alternative to cPanel/WHM and one of 13 apps in ctrl’s catalog. Install it on a fresh VPS to host your own websites or offer custom hosting packages to customers. Each customer gets their own control panel to manage domains, email, and databases.
 Preview ctrl's One Click Apps
 Preview AdminBolt Demo
 30-day free trial · 2 vCPUs and 2 GB RAM minimum
 Recognized by Inc. Magazine
-RackNerd is proud to be recognized among America’s fastest-growing private companies,
-including the Inc. 5000, Inc. Regionals Pacific, and the 2026 Inc. 5000 national list.
+RackNerd is proud to be recognized among America’s fastest-growing private companies, including the Inc. 5000, Inc. Regionals Pacific, and the 2026 Inc. 5000 national list.
 2026
 #3693
 Inc. 5000
@@ -502,16 +420,11 @@ Inc. 5000
 National
 View our Inc. profile
 Frequently asked questions
-More questions about a RackNerd VPS special?
-Contact us.
+More questions about a RackNerd VPS special? Contact us.
 Can I renew a RackNerd VPS special at the same rate?
 Yes. These RackNerd VPS specials are lifetime recurring. You can renew at the same rate for as long as you keep the service.
 Do RackNerd plans include a free Clientexec license?
-Yes. RackNerd includes a free Clientexec license with any active VPS, shared hosting, reseller hosting, or dedicated server plan. If you buy directly from Clientexec, the regular price for a branded license is
-$16.95/month
-.
-Open a support ticket
-to request yours.
+Yes. RackNerd includes a free Clientexec license with any active VPS, shared hosting, reseller hosting, or dedicated server plan. If you buy directly from Clientexec, the regular price for a branded license is $16.95/month . Open a support ticket to request yours.
 Clientexec combines billing, a help desk, and customer relationship management (CRM). If you sell hosting, you can automate account setup with a supported control panel and invoice customers at renewal. You can also bill for a one-time design project or a monthly maintenance plan and keep each client’s payments and support tickets in one place.
 What is RackNerd ctrl?
 ctrl is RackNerd’s VPS control panel. Reboot your VPS, reinstall its operating system, access the console, manage network firewall rules, and install one-click apps from one place. Try the interactive demo above.
@@ -534,17 +447,13 @@ These VPS plans are self-managed. You control the operating system and your appl
 Black Friday Shared Hosting Deals
 Run your sites on LiteSpeed with free website migration and JetBackup daily backups.
 Shared – 35 GB
-$
-9.49
-/year
-5
+$ 9.49 /year
 Hosted Domains
 SSD Storage
 35 GB
 Monthly Transfer
 5 TB
-AdminBolt Control Panel
-Use the AI Assistant to manage email, DNS, and databases.
+AdminBolt Control Panel Use the AI Assistant to manage email, DNS, and databases.
 Free Website Migration
 Free Daily Backups
 Free SSL Certificates
@@ -554,18 +463,14 @@ CloudLinux OS
 Dallas, USA Datacenter Location
 Order Now
 Shared – 90 GB
-Featured plan
-$
-21.99
-/year
+Featured plan $ 21.99 /year
 Unlimited
 Hosted Domains
 SSD Storage
 90 GB
 Monthly Transfer
 15 TB
-AdminBolt Control Panel
-Use the AI Assistant to manage email, DNS, and databases.
+AdminBolt Control Panel Use the AI Assistant to manage email, DNS, and databases.
 Free Website Migration
 Free Daily Backups
 Free SSL Certificates
@@ -575,17 +480,14 @@ CloudLinux OS
 Dallas, USA Datacenter Location
 Order Now
 Shared – 200 GB
-$
-49.88
-/year
+$ 49.88 /year
 Unlimited
 Hosted Domains
 SSD Storage
 200 GB
 Monthly Transfer
 40 TB
-AdminBolt Control Panel
-Use the AI Assistant to manage email, DNS, and databases.
+AdminBolt Control Panel Use the AI Assistant to manage email, DNS, and databases.
 Free Website Migration
 Free Daily Backups
 Free SSL Certificates
@@ -597,8 +499,7 @@ Order Now
 CloudLinux LVE limits
 All shared plans use these limits. The websites and domains in your AdminBolt account share one set of resources.
 CloudLinux LVE limits per hosting account
-Resource
-Per-account limit
+Resource Per-account limit
 CPU
 100% of one core
 Physical memory (RAM)
@@ -638,37 +539,24 @@ A modern control panel, easy app installs, and AI assistance for everyday hostin
 Control Panel
 AdminBolt
 Your hosting, at a glance
-Domains
-Email
-Files
-Databases
-SSL
-DNS
+Domains Email Files Databases SSL DNS
 Manage domains, email, files, and databases in one place.
 WordPress & Apps
 Softaculous
 Softaculous app installer
-W
-WordPress
-Build your next website
-Install
-Overview
-All apps
+W WordPress Build your next website
+Install Overview All apps
 Install WordPress and other popular apps with Softaculous.
 AI Assistant
 AdminBolt
 AI assistant
-Show my account usage
-Disk space, transfer, and domains. Just ask.
-Email
-DNS
-Databases
+Show my account usage Disk space, transfer, and domains. Just ask.
+Email DNS Databases
 Manage email, DNS, and databases in plain language with AdminBolt’s AI assistant.
 Spend more time building your website. We’ll take care of the hosting.
 Choose your shared plan
 Recognized by Inc. Magazine
-RackNerd is proud to be recognized among America’s fastest-growing private companies,
-including the Inc. 5000, Inc. Regionals Pacific, and the 2026 Inc. 5000 national list.
+RackNerd is proud to be recognized among America’s fastest-growing private companies, including the Inc. 5000, Inc. Regionals Pacific, and the 2026 Inc. 5000 national list.
 2026
 #3693
 Inc. 5000
@@ -695,8 +583,7 @@ Inc. 5000
 National
 View our Inc. profile
 Shared Hosting questions
-Need a hand choosing a home for your website?
-Contact us.
+Need a hand choosing a home for your website? Contact us.
 Which control panel is included?
 Every shared hosting plan includes AdminBolt. Manage your domains, website files, email accounts, databases, DNS records, and SSL certificates from its control panel.
 How many domains can I host?
@@ -716,26 +603,19 @@ Dallas, USA Datacenter Location. All AdminBolt shared hosting plans on this page
 Are SSL certificates included?
 Yes. Free SSL certificates are included with all shared hosting plans.
 Do RackNerd plans include a free Clientexec license?
-Yes. RackNerd includes a free Clientexec license with any active VPS, shared hosting, reseller hosting, or dedicated server plan. If you buy directly from Clientexec, the regular price for a branded license is
-$16.95/month
-.
-Open a support ticket
-to request yours.
+Yes. RackNerd includes a free Clientexec license with any active VPS, shared hosting, reseller hosting, or dedicated server plan. If you buy directly from Clientexec, the regular price for a branded license is $16.95/month . Open a support ticket to request yours.
 Clientexec combines billing, a help desk, and customer relationship management (CRM). If you sell hosting, you can automate account setup with a supported control panel and invoice customers at renewal. You can also bill for a one-time design project or a monthly maintenance plan and keep each client’s payments and support tickets in one place.
 Black Friday Reseller Hosting Deals
 Sell hosting under your own brand and bill customers with your FREE Clientexec License.
 Reseller – 80 GB
-$
-29.88
-/year
+$ 29.88 /year
 15
 Hosting Accounts
 SSD Storage
 80 GB
 Monthly Transfer
 5 TB
-FREE Clientexec License
-Create and send invoices to your hosting customers.
+FREE Clientexec License Create and send invoices to your hosting customers.
 AdminBolt Reseller & Control Panels
 Free Account Migrations
 White-Label Hosting
@@ -748,18 +628,14 @@ CloudLinux OS
 Dallas, USA Datacenter Location
 Order Now
 Reseller – 115 GB
-Featured plan
-$
-54.88
-/year
+Featured plan $ 54.88 /year
 25
 Hosting Accounts
 SSD Storage
 115 GB
 Monthly Transfer
 20 TB
-FREE Clientexec License
-Create and send invoices to your hosting customers.
+FREE Clientexec License Create and send invoices to your hosting customers.
 AdminBolt Reseller & Control Panels
 Free Account Migrations
 White-Label Hosting
@@ -772,17 +648,14 @@ CloudLinux OS
 Dallas, USA Datacenter Location
 Order Now
 Reseller – 185 GB
-$
-84.88
-/year
+$ 84.88 /year
 50
 Hosting Accounts
 SSD Storage
 185 GB
 Monthly Transfer
 30 TB
-FREE Clientexec License
-Create and send invoices to your hosting customers.
+FREE Clientexec License Create and send invoices to your hosting customers.
 AdminBolt Reseller & Control Panels
 Free Account Migrations
 White-Label Hosting
@@ -797,8 +670,7 @@ Order Now
 CloudLinux LVE limits
 Each customer hosting account you create in AdminBolt gets its own set of these limits. Your reseller plan sets the total SSD storage and monthly transfer.
 CloudLinux LVE limits per customer account
-Resource
-Per-account limit
+Resource Per-account limit
 CPU
 100% of one core
 Physical memory (RAM)
@@ -838,34 +710,24 @@ Hosting management with AdminBolt, plus a FREE Clientexec License for your billi
 Reseller panel
 AdminBolt
 Hosting accounts
-studio.example
-shop.example
-hello.example
+studio.example shop.example hello.example
 Create hosting packages and manage customer accounts.
 Control Panel
 AdminBolt
 Your hosting, at a glance
-Domains
-Email
-Files
-Databases
-SSL
-DNS
+Domains Email Files Databases SSL DNS
 Give every customer their own space to manage their website.
 Clientexec
 Clientexec
 Customer billing
-INVOICE
-Hosting service
+INVOICE Hosting service
 Paid
-Customers
-Billing & invoices
+Customers Billing & invoices
 FREE Clientexec License for customer billing and invoices.
 Your brand, your customers. RackNerd manages the infrastructure.
 Choose your reseller plan
 Recognized by Inc. Magazine
-RackNerd is proud to be recognized among America’s fastest-growing private companies,
-including the Inc. 5000, Inc. Regionals Pacific, and the 2026 Inc. 5000 national list.
+RackNerd is proud to be recognized among America’s fastest-growing private companies, including the Inc. 5000, Inc. Regionals Pacific, and the 2026 Inc. 5000 national list.
 2026
 #3693
 Inc. 5000
@@ -892,16 +754,11 @@ Inc. 5000
 National
 View our Inc. profile
 Reseller Hosting questions
-Questions about your reseller business?
-Contact us.
+Questions about your reseller business? Contact us.
 Can I sell hosting under my own brand?
 Yes. Reseller hosting includes white-label hostnames and nameservers. Use the AdminBolt reseller panel to create hosting packages and manage your customers; each customer gets their own AdminBolt control panel.
 Do RackNerd plans include a free Clientexec license?
-Yes. RackNerd includes a free Clientexec license with any active VPS, shared hosting, reseller hosting, or dedicated server plan. If you buy directly from Clientexec, the regular price for a branded license is
-$16.95/month
-.
-Open a support ticket
-to request yours.
+Yes. RackNerd includes a free Clientexec license with any active VPS, shared hosting, reseller hosting, or dedicated server plan. If you buy directly from Clientexec, the regular price for a branded license is $16.95/month . Open a support ticket to request yours.
 Clientexec combines billing, a help desk, and customer relationship management (CRM). If you sell hosting, you can automate account setup with a supported control panel and invoice customers at renewal. You can also bill for a one-time design project or a monthly maintenance plan and keep each client’s payments and support tickets in one place.
 How many hosting accounts are included?
 The 80 GB plan includes 15 hosting accounts, the 115 GB plan includes 25, and the 185 GB plan includes 50. Each account has its own AdminBolt control panel.
@@ -920,85 +777,52 @@ RackNerd maintains the servers and hosting platform. You manage your hosting pac
 Black Friday Dedicated Servers Deals
 Intel Xeon and AMD EPYC dedicated servers with full root access. Ideal for virtualization purposes, or for demanding workloads that need an entire physical server with resources fully dedicated to you.
 For dedicated server plans, allow up to 2-3 days for provisioning.
-Dedicated server builds are built to order, so setup is not instant. For immediate setup, see our
-VPS plans
-.
+Dedicated server builds are built to order, so setup is not instant. For immediate setup, see our VPS plans .
 Black Friday dedicated server configurations and pricing
 Processor & Location
-Memory
-Storage
-Bandwidth
-IPv4
-Monthly price
+Memory Storage Bandwidth IPv4 Monthly price
 Order
 Intel Xeon E3-1230 V2
 First Available (US)
-Memory
-16 GB RAM
-Storage
-256 GB SSD
-Bandwidth
-30 TB @ 1Gbps
-IPv4
-5 IPs (/29)
-$64
-/month
+Memory 16 GB RAM
+Storage 256 GB SSD
+Bandwidth 30 TB @ 1Gbps
+IPv4 5 IPs (/29)
+$64 /month
 Order Now
 Dual Xeon L5520
 Seattle
-Memory
-48 GB RAM
-Storage
-1 TB SATA HDD
-Bandwidth
-30 TB @ 1Gbps
-IPv4
-5 IPs (/29)
-$75
-/month
+Memory 48 GB RAM
+Storage 1 TB SATA HDD
+Bandwidth 30 TB @ 1Gbps
+IPv4 5 IPs (/29)
+$75 /month
 Order Now
 Dual Xeon E5-2660
 Seattle
-Memory
-64 GB RAM
-Storage
-1 TB SSD
-Bandwidth
-Unmetered 1Gbps
-IPv4
-5 IPs (/29)
-$139
-/month
+Memory 64 GB RAM
+Storage 1 TB SSD
+Bandwidth Unmetered 1Gbps
+IPv4 5 IPs (/29)
+$139 /month
 Order Now
-Popular
-Dual Xeon E5-2683 V4
+Popular Dual Xeon E5-2683 V4
 Seattle
-Memory
-128 GB RAM
-Storage
-2 TB SSD
-Bandwidth
-Unmetered 1Gbps
-IPv4
-5 IPs (/29)
-$199
-/month
+Memory 128 GB RAM
+Storage 2 TB SSD
+Bandwidth Unmetered 1Gbps
+IPv4 5 IPs (/29)
+$199 /month
 Order Now
 AMD EPYC 7502P
 Frankfurt
-Memory
-256 GB RAM
-Storage
-2 × 3.84 TB NVMe
-Bandwidth
-100 TB @ 10Gbps
-IPv4
-5 IPs (/29)
-$349
-/month
+Memory 256 GB RAM
+Storage 2 × 3.84 TB NVMe
+Bandwidth 100 TB @ 10Gbps
+IPv4 5 IPs (/29)
+$349 /month
 Order Now
-Need a different configuration?
-Contact sales.
+Need a different configuration? Contact sales.
 Dedicated hardware. Complete control.
 Reliable, high-performance dedicated servers with the control and flexibility you need.
 Physical hardware
@@ -1030,8 +854,7 @@ Choose your environment
 Linux, Windows or FreeBSD; ask about custom installation needs.
 Provisioning may take up to 2–3 days. Deployment location follows the selected plan.
 Recognized by Inc. Magazine
-RackNerd is proud to be recognized among America’s fastest-growing private companies,
-including the Inc. 5000, Inc. Regionals Pacific, and the 2026 Inc. 5000 national list.
+RackNerd is proud to be recognized among America’s fastest-growing private companies, including the Inc. 5000, Inc. Regionals Pacific, and the 2026 Inc. 5000 national list.
 2026
 #3693
 Inc. 5000
@@ -1058,8 +881,7 @@ Inc. 5000
 National
 View our Inc. profile
 Dedicated Server questions
-Need help with a configuration?
-Contact us.
+Need help with a configuration? Contact us.
 How long does dedicated server deployment take?
 Dedicated servers are physical machines built specifically for you. Setup is not instant and provisioning may take up to 2–3 days. For instant setup, choose our VPS plans.
 Which datacenter locations are available?
@@ -1073,18 +895,12 @@ Contact support to arrange an operating system reinstall and confirm the install
 Can you install an operating system or custom ISO?
 We can help with Linux, Windows, FreeBSD, and custom installation requirements. Contact sales to confirm compatibility, licensing, and any installation needs before ordering.
 Do RackNerd plans include a free Clientexec license?
-Yes. RackNerd includes a free Clientexec license with any active VPS, shared hosting, reseller hosting, or dedicated server plan. If you buy directly from Clientexec, the regular price for a branded license is
-$16.95/month
-.
-Open a support ticket
-to request yours.
+Yes. RackNerd includes a free Clientexec license with any active VPS, shared hosting, reseller hosting, or dedicated server plan. If you buy directly from Clientexec, the regular price for a branded license is $16.95/month . Open a support ticket to request yours.
 Clientexec combines billing, a help desk, and customer relationship management (CRM). If you sell hosting, you can automate account setup with a supported control panel and invoice customers at renewal. You can also bill for a one-time design project or a monthly maintenance plan and keep each client’s payments and support tickets in one place.
 RackNerd was founded by industry experts
 with a passion for datacenter environments and server builds.
 Here at RackNerd, we're on a mission to introduce infrastructure stability on a global scale - one server at a time. Learn more about our story and why you should choose RackNerd for your infrastructure as a service (IaaS) needs!
-If you have any questions, our experts are here to help. Just contact us at
-[email protected]
-.
+If you have any questions, our experts are here to help. Just contact us at [email protected] .
 READ MORE ABOUT US
 CONTACT US
 HOSTING SERVICES
@@ -1127,6 +943,6 @@ linkedin
 instagram
 TikTok
 #> connect --social
-[email protected]
+[email protected]
 +1 (888) 881-NERD
 © 2026 RackNerd, All Rights Reserved.

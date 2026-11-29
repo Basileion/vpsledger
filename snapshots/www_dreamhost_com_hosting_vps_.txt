@@ -1,16 +1,13 @@
 # Source: https://www.dreamhost.com/hosting/vps/
-# Read: 2026-11-28 15:25 ET (curl)
+# Read: 2026-11-29 16:35 ET (curl)
 
 VPS Hosting with Full Root Access | DreamHost
-Black Friday: Remixer from $6.49
-/mo your first year on an annual plan. Ends Nov 30.
-Talk to It. Watch It Build.
+Black Friday: Remixer from $6.49 /mo your first year on an annual plan. Ends Nov 30. Talk to It. Watch It Build.
 Knowledge Base News Support
 $ USD
 English
 DreamHost
-Websites
-AI
+Websites AI
 WordPress
 Hosting
 Domains
@@ -81,34 +78,19 @@ See traffic, trends, and performance at a glance
 Your great idea starts with a domain name.
 Find your perfect domain name...
 Search
-. net
-. io
-. online
-. shop
-. ai
-. com
+. net . io . online . shop . ai . com
 See all domain extensions
-AI Domain Suggestions
-Free
+AI Domain Suggestions Free
 Try our FREE AI-powered tool to get a unique and memorable new name
-Transfer Domain to DreamHost
-On Sale
+Transfer Domain to DreamHost On Sale
 Make DreamHost your new home for your existing domain name
 More About Domains at DreamHost
 Find Your Dream Domain
 A great idea starts with a great domain. Reserve yours today before someone else grabs it! We support all the most popular extensions and provide privacy protection as a standard feature.
-Helpful Links About Domains At DreamHost
-FREE Domain Privacy Protection
+Helpful Links About Domains At DreamHost FREE Domain Privacy Protection
 How to Transfer a Domain to DreamHost
 Move Beyond Just .COM - See All Extensions
-Black Friday · Ends Nov 30
-$7.99
-.COM Domains
-Your first year. Also on sale: .NET $4.99
-, .ONLINE $0.99
-and .MUSIC $9.99
-.
-Learn More →
+Black Friday · Ends Nov 30 $7.99 .COM Domains Your first year. Also on sale: .NET $4.99 , .ONLINE $0.99 and .MUSIC $9.99 . Learn More →
 Professional Email
 Powerful, simple, reliable email @ your domain
 Google Workspace
@@ -126,8 +108,7 @@ Custom Web Development Services
 Need help with your site? Just put in a request and we’ll take it from there
 Pro Services Overview
 Pro Services Overview
-Now it's easy (and insanely affordable) to get help from an expert. Tap into our 20+ years of experience — whatever you need, our pros can handle it for you so you can focus more on what matters... growing your business.
-Schedule a Consultation
+Now it's easy (and insanely affordable) to get help from an expert. Tap into our 20+ years of experience — whatever you need, our pros can handle it for you so you can focus more on what matters... growing your business. Schedule a Consultation
 Featured Services
 Custom Web Design
 Get a beautiful WordPress site 100% unique to your brand
@@ -135,40 +116,28 @@ SEO Marketing
 We take the guesswork (and actual work) out of growing your website traffic with SEO
 Social Media Marketing
 Grow your social reach through strategic social content without lifting a finger
-Websites
-AI
+Websites AI
 WordPress
-WordPress Hosting
-Black Friday
-High-Performance WordPress
-On Sale
+WordPress Hosting Black Friday
+High-Performance WordPress On Sale
 View All WordPress Hosting Features
 Award-Winning WordPress Hosting
 Get award-winning WordPress hosting built for speed and simplicity. Every plan includes free site migrations, daily backups, NVMe SSD storage, and 24/7 support from in-house WordPress experts. Upgrade to DreamPress for Bunny CDN, 1-click staging, and fully managed performance.
 Hosting
-Web Hosting
-Black Friday
-Online Store
-Black Friday
+Web Hosting Black Friday
+Online Store Black Friday
 View All Web Hosting Features
 Apps
-n8n Hosting
-Black Friday
-OpenClaw Hosting
-Black Friday
-Hermes Agent Hosting
-Black Friday
+n8n Hosting Black Friday
+OpenClaw Hosting Black Friday
+Hermes Agent Hosting Black Friday
 High-Performance Hosting
-Managed VPS Hosting
-On Sale
-VPS Hosting
-Black Friday
+Managed VPS Hosting On Sale
+VPS Hosting Black Friday
 Dedicated Server Hosting
 Powerful Features
-Remixer Website Builder
-Black Friday
-DreamHost API
-New!
+Remixer Website Builder Black Friday
+DreamHost API New!
 Bunny CDN
 Business Advisor
 Traffic Dashboard
@@ -179,26 +148,12 @@ Domains
 Your great idea starts with a domain name.
 Find your perfect domain name...
 Search
-. net
-. io
-. online
-. shop
-. ai
-. com
+. net . io . online . shop . ai . com
 See all domain extensions
-AI Domain Suggestions
-Free
-Transfer Domain to DreamHost
-On Sale
+AI Domain Suggestions Free
+Transfer Domain to DreamHost On Sale
 More About Domains at DreamHost
-Black Friday · Ends Nov 30
-$7.99
-.COM Domains
-Your first year. Also on sale: .NET $4.99
-, .ONLINE $0.99
-and .MUSIC $9.99
-.
-Learn More →
+Black Friday · Ends Nov 30 $7.99 .COM Domains Your first year. Also on sale: .NET $4.99 , .ONLINE $0.99 and .MUSIC $9.99 . Learn More →
 Email
 Professional Email
 Google Workspace
@@ -212,19 +167,14 @@ Marketing Services
 Custom Web Development Services
 Pro Services Overview
 Pro Services Overview
-Now it's easy (and insanely affordable) to get help from an expert. Tap into our 20+ years of experience — whatever you need, our pros can handle it for you so you can focus more on what matters... growing your business.
-Schedule a Consultation
+Now it's easy (and insanely affordable) to get help from an expert. Tap into our 20+ years of experience — whatever you need, our pros can handle it for you so you can focus more on what matters... growing your business. Schedule a Consultation
 Pricing
 Knowledge Base News Support
 Login Get Started
 Black Friday · Ends Nov 30
-VPS Hosting
-Your Own VPS.
-Full Root Access.
-Unmetered Bandwidth.
+VPS Hosting Your Own VPS. Full Root Access. Unmetered Bandwidth.
 Your virtual private server, yours to command — install any OS, deploy apps in minutes from your dashboard, and run your entire stack with full root control.
-Black Friday: VPS plans from $3.99
-/mo
+Black Friday: VPS plans from $3.99 /mo
 AMD EPYC + NVMe SSD servers
 Unmetered bandwidth, no overage bills
 Full root access with no restrictions
@@ -234,7 +184,7 @@ root@stack-4: ~
 $ ssh root@stack-4
 Welcome to your DreamHost VPS.
 root@stack-4:~# install n8n supabase docker
-✓ n8n ready ✓ supabase ready ✓ docker ready
+✓ n8n ready    ✓ supabase ready    ✓ docker ready
 root@stack-4:~#
 ● Live in minutes
 n8n
@@ -243,18 +193,7 @@ OpenClaw
 Docker
 Ghost
 Ubuntu
-Ends in
-00
-Days
-:
-00
-Hrs
-:
-00
-Min
-:
-00
-Sec
+Ends in 00 Days : 00 Hrs : 00 Min : 00 Sec
 Trustpilot
 Choose Your VPS Plan
 Every plan includes full root access and unmetered bandwidth — pick the resources your stack needs.
@@ -264,219 +203,109 @@ Stack 4
 For lightweight apps and solo projects
 Black Friday
 First 2 years at
-$3.99
-/mo
-SAVE 75%
-View more info
-Sign Up Now Auto-renews at $10.99
-/mo after 2 years.
-2 vCPU
-AMD EPYC
-View more info
-4 GB
-RAM
-View more info
-75 GB
-NVMe SSD
-View more info
-Unmetered
-Bandwidth
-View more info
-Full root access
-View more info
-Choice of Linux OS
-View more info
-Docker + KVM
-View more info
-One-click app library
-View more info
-DDoS protection
-View more info
-DreamHost API
-View more info
-NEW
-24/7 Support
-View more info
+$3.99 /mo
+SAVE 75% View more info
+Sign Up Now Auto-renews at $10.99 /mo after 2 years.
+2 vCPU AMD EPYC View more info
+4 GB RAM View more info
+75 GB NVMe SSD View more info
+Unmetered Bandwidth View more info
+Full root access View more info
+Choice of Linux OS View more info
+Docker + KVM View more info
+One-click app library View more info
+DDoS protection View more info
+DreamHost API View more info NEW
+24/7 Support View more info
 Stack 8
 For apps running in production
 Black Friday
 First 2 years at
-$6.99
-/mo
-SAVE 68%
-View more info
-Sign Up Now Auto-renews at $14.99
-/mo after 2 years.
-2 vCPU
-AMD EPYC
-View more info
-8 GB
-RAM
-View more info
-150 GB
-NVMe SSD
-View more info
-Unmetered
-Bandwidth
-View more info
-Full root access
-View more info
-Choice of Linux OS
-View more info
-Docker + KVM
-View more info
-One-click app library
-View more info
-DDoS protection
-View more info
-DreamHost API
-View more info
-NEW
-24/7 Support
-View more info
+$6.99 /mo
+SAVE 68% View more info
+Sign Up Now Auto-renews at $14.99 /mo after 2 years.
+2 vCPU AMD EPYC View more info
+8 GB RAM View more info
+150 GB NVMe SSD View more info
+Unmetered Bandwidth View more info
+Full root access View more info
+Choice of Linux OS View more info
+Docker + KVM View more info
+One-click app library View more info
+DDoS protection View more info
+DreamHost API View more info NEW
+24/7 Support View more info
 Most Popular
 Stack 16
 For demanding workloads and multiple services
 Black Friday
 First 2 years at
-$11.99
-/mo
-SAVE 65%
-View more info
-Sign Up Now Auto-renews at $23.49
-/mo after 2 years.
-4 vCPU
-AMD EPYC
-View more info
-16 GB
-RAM
-View more info
-250 GB
-NVMe SSD
-View more info
-Unmetered
-Bandwidth
-View more info
-Full root access
-View more info
-Choice of Linux OS
-View more info
-Docker + KVM
-View more info
-One-click app library
-View more info
-DDoS protection
-View more info
-DreamHost API
-View more info
-NEW
-24/7 Support
-View more info
+$11.99 /mo
+SAVE 65% View more info
+Sign Up Now Auto-renews at $23.49 /mo after 2 years.
+4 vCPU AMD EPYC View more info
+16 GB RAM View more info
+250 GB NVMe SSD View more info
+Unmetered Bandwidth View more info
+Full root access View more info
+Choice of Linux OS View more info
+Docker + KVM View more info
+One-click app library View more info
+DDoS protection View more info
+DreamHost API View more info NEW
+24/7 Support View more info
 Stack 32
 For high-traffic platforms and data-intensive apps
 Black Friday
 First 2 years at
-$23.99
-/mo
-SAVE 60%
-View more info
-Sign Up Now Auto-renews at $39.99
-/mo after 2 years.
-8 vCPU
-AMD EPYC
-View more info
-32 GB
-RAM
-View more info
-450 GB
-NVMe SSD
-View more info
-Unmetered
-Bandwidth
-View more info
-Full root access
-View more info
-Choice of Linux OS
-View more info
-Docker + KVM
-View more info
-One-click app library
-View more info
-DDoS protection
-View more info
-DreamHost API
-View more info
-NEW
-24/7 Support
-View more info
+$23.99 /mo
+SAVE 60% View more info
+Sign Up Now Auto-renews at $39.99 /mo after 2 years.
+8 vCPU AMD EPYC View more info
+32 GB RAM View more info
+450 GB NVMe SSD View more info
+Unmetered Bandwidth View more info
+Full root access View more info
+Choice of Linux OS View more info
+Docker + KVM View more info
+One-click app library View more info
+DDoS protection View more info
+DreamHost API View more info NEW
+24/7 Support View more info
 The full term plus taxes are charged at checkout.
 Other VPS hosts meter your bandwidth. We don’t.
 Most providers hand you a transfer allowance, then bill you per gigabyte the moment you exceed it — so a traffic spike becomes a surprise invoice. DreamHost doesn’t meter bandwidth at all.
-$810
-is what 10 TB of monthly transfer costs on AWS Lightsail. On a DreamHost VPS, the same 10 TB costs $0
-.
+$810 is what 10 TB of monthly transfer costs on AWS Lightsail. On a DreamHost VPS, the same 10 TB costs $0 .
 VPS bandwidth overage cost comparison, as of June 2026 Provider Bandwidth Overage rate Cost at 10 TB/mo Cost at 50 TB/mo
-DreamHost Unmetered No overage $0
-$0
-AWS Lightsail Metered $0.09
-/GB $810
-$4,410
-DigitalOcean Metered $0.01
-/GB $90
-$490
-Vultr Metered $0.01
-/GB $75
-$475
-Linode / Akamai Metered $0.005
-/GB $45
-$245
+DreamHost Unmetered No overage $0 $0
+AWS Lightsail Metered $0.09 /GB $810 $4,410
+DigitalOcean Metered $0.01 /GB $90 $490
+Vultr Metered $0.01 /GB $75 $475
+Linode / Akamai Metered $0.005 /GB $45 $245
 No transfer caps, no overage fees, no surprise invoice when your traffic spikes — fair use applies.
 See VPS Plans
 Competitor figures are each provider's publicly listed overage rates as of June 2026, for outbound transfer beyond each provider's included transfer allowance (plan plus any account-level free-transfer grant). Providers publish these rates in USD; amounts shown in other currencies are approximate conversions. DreamHost VPS includes unmetered bandwidth with no per-GB or per-TB overage charges, subject to terms.
 Acceptable Use Policy · Resource Allocation Policy
 What You Can Build
-Everything your stack
-needs to ship.
+Everything your stack needs to ship.
 A virtual private server (VPS) with full root access opens the door to any workload. If it runs on Linux, it runs here — from AI apps and automation to self-hosted infrastructure and production SaaS, build and deploy anything on infrastructure you fully control.
-AI INFRASTRUCTURE
-Self-hosted AI APIs, agents, and backends
+AI INFRASTRUCTURE Self-hosted AI APIs, agents, and backends
 Run AI-powered services with full control over your data — no cold starts, no per-call SaaS fees, no vendor lock-in.
-PRIVACY & SELF-HOSTING
-Your own productivity stack, fully independent
+PRIVACY & SELF-HOSTING Your own productivity stack, fully independent
 File storage, password management, code hosting, email. Run your team's entire toolset on one plan, completely under your control.
-APP DEPLOYMENT
-From prototype to production on your stack
+APP DEPLOYMENT From prototype to production on your stack
 Deploy backends, frontends, and APIs. Whether you're shipping a side project or production SaaS, without paying per-seat or per-container.
-DATA & ANALYTICS
-Privacy-first analytics with full data ownership
+DATA & ANALYTICS Privacy-first analytics with full data ownership
 Self-host your analytics stack. No cookie banners, no third-party data sharing, and complete ownership of every event you collect.
-AUTOMATION
-Workflow automation that replaces your tools
+AUTOMATION Workflow automation that replaces your tools
 Connect your apps, automate repetitive work, and run dozens of active workflows on a single VPS plan, at a fraction of the SaaS cost.
-GAMING & COMMUNITY
-Always-on game servers and communities
+GAMING & COMMUNITY Always-on game servers and communities
 Host game servers, community bots, leaderboards, and forums. Low-latency, persistent, and yours to configure however you need.
-APP LIBRARY
-One server. Run anything.
+APP LIBRARY One server. Run anything.
 Your VPS is the foundation. Choose your OS, deploy any app in minutes from your dashboard, and run whatever you build on infrastructure you fully control.
+All Base OS Automation & AI Development Database Productivity Publishing Analytics & Monitoring Gaming
 All
-Base OS
-Automation & AI
-Development
-Database
-Productivity
-Publishing
-Analytics & Monitoring
-Gaming
-All
-Base OS
-Automation & AI
-Development
-Database
-Productivity
-Publishing
-Analytics & Monitoring
-Gaming
+Base OS Automation & AI Development Database Productivity Publishing Analytics & Monitoring Gaming
 All
 OpenClaw
 AI Agent
@@ -587,41 +416,32 @@ Join thousands of businesses and developers worldwide on infrastructure that per
 A host with staying power.
 I've been hosting with DreamHost for many years and I have all the control I need with my VPS. Their support is great and my clients have never complained of any downtime. Recommended highly!
 NA
-Nathan
-via Trustpilot
+Nathan via Trustpilot
 August 14, 2025
 I highly recommend Dreamhost.
 After parting company with several web hosting companies, I finally found myself with Dreamhost. I've been with them now for several years and have found them to have the highest website uptime compared with all others I've tried. Websites on our VPS load quickly and work. The Dreamhost support team and always friendly and quick to respond to with helpful advice and/or to get something fixed. Based on my experience, I highly recommend Dreamhost.
 MA
-Mathew
-via Trustpilot
+Mathew via Trustpilot
 August 12, 2020
 great support for newbie developer
 After I taught myself Django I got my site up without much difficulty by referring to their "Knowledge Base." Later I made the switch to VPS also without issues. But when they upgraded their VPS I ran into difficulties with libraries. After a little back and forth with tech support my problem was resolved. Their assistance was both timely and professional and much appreciated.
-M
-Morris Small
-via Trustpilot
+Morris Small via Trustpilot
 September 30, 2025
-GET STARTED TODAY
-Your stack deserves a server that can actually run it.
+GET STARTED TODAY Your stack deserves a server that can actually run it.
 Choose Your Plan
 GUIDES
 VPS Hosting Buying Guides
 Find out if VPS Hosting is right for you with our handy buying guides.
-Compared
-Managed or unmanaged VPS?
+Compared Managed or unmanaged VPS?
 Who runs updates, backups and support on each, and the jobs that need root access.
 Read the guide
-Sizing
-Which VPS plan do I need for what I'm running?
+Sizing Which VPS plan do I need for what I'm running?
 A plan for each common app, sized from the app's own requirements
 Read the guide
-Compared
-Do I need a VPS, or is Web Hosting still enough for me?
+Compared Do I need a VPS, or is Web Hosting still enough for me?
 Do I need a VPS? The signs you've outgrown Web Hosting, and which kind of VPS fits
 Read the guide
-Compared
-Have you outgrown your VPS? The signs, and what the step to dedicated gets you
+Compared Have you outgrown your VPS? The signs, and what the step to dedicated gets you
 Read the guide
 See all buying guides
 Frequently Asked Questions
@@ -641,14 +461,11 @@ What support is included?
 DreamHost support is available 24/7 — hardware, network, and connectivity are all supported by our team. You can also reach us via live chat or email through the panel at any time.
 Need some help?
 Whether you're stuck or just want some tips on where to start, hit up our experts anytime. We're here to help!
-DreamHost Sales Help
-24/7/365 Through the Chat Widget
+DreamHost Sales Help 24/7/365 Through the Chat Widget
 Chat Now
-Customer Support Chat
-24/7/365 Through the Panel
+Customer Support Chat 24/7/365 Through the Panel
 Go to Panel
-Customer Support Email
-24/7/365 Through the Panel
+Customer Support Email 24/7/365 Through the Panel
 Go to Panel
 Footer
 English

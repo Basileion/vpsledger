@@ -1,12 +1,12 @@
 {
- "checked": "2026-11-28",
+ "checked": "2026-11-29",
  "season": "Black Friday / Cyber Monday 2026",
  "sale_window": {
   "start": "2026-10-19",
   "end": "2026-12-14",
   "quote": "The Hostinger Black Friday sale runs from October 19 to December 14, 2026.",
   "source": "https://www.hostinger.com/black-friday",
-  "checked": "2026-11-28"
+  "checked": "2026-11-29"
  },
  "no_prepay_note": "Cheapest verified, in-stock plan per RAM tier in plans.json that bills monthly with no commitment (deal vendor excluded). OVHcloud re-read 2026-10-31 on the OVH US public catalog API: default monthly pricing, no commitment.",
  "deals": [
@@ -34,7 +34,7 @@
    "includes": "free weekly backups",
    "quote": "Today you pay $155.76 for 24 months. Renews at $11.99/mo for the same term.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -61,7 +61,7 @@
    "includes": "free weekly backups",
    "quote": "Today you pay $210.96 for 24 months. Renews at $14.99/mo for the same term.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -88,7 +88,7 @@
    "includes": "free weekly backups",
    "quote": "Today you pay $311.76 for 24 months. Renews at $28.99/mo for the same term.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -115,7 +115,7 @@
    "includes": "free weekly backups",
    "quote": "Today you pay $623.76 for 24 months. Renews at $49.99/mo for the same term.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -141,7 +141,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #1 2 cores / 4 GB / 50 GB $54.95/mo $22.46/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -167,7 +167,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #1 2 cores / 4 GB / 50 GB $54.95/mo $22.46/mo (59% off) $29.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -193,7 +193,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #2 4 cores / 8 GB / 100 GB $96.95/mo $33.71/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -219,7 +219,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #2 4 cores / 8 GB / 100 GB $96.95/mo $33.71/mo (65% off) $61.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -245,7 +245,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #3 8 cores / 16 GB / 150 GB $170.95/mo $52.46/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -271,7 +271,7 @@
    "includes": "managed, backups, dedicated IP",
    "quote": "Build #3 8 cores / 16 GB / 150 GB $170.95/mo $52.46/mo (69% off) $115.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
   },
   {
@@ -297,7 +297,7 @@
    "includes": "KVM, dedicated IP",
    "quote": "$17.49 first month",
    "source": "https://awakehost.com/black-friday/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/awakehost_com_black_friday_.txt"
   },
   {
@@ -323,7 +323,7 @@
    "includes": "KVM, dedicated IP",
    "quote": "$34.99 first month",
    "source": "https://awakehost.com/black-friday/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/awakehost_com_black_friday_.txt"
   },
   {
@@ -349,7 +349,7 @@
    "includes": "KVM, dedicated IP",
    "quote": "$69.99 first month",
    "source": "https://awakehost.com/black-friday/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/awakehost_com_black_friday_.txt"
   },
   {
@@ -375,7 +375,7 @@
    "includes": "KVM, dedicated IP",
    "quote": "$139.99 first month",
    "source": "https://awakehost.com/black-friday/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/awakehost_com_black_friday_.txt"
   },
   {
@@ -401,7 +401,7 @@
    "includes": "unlimited bandwidth, Utah USA",
    "quote": "$86.28 $60.40 first year",
    "source": "https://devoster.com/black-friday/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/devoster_com_black_friday_.txt"
   },
   {
@@ -427,7 +427,7 @@
    "includes": "unlimited bandwidth, Utah USA",
    "quote": "$151.08 $105.76 first year",
    "source": "https://devoster.com/black-friday/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/devoster_com_black_friday_.txt"
   },
   {
@@ -453,7 +453,7 @@
    "includes": "unlimited bandwidth, Utah USA",
    "quote": "$269.88 $188.92 first year",
    "source": "https://devoster.com/black-friday/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/devoster_com_black_friday_.txt"
   },
   {
@@ -560,7 +560,7 @@
    "includes": "1 IPv4, 1 Gbps port",
    "quote": "1 GB KVM VPS $ 15.98 /year",
    "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_racknerd_com_specials_.txt"
   },
   {
@@ -586,7 +586,7 @@
    "includes": "1 IPv4, 1 Gbps port",
    "quote": "2.5 GB KVM VPS $ 27.98 /year",
    "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_racknerd_com_specials_.txt"
   },
   {
@@ -612,7 +612,7 @@
    "includes": "1 IPv4, 1 Gbps port",
    "quote": "4 GB KVM VPS Most popular $ 47.98 /year",
    "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_racknerd_com_specials_.txt"
   },
   {
@@ -638,7 +638,7 @@
    "includes": "1 IPv4, 1 Gbps port",
    "quote": "6 GB KVM VPS $ 74.98 /year",
    "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_racknerd_com_specials_.txt"
   },
   {
@@ -664,7 +664,7 @@
    "includes": "1 IPv4, 1 Gbps port",
    "quote": "8 GB KVM VPS $ 94.98 /year",
    "source": "https://www.racknerd.com/specials/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_racknerd_com_specials_.txt"
   },
   {
@@ -690,7 +690,7 @@
    "includes": "unmetered bandwidth (page), AMD EPYC, full root access",
    "quote": "Stack 4 For lightweight apps and solo projects Black Friday First 2 years at $3.99 /mo",
    "source": "https://www.dreamhost.com/hosting/vps/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_dreamhost_com_hosting_vps_.txt"
   },
   {
@@ -716,7 +716,7 @@
    "includes": "unmetered bandwidth (page), AMD EPYC, full root access",
    "quote": "Stack 8 For apps running in production Black Friday First 2 years at $6.99 /mo",
    "source": "https://www.dreamhost.com/hosting/vps/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_dreamhost_com_hosting_vps_.txt"
   },
   {
@@ -742,7 +742,7 @@
    "includes": "unmetered bandwidth (page), AMD EPYC, full root access",
    "quote": "Stack 16 For demanding workloads and multiple services Black Friday First 2 years at $11.99 /mo",
    "source": "https://www.dreamhost.com/hosting/vps/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_dreamhost_com_hosting_vps_.txt"
   },
   {
@@ -768,7 +768,7 @@
    "includes": "unmetered bandwidth (page), AMD EPYC, full root access",
    "quote": "Black Friday First 2 years at $23.99 /mo",
    "source": "https://www.dreamhost.com/hosting/vps/",
-   "checked": "2026-11-28",
+   "checked": "2026-11-29",
    "snapshot": "snapshots/www_dreamhost_com_hosting_vps_.txt"
   }
  ],
@@ -905,14 +905,14 @@
    "provider": "netcup",
    "status": "announced, no prices yet",
    "url": "https://www.netcup.com/en/deals/black-friday",
-   "note": "Page says “Black Friday 2026 · Stay tuned”; its FAQ describes a Black Week (Nov 24–28) and says “the price of the promotion is permanently valid” (same price at renewal, except general price increases under its terms). No VPS deal or price shown yet. Re-read 2026-11-28: page still says “Stay tuned”; no VPS price shown.",
+   "note": "Page says “Black Friday 2026 · Stay tuned”; its FAQ describes a Black Week (Nov 24–28) and says “the price of the promotion is permanently valid” (same price at renewal, except general price increases under its terms). No VPS deal or price shown yet. Re-read 2026-11-29: page still says “Stay tuned”; no VPS price shown.",
    "renews_same": "yes"
   },
   {
    "provider": "Contabo",
    "status": "Black Friday product listed: Cloud VPS Plus 2, renewal price not stated",
    "url": "https://contabo.com/en-us/black-friday/",
-   "note": "Its Black Friday page (read 2026-11-28) lists Cloud VPS Plus 2 (2 AMD EPYC vCPU / 4 GB RAM / 75 GB NVMe) at €9.00/mo for the first 24 months including taxes, marked “this weekend only”. The page does not state the price after the first term, so it is not in the table.",
+   "note": "Its Black Friday page (re-read 2026-11-29) still lists Cloud VPS Plus 2 (2 AMD EPYC vCPU / 4 GB RAM / 75 GB NVMe) at €9.00/mo for the first 24 months including taxes, still marked “this weekend only”. The page does not state the price after the first term, so it is not in the table.",
    "renews_same": "unknown"
   },
   {
@@ -985,6 +985,7 @@
  "changed_since": {
   "date": "2026-11-07",
   "items": [
+   "Nov 29 afternoon re-read of Hostinger, RackNerd, DreamHost, ScalaHosting, AwakeHost, Devoster, VM6, Contabo and netcup: sale and renewal prices unchanged from the morning check. VM6 E4/E8/E16 codes still read “Sorry Sold Out”. Contabo Cloud VPS Plus 2 is still listed at €9.00/mo for the first 24 months and still marked “this weekend only” (renewal price still not stated). netcup still says “Stay tuned”.",
    "Nov 29: Every VM6 promo code on the vendor page (E4, E8 and E16, annual and biennial) read “Sorry Sold Out”. The historical sale and renewal prices stay in the table, labeled sold out, and are no longer counted as lowest cash cost or as still selling. Of the 7 vendors in this guide, only RackNerd is still selling a price that does not expire.",
    "RackNerd now headlines these as “Black Friday VPS Deals” with different plans and prices: 1 GB $21.99 → $15.98/yr, 4 GB $59.99 → $47.98/yr (now 4 vCPU, 60 GB, 10 TB), 6 GB $89.99 → $74.98/yr, 8 GB $119.99 → $94.98/yr (now 6 vCPU, 140 GB). The 2 GB plan ($35.99) is now a 2.5 GB plan at $27.98/yr. Renewal wording unchanged.",
    "DreamHost added: its VPS page now shows a Black Friday sale (ends Nov 30): first 2 years at $3.99/mo for Stack 4 (2 vCPU / 4 GB), auto-renewing at $10.99/mo after 2 years; Stack 8, 16 and 32 are listed too. The full 24-month term is charged at checkout. Our ledger rows for DreamHost Stack 4 and 16 (3-month intro $8.99 and $22.99, read Nov 7) were not re-read; the page no longer shows that intro.",
