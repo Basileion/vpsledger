@@ -1,8 +1,8 @@
 # Source: https://www.hostinger.com/vps-hosting
-# Read: 2026-11-29 16:35 ET (curl)
+# Read: 2026-12-09 23:51 ET (curl)
 
 VPS Hosting | Fast, AI-Ready KVM VPS up to 70% off - Hostinger
-Last chance! Black Friday Up to 70% Ends in: 07D : 02H : 35M View deals
+Last chance! Cyber Week Up to 70% Ends in: 04D : 03H : 08M View deals
 Pricing
 Products
 Solutions
@@ -11,11 +11,10 @@ Resources
 AI and automation Hosting Domains Websites and apps Ecommerce Email and marketing
 Hostinger Agent
 New
-Ready-to-use AI team for daily business tasks.
+AI personal assistant for your daily business tasks
 OpenClaw
 Personal, always-on AI assistant for everyday automation.
 Hermes Agent
-New
 Persistent, context-aware AI agent for continuous automations.
 Self-hosted n8n
 Custom, node-based AI workflows with full control.
@@ -58,52 +57,26 @@ Transfer domain
 Move your existing domain to Hostinger.
 Full TLD list
 Compare prices across 500+ extensions.
-.si domain
-Get your .si domain for Slovenia and AI.
+Free domain
+Get a free domain with selected hosting plans.
+.web domain
+Get notified when .web domains open.
 Domain name generator
 Get creative domain ideas instantly.
-AI Builder
-Popular
-Describe what you need and AI will build it. No tech skills needed.
-Managed hosting for WordPress
 Create WordPress sites faster with AI tools.
 Explore templates
 Ready to use templates for websites, apps and newsletters.
 Hire an expert
 Connect with certified Hostinger agencies.
 Ecommerce
-New
 Everything you need to launch, run and scale your ecommerce business.
 Managed WooCommerce
-Optimized for online stores with pre-installed checkout.
 Explore ecommerce templates
 Use a customizable template to kick-start your online store.
 Business email
 Create a professional business email address.
-Email marketing
-Create and send AI powered email campaigns.
 Google Workspace
 Get Gmail and Google collaboration tools for teams.
-Hostinger Agent
-New
-Ready-to-use AI team for daily business tasks.
-OpenClaw
-Personal, always-on AI assistant for everyday automation.
-Hermes Agent
-New
-Persistent, context-aware AI agent for continuous automations.
-Self-hosted n8n
-Custom, node-based AI workflows with full control.
-AI automation apps
-One plan, any AI automation app. Switch anytime.
-Agentic Mail
-Email built for AI agents and workflows.
-Create and grow
-AI Builder
-Popular
-Describe what you need and AI will build it. No tech skills needed.
-Email marketing
-Create and send AI powered email campaigns.
 Agentic AI hub
 Use agents. Build agents. Host agents.
 Hostinger's agentic AI ecosystem is built for all three.
@@ -129,13 +102,10 @@ Start a newsletter
 Create campaigns and grow your subscriber list.
 Generate leads
 Turn website visitors into leads and customers.
-Get your store Black Friday ready
-Let Hostinger Agent plan, write and schedule your sale.
 Automate your business
 Save time by automating everyday tasks with AI.
 Launch an AI automation app
 Pick a ready-made AI agent and switch anytime. No setup.
-Agency hosting
 Host and manage all your client websites.
 Referral program
 Earn rewards by referring new customers.
@@ -143,20 +113,6 @@ Partner Program
 Grow your agency with exclusive partner benefits.
 Agency directory
 Get discovered by businesses looking for experts.
-Launch your business online
-Build a website with AI and let it bring in customers.
-Create websites with AI
-Turn your idea into a website in minutes.
-AI app builder
-Build and launch web apps without coding.
-Rebuild your site with AI
-Recreate and improve your existing website.
-Create games with AI
-Build and publish games without coding.
-Start from a template
-Start with an existing project and make it your own.
-Take bookings online
-Let customers book and pay online.
 Developers tools Hosting Documentation and APIs
 Community
 AI coding templates
@@ -168,51 +124,23 @@ Backend and hosting for your AI-built projects.
 Hostinger CLI
 Control Hostinger from your terminal, scripts, and agents.
 Hostinger Preview
-New
 Share your localhost app with anyone using one command.
 Hostinger Mail API & CLI
 Send and manage email from your terminal, scripts, and automated workflows.
 Hostinger SDK
 Official Hostinger libraries for your language.
 Open-source partners
-New
 Earn on referrals while your users save on hosting.
-VPS hosting
-AMD EPYC CPUs, NVMe SSDs, Docker, and full root access.
 Node.js hosting
 Deploy Node.js apps in 1-click, fully managed.
-GPU hosting
-Rent high-performance cloud GPUs by the hour.
-Web hosting
-Fast, reliable shared hosting.
 AI router
 One API for every LLM.
-Agentic Mail
-Email built for AI agents and workflows.
 Hostinger API
 API reference for every product.
 Documentation
 Guides and examples for every tool.
 System status
 Live uptime and incident updates.
-AI coding templates
-Build with your AI coding assistant using starter templates.
-Hostinger Connector
-Build sites and manage hosting with your AI coding assistant.
-Hostinger Headless
-Backend and hosting for your AI-built projects.
-Hostinger CLI
-Control Hostinger from your terminal, scripts, and agents.
-Hostinger Preview
-New
-Share your localhost app with anyone using one command.
-Hostinger Mail API & CLI
-Send and manage email from your terminal, scripts, and automated workflows.
-Hostinger SDK
-Official Hostinger libraries for your language.
-Open-source partners
-New
-Earn on referrals while your users save on hosting.
 Open-source partners New
 Earn 20% commission
 Add a Deploy on Hostinger button to your project and earn from every referral.
@@ -241,28 +169,22 @@ Newsroom
 Official Hostinger news and press releases.
 AI Visibility Checker
 Free tool to check if AI can access and read your website.
-Learning lab
 Find the right learning path for you
 Choose your goal, learn your way, and keep building with confidence.
 Go to Learning lab
 EN
-Pricing
-Products
 AI and automation
 Hosting
 Domains
 Websites and apps
-Ecommerce
 Email and marketing
-Solutions
-Developers
-Resources
 My account
 Up to 70% off VPS hosting
-this Black Friday
+this Cyber Week
 Get dedicated resources, root access, and the freedom to configure your server your way.
 From $19.49 $6.49/mo
 Claim deal
+AI-ready: one-click AI apps and agents
 30-day money-back guarantee
 Fast compute and storage
 Run demanding workloads with AMD EPYC processors and NVMe SSD storage.
@@ -272,63 +194,49 @@ Use natural language commands
 Run commands and handle server tasks through the AI web console using natural language.
 Secure your deal before it’s gone
 No setup fees
-30-day money-back guarantee
 24/7 support
 67% off
 KVM 1
 Ideal for personal projects, small websites, and single apps.
 $ 19.49
 $ 6.49 /mo
-Choose plan Today you pay $155.76 for 24 months. Renews at $11.99/mo for the same term. Cancel anytime.
+Choose plan Today you pay $155.76 for 24 months. Renews at $11.99/mo for 24 months. Cancel anytime.
 1 vCPU core
 4 GB RAM
 50 GB NVMe disk space
 4 TB bandwidth
-Free weekly backups
 AI web console
 Special offer • 64% off
 KVM 2
 Ideal for growing websites, online stores, and multiple apps.
 $ 24.49
 $ 8.79 /mo
-Choose plan Today you pay $210.96 for 24 months. Renews at $14.99/mo for the same term. Cancel anytime.
+Choose plan Today you pay $210.96 for 24 months. Renews at $14.99/mo for 24 months. Cancel anytime.
 2 vCPU cores
 8 GB RAM
 100 GB NVMe disk space
 8 TB bandwidth
-Free weekly backups
-AI web console
 70% off
 KVM 4
 Built for high-traffic websites, databases, and multiple services.
 $ 42.99
 $ 12.99 /mo
-Choose plan Today you pay $311.76 for 24 months. Renews at $28.99/mo for the same term. Cancel anytime.
+Choose plan Today you pay $311.76 for 24 months. Renews at $28.99/mo for 24 months. Cancel anytime.
 4 vCPU cores
 16 GB RAM
 200 GB NVMe disk space
 16 TB bandwidth
-Free weekly backups
-AI web console
 65% off
 KVM 8
 Built for agencies, demanding applications, and resource-heavy projects.
 $ 73.99
 $ 25.99 /mo
-Choose plan Today you pay $623.76 for 24 months. Renews at $49.99/mo for the same term. Cancel anytime.
+Choose plan Today you pay $623.76 for 24 months. Renews at $49.99/mo for 24 months. Cancel anytime.
 8 vCPU cores
 32 GB RAM
 400 GB NVMe disk space
 32 TB bandwidth
-Free weekly backups
-AI web console
 Included in every plan
-AMD EPYC and NVMe SSD
-1 Gbps network speed
-Firewall management
-Data centers worldwide
-Public API
-Free domain for 1 year
 AMD EPYC and NVMe SSD
 1 Gbps network speed
 Firewall management
@@ -348,38 +256,27 @@ Configure your automation stack to fit your needs
 Get started
 Open-source app self-hosting
 Host open-source apps with control over their configuration, access, and maintenance.
-Recommended:
 Run your chosen apps in an environment you manage
 Configure access and settings to fit your needs
 Add services as your setup grows
-Get started
 App and API deployment
 Deploy web applications and APIs in an environment you configure, with server resources you can adjust as your project grows.
-Recommended:
 Configure your app environment and deployment process
 Run app and API services on one server
 Adjust resources as your project develops
-Get started
 Databases and storage
 Run databases, caches, and storage services with control over their configuration and resource allocation.
-Recommended:
 Choose database or storage tools that fit your stack
 Allocate resources for data-intensive workloads
 Plan backups around your data and recovery needs
-Get started
 High-traffic and ecommerce sites
 Host high-traffic websites and online stores with server settings and resources you can adjust as your needs change.
-Recommended:
 Configure caching and server settings for your site
 Keep your storefront and supporting services in one environment
 Add resources as traffic and requirements grow
-Get started
 Choose your stack.
 Start your way
 Choose from popular Linux distros, control panels, and preconfigured apps. Install what you need with one click.
-Application
-Plain OS
-Control Panel
 Application
 Plain OS
 Control Panel
@@ -388,26 +285,19 @@ Trending applications
 AI/ML
 Buzz
 Communication
-Hermes Agent
-AI/ML
 n8n with AI Assistant
 Automation
 Nextcloud
 CMS
-OpenClaw
-AI/ML
 Popular (22)
-9router
 AI API routing proxy with token optimization for 40+ LLM providers
 Agent Zero
 Open-source AI agent framework with multi-agent cooperation and persistent memory
-Buzz
 Self-hosted workspace where humans and AI agents share the same rooms
 Dify
 Open-source platform for building LLM applications with RAG, agents, and workflows
 Docker and Traefik
 Docker is a modern containerization platform that streamlines how applications are developed, shipped, and deployed. In this template, Docker is paired with Traefik, a powerful reverse proxy and load balancer, to provide automatic routing, SSL management, and secure access to your containers—ensuring consistent, scalable, and production-ready deployments across environments.
-Hermes Agent
 Self-improving AI agent with built-in learning loop and multi-platform messaging
 Home Assistant
 Open-source home automation platform for controlling smart devices
@@ -417,9 +307,9 @@ Immich
 Immich is a high-performance self-hosted photo and video management solution
 n8n
 Workflow automation platform with visual node-based interface
-Nextcloud
 Nextcloud is a powerful self-hosted productivity platform
-OpenClaw
+Nod
+Nod by n8n is a self-hostable AI personal assistant with its own computer that researches, works with files, uses your apps, and runs scheduled tasks, while you stay in control of your accounts and approve its actions.
 Personal AI assistant on your own virtual machine, on Telegram and WhatsApp
 OpenLiteSpeed and Node.js
 The OpenLiteSpeed Node.js One-Click app automatically installs performance web server OpenLiteSpeed, and Node.js. This image tends to be more than 4 times faster than Node.js with Nginx! OpenLiteSpeed features easy setup for SSL and RewriteRules.
@@ -429,8 +319,6 @@ PostgreSQL
 PostgreSQL is a powerful, open-source object-relational database system
 Prometheus
 Open-source monitoring and alerting toolkit with time-series database
-Ubuntu
-XRDP is a free and open-source implementation of Microsoft RDP server that enables operating systems other than Microsoft Windows to provide a fully functional RDP-compatible remote desktop experience. To connect to VPS you need a local computer with an RDP client installed. A list of available RDP clients for different operating systems is provided below: On Windows, you can use the default Remote Desktop Connection application. On macOS, you can use the Microsoft Remote Desktop application. On Linux, you can use FreeRDP, or Remmina.
 Uptime Kuma
 Uptime Kuma is a beautiful, self-hosted monitoring tool
 Vaultwarden
@@ -477,6 +365,8 @@ Dokploy
 Dokploy is a platform designed to streamline application deployment and management across various environments. It automates key DevOps tasks such as deployments and scaling, integrates with existing CI/CD pipelines, and supports multiple programming languages and frameworks. With its user-friendly interface, Dokploy helps teams enhance efficiency and maintain application performance effectively.
 Plesk
 Plesk was designed to install and manage web hosting systems and applications on a single server. The control panel is designed to simplify the management and administration of the web sites by automating various tasks on a single server. Plesk allows a server administrator to set up new websites, reseller accounts, email accounts, and DNS entries through a web-based interface. Plesk has integrated support for various Content Management Systems including WordPress , Joomla, Drupal, and other web software such as git, Docker , Multi-server management, as well as framework ready environment for Node.js, PHP, Python , Ruby on rails, and more.
+1Panel
+1Panel is a free, open-source web-based control panel for managing your Linux server. Host websites with OpenResty , deploy Docker apps from its built-in app store, and manage databases, files, SSL certificates and backups from one dashboard.
 aaPanel
 aaPanel is a lightweight yet powerful web-based hosting control panel that simplifies server management with an intuitive GUI. It allows you to manage websites, databases, FTP accounts, firewalls, and software stacks like LNMP/LAMP with just a few clicks, making it ideal for users who want streamlined server control without complex command-line operations.
 Cloudron
@@ -499,8 +389,7 @@ ServerKit
 ServerKit is a free and open-source, self-hosted control panel for managing web applications, databases, Docker containers, email, DNS, domains, and SSL certificates across your servers.
 TinyCP
 TinyCP is a lightweight web-based control panel designed for managing Linux servers, offering features like domain management, database administration, and file management through an intuitive interface. It is suitable for both small personal projects and larger professional deployments due to its simplicity and efficiency.
-Ubuntu
-1Panel is a free, open-source web-based control panel for managing your Linux server. Host websites with OpenResty , deploy Docker apps from its built-in app store, and manage databases, files, SSL certificates and backups from one dashboard.
+ServerOS is an open-source panel for managing your Linux servers. Connect your other servers with one command, then patch, back up, monitor and deploy to them from one place.
 Webmin
 Webmin is a web-based interface for system administration for Unix. Using any modern web browser, you can setup user accounts, Apache , DNS, file sharing and much more. Webmin removes the need to manually edit Unix configuration files like /etc/passwd, and lets you manage a system from the console or remotely. More information about Webmin you will find at http://www.webmin.com/ Virtualmin is a powerful and flexible web hosting control panel for Linux and UNIX systems based on the well-known Open Source web-based systems management GUI, Webmin. Manage your virtual domains, mailboxes, databases, applications, and the entire server, from one comprehensive and friendly interface More information about Virtualmin you will find at http://www.virtualmin.com/ Pre Installed network services are: Apache MySQL database PHP
 Webuzo
@@ -515,7 +404,6 @@ Change location anytime
 Move your VPS to any of our 10 locations to stay closer to your users as your audience changes.
 Run on clean energy
 Every data center is matched with 100% renewable electricity, reducing your VPS's environmental footprint.
-Get started
 Manage your VPS
 with AI assistance
 Use natural language to run commands, troubleshoot issues, and handle server tasks in your web console. Get guidance as you work, with less manual effort.
@@ -535,7 +423,6 @@ Learn more
 Sorry, your browser doesn't support embedded videos.
 Full control.
 Tools to manage it
-AI web console
 Run terminal commands or use natural-language prompts to manage your VPS in your browser.
 Full root access
 Customize and manage your VPS environment with unrestricted administrative control.
@@ -545,9 +432,8 @@ Managed firewall
 Built-in firewall management protects your VPS environment from attacks and malicious traffic.
 Docker manager
 Visual controls and AI prompts simplify Docker Compose project management.
-Hostinger Agent
 Get AI guidance for setup, troubleshooting, deployment, and server management.
-Trusted by 5M+ users.
+Trusted by 5.5M+ users.
 Recommended by developers
 Gad Iradufasha
 I'm incredibly happy with Hostinger's VPS hosting! Their uptime is consistently top-notch, keeping my site running smoothly. Whenever I've needed help, their technical support team has been quick, knowledgeable, and genuinely helpful.
@@ -565,7 +451,6 @@ Martin K
 The company is doing well, I am very happy with the specific services I use through them. Not as expensive as some places with really great VPS set ups and price plans.
 Let AI manage your VPS
 Connect AI coding tools to your VPS with Hostinger Connector to deploy sites, set up domains, and handle server tasks with simple prompts.
-Get started
 Connect your agent
 VPS hosting FAQs
 What is a VPS, and what is it used for?
@@ -578,6 +463,8 @@ Game server. Launch a private multiplayer server for online games like Minecraft
 Workflow automation. Deploy n8n to connect various applications and create a custom workflow for automatic data processing, all on a centralized dashboard
 Personal large language models or AI agents. Run and tune personal large language models with Ollama, or host custom ChatGPT to assist you with specific tasks.
 For more information, check out our complete guide on virtual private servers .
+What makes Hostinger VPS AI-ready?
+Hostinger VPS is built to run AI and to be managed with AI. You can deploy AI apps and agents such as OpenClaw , Hermes Agent , and n8n in one click, and run your own large language models with Ollama. Hostinger Agent, the AI assistant in your VPS dashboard and web console, helps with setup, troubleshooting, and server management using natural-language prompts. You can also connect AI coding tools to your VPS with Hostinger Connector . An AI-powered firewall and DDoS protection help keep the infrastructure safe.
 What is KVM? What are the benefits of KVM?
 Kernel-based virtual machine (KVM) is a full virtualization solution that divides a physical server into completely independent and isolated virtual environments. We at Hostinger use this technology on all of our VPS plans.
 Unlike other virtualization technologies, KVM gives you a higher level of isolation, reliability, and customizability – ideal if your development projects demand plenty of power and flexibility.
@@ -614,12 +501,11 @@ Yes. Hostinger VPS plans run on data centers across four continents, and you can
 In the Americas, you can deploy on our VPS servers in the USA or VPS servers in Brazil . In Europe, choose from VPS servers in the UK , Germany , France , and Lithuania . For audiences in Asia, we offer VPS servers in India , Indonesia , and Malaysia .
 If your audience changes over time, you can reinstall your VPS in another data center. This permanently deletes all data, including backups and snapshots, so back up your data first.
 Hostinger
-VPS hosting
 Hosting Web hosting Shared hosting Hosting for WordPress VPS hosting Self-hosted n8n Business email Cloud hosting Hosting for WooCommerce Hosting for agencies Minecraft hosting Hermes Agent VPS OpenClaw Paperclip VPS Google Workspace
 Domain Domain name search Buy a domain Cheap domain names Free domain WHOIS Lookup DNS Propagation Checker Free SSL certificate Domain transfer Domain extensions Personal domain name Premium domains
 Tools AI Builder Drag-and-drop website builder Ecommerce Website Builder Templates Domain Name Generator Print on Demand Link in Bio Business Name Generator AI Newsletter Generator AI Logo Generator Migrate to Hostinger AI visibility checker Hostinger API Hostinger Agent
 Information Pricing Reviews Affiliate program Educational partnership Referral program Agency directory Black Friday deals Roadmap Changelog System status Trust center Sitemap EntityMap
-Company About Hostinger Our technology Newsroom Careers Blog Student discount Sustainability Principles Hostinger Restore
+Company About Hostinger Our technology Newsroom Careers Blog Student discount Sustainability Awards Principles Hostinger Restore
 Support Tutorials Knowledge Base Hostinger Academy Contact us Report abuse Hire an expert
 NPRD request policy Privacy policy Refund policy Terms of service
 and more
@@ -627,6 +513,6 @@ and more
 Prices are listed without VAT
 We care about your privacy
 This website uses cookies that are needed for the site to work properly and to get data on how you interact with it, as well as for marketing purposes. By accepting, you agree to store cookies on your device for ad targeting, personalization, and analytics as described in our Cookie policy .
-Accept all
-Reject all
-Cookie settings
+Loading Accept all
+Loading Reject all
+Loading Cookie settings

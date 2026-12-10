@@ -19,7 +19,7 @@ Prices come only from each provider's own pricing page or official public API. V
 - [Guides hub](https://vpsledger.pages.dev/guides/)
 
 ## Pricing guides
-- [Black Friday VPS deals 2026: the renewal math](https://vpsledger.pages.dev/guides/black-friday-vps-deals-2026)
+- [VPS holiday deals 2026: the renewal math (December update)](https://vpsledger.pages.dev/guides/black-friday-vps-deals-2026)
 - [Hetzner 2026 price changes: keep, rescale or move?](https://vpsledger.pages.dev/guides/hetzner-price-increase-2026)
 - [VPS price per GB RAM & per vCPU — data study](https://vpsledger.pages.dev/study/vps-price-per-gb-ram)
 - [Cheapest 2 GB VPS](https://vpsledger.pages.dev/guides/cheapest-2gb-vps)

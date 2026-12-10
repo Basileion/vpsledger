@@ -1,12 +1,13 @@
 {
- "checked": "2026-11-29",
- "season": "Black Friday / Cyber Monday 2026",
+ "checked": "2026-12-09",
+ "season": "Black Friday / holiday VPS deals 2026",
  "sale_window": {
   "start": "2026-10-19",
   "end": "2026-12-14",
   "quote": "The Hostinger Black Friday sale runs from October 19 to December 14, 2026.",
   "source": "https://www.hostinger.com/black-friday",
-  "checked": "2026-11-29"
+  "checked": "2026-12-09",
+  "snapshot": "snapshots/hostinger_black_friday_2026_12_09.txt"
  },
  "no_prepay_note": "Cheapest verified, in-stock plan per RAM tier in plans.json that bills monthly with no commitment (deal vendor excluded). OVHcloud re-read 2026-10-31 on the OVH US public catalog API: default monthly pricing, no commitment.",
  "deals": [
@@ -20,7 +21,7 @@
    "disk": "NVMe",
    "transfer_tb": 4,
    "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 14)",
+   "label": "Sale (Oct 19 – Dec 14)",
    "sale_mo": 6.49,
    "strike_mo": 19.49,
    "term_months": 24,
@@ -29,12 +30,12 @@
    "renew_months": 24,
    "renew_total": 287.76,
    "renews_same": "no",
-   "renew_quote": "Renews at $11.99/mo for the same term.",
-   "renew_assumption": "Renewal billed up front for the same 24-month term (page: “for the same term”).",
+   "renew_quote": "Renews at $11.99/mo for 24 months.",
+   "renew_assumption": "Renewal billed up front for 24 months (page: “Renews at … for 24 months”).",
    "includes": "free weekly backups",
-   "quote": "Today you pay $155.76 for 24 months. Renews at $11.99/mo for the same term.",
+   "quote": "Today you pay $155.76 for 24 months. Renews at $11.99/mo for 24 months.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -47,7 +48,7 @@
    "disk": "NVMe",
    "transfer_tb": 8,
    "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 14)",
+   "label": "Sale (Oct 19 – Dec 14)",
    "sale_mo": 8.79,
    "strike_mo": 24.49,
    "term_months": 24,
@@ -56,12 +57,12 @@
    "renew_months": 24,
    "renew_total": 359.76,
    "renews_same": "no",
-   "renew_quote": "Renews at $14.99/mo for the same term.",
-   "renew_assumption": "Renewal billed up front for the same 24-month term (page: “for the same term”).",
+   "renew_quote": "Renews at $14.99/mo for 24 months.",
+   "renew_assumption": "Renewal billed up front for 24 months (page: “Renews at … for 24 months”).",
    "includes": "free weekly backups",
-   "quote": "Today you pay $210.96 for 24 months. Renews at $14.99/mo for the same term.",
+   "quote": "Today you pay $210.96 for 24 months. Renews at $14.99/mo for 24 months.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -74,7 +75,7 @@
    "disk": "NVMe",
    "transfer_tb": 16,
    "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 14)",
+   "label": "Sale (Oct 19 – Dec 14)",
    "sale_mo": 12.99,
    "strike_mo": 42.99,
    "term_months": 24,
@@ -83,12 +84,12 @@
    "renew_months": 24,
    "renew_total": 695.76,
    "renews_same": "no",
-   "renew_quote": "Renews at $28.99/mo for the same term.",
-   "renew_assumption": "Renewal billed up front for the same 24-month term (page: “for the same term”).",
+   "renew_quote": "Renews at $28.99/mo for 24 months.",
+   "renew_assumption": "Renewal billed up front for 24 months (page: “Renews at … for 24 months”).",
    "includes": "free weekly backups",
-   "quote": "Today you pay $311.76 for 24 months. Renews at $28.99/mo for the same term.",
+   "quote": "Today you pay $311.76 for 24 months. Renews at $28.99/mo for 24 months.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -101,7 +102,7 @@
    "disk": "NVMe",
    "transfer_tb": 32,
    "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 14)",
+   "label": "Sale (Oct 19 – Dec 14)",
    "sale_mo": 25.99,
    "strike_mo": 73.99,
    "term_months": 24,
@@ -110,12 +111,12 @@
    "renew_months": 24,
    "renew_total": 1199.76,
    "renews_same": "no",
-   "renew_quote": "Renews at $49.99/mo for the same term.",
-   "renew_assumption": "Renewal billed up front for the same 24-month term (page: “for the same term”).",
+   "renew_quote": "Renews at $49.99/mo for 24 months.",
+   "renew_assumption": "Renewal billed up front for 24 months (page: “Renews at … for 24 months”).",
    "includes": "free weekly backups",
-   "quote": "Today you pay $623.76 for 24 months. Renews at $49.99/mo for the same term.",
+   "quote": "Today you pay $623.76 for 24 months. Renews at $49.99/mo for 24 months.",
    "source": "https://www.hostinger.com/vps-hosting",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "snapshot": "snapshots/www_hostinger_com_vps_hosting.txt"
   },
   {
@@ -127,8 +128,8 @@
    "disk_gb": 50,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 1), managed cloud",
+   "status": "ended",
+   "label": "Black Friday sale, ended (Oct 19 – Dec 1), managed cloud",
    "sale_mo": 22.46,
    "term_months": 12,
    "pay_today": 269.52,
@@ -142,7 +143,11 @@
    "quote": "Build #1 2 cores / 4 GB / 50 GB $54.95/mo $22.46/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
+   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt",
+   "ended_snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_ended_2026_12_09.txt",
+   "ended_quote": "the sale runs from October 19 to December 1, 2026",
+   "ended_note": "Ended Dec 1, 2026 by ScalaHosting’s own stated window (“Complete your order before December 1”); its blog post still lists these prices.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "scalahosting",
@@ -153,8 +158,8 @@
    "disk_gb": 50,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 1), managed cloud",
+   "status": "ended",
+   "label": "Black Friday sale, ended (Oct 19 – Dec 1), managed cloud",
    "sale_mo": 29.95,
    "term_months": 36,
    "pay_today": 1078.2,
@@ -168,7 +173,11 @@
    "quote": "Build #1 2 cores / 4 GB / 50 GB $54.95/mo $22.46/mo (59% off) $29.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
+   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt",
+   "ended_snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_ended_2026_12_09.txt",
+   "ended_quote": "the sale runs from October 19 to December 1, 2026",
+   "ended_note": "Ended Dec 1, 2026 by ScalaHosting’s own stated window (“Complete your order before December 1”); its blog post still lists these prices.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "scalahosting",
@@ -179,8 +188,8 @@
    "disk_gb": 100,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 1), managed cloud",
+   "status": "ended",
+   "label": "Black Friday sale, ended (Oct 19 – Dec 1), managed cloud",
    "sale_mo": 33.71,
    "term_months": 12,
    "pay_today": 404.52,
@@ -194,7 +203,11 @@
    "quote": "Build #2 4 cores / 8 GB / 100 GB $96.95/mo $33.71/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
+   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt",
+   "ended_snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_ended_2026_12_09.txt",
+   "ended_quote": "the sale runs from October 19 to December 1, 2026",
+   "ended_note": "Ended Dec 1, 2026 by ScalaHosting’s own stated window (“Complete your order before December 1”); its blog post still lists these prices.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "scalahosting",
@@ -205,8 +218,8 @@
    "disk_gb": 100,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 1), managed cloud",
+   "status": "ended",
+   "label": "Black Friday sale, ended (Oct 19 – Dec 1), managed cloud",
    "sale_mo": 61.95,
    "term_months": 36,
    "pay_today": 2230.2,
@@ -220,7 +233,11 @@
    "quote": "Build #2 4 cores / 8 GB / 100 GB $96.95/mo $33.71/mo (65% off) $61.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
+   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt",
+   "ended_snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_ended_2026_12_09.txt",
+   "ended_quote": "the sale runs from October 19 to December 1, 2026",
+   "ended_note": "Ended Dec 1, 2026 by ScalaHosting’s own stated window (“Complete your order before December 1”); its blog post still lists these prices.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "scalahosting",
@@ -231,8 +248,8 @@
    "disk_gb": 150,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 1), managed cloud",
+   "status": "ended",
+   "label": "Black Friday sale, ended (Oct 19 – Dec 1), managed cloud",
    "sale_mo": 52.46,
    "term_months": 12,
    "pay_today": 629.52,
@@ -246,7 +263,11 @@
    "quote": "Build #3 8 cores / 16 GB / 150 GB $170.95/mo $52.46/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
+   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt",
+   "ended_snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_ended_2026_12_09.txt",
+   "ended_quote": "the sale runs from October 19 to December 1, 2026",
+   "ended_note": "Ended Dec 1, 2026 by ScalaHosting’s own stated window (“Complete your order before December 1”); its blog post still lists these prices.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "scalahosting",
@@ -257,8 +278,8 @@
    "disk_gb": 150,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
-   "label": "Black Friday sale (Oct 19 – Dec 1), managed cloud",
+   "status": "ended",
+   "label": "Black Friday sale, ended (Oct 19 – Dec 1), managed cloud",
    "sale_mo": 115.95,
    "term_months": 36,
    "pay_today": 4174.2,
@@ -272,7 +293,11 @@
    "quote": "Build #3 8 cores / 16 GB / 150 GB $170.95/mo $52.46/mo (69% off) $115.95/mo",
    "source": "https://www.scalahosting.com/blog/black-friday-web-hosting-2026/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt"
+   "snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_.txt",
+   "ended_snapshot": "snapshots/www_scalahosting_com_blog_black_friday_web_hosting_2026_ended_2026_12_09.txt",
+   "ended_quote": "the sale runs from October 19 to December 1, 2026",
+   "ended_note": "Ended Dec 1, 2026 by ScalaHosting’s own stated window (“Complete your order before December 1”); its blog post still lists these prices.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "awakehost",
@@ -283,7 +308,7 @@
    "disk_gb": 80,
    "disk": "NVMe",
    "transfer_tb": 3,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday sale (Oct 13 – Nov 30), code BLACKFRIDAY30",
    "sale_mo": 17.49,
    "term_months": 1,
@@ -298,7 +323,11 @@
    "quote": "$17.49 first month",
    "source": "https://awakehost.com/black-friday/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/awakehost_com_black_friday_.txt"
+   "snapshot": "snapshots/awakehost_com_black_friday_.txt",
+   "ended_snapshot": "snapshots/awakehost_com_black_friday_ended_2026_12_09.txt",
+   "ended_quote": "Sale ended on 30 November 2026",
+   "ended_note": "Ended Nov 30, 2026. AwakeHost’s page now reads “This sale has ended.”",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "awakehost",
@@ -309,7 +338,7 @@
    "disk_gb": 160,
    "disk": "NVMe",
    "transfer_tb": 4,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday sale (Oct 13 – Nov 30), code BLACKFRIDAY30",
    "sale_mo": 34.99,
    "term_months": 1,
@@ -324,7 +353,11 @@
    "quote": "$34.99 first month",
    "source": "https://awakehost.com/black-friday/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/awakehost_com_black_friday_.txt"
+   "snapshot": "snapshots/awakehost_com_black_friday_.txt",
+   "ended_snapshot": "snapshots/awakehost_com_black_friday_ended_2026_12_09.txt",
+   "ended_quote": "Sale ended on 30 November 2026",
+   "ended_note": "Ended Nov 30, 2026. AwakeHost’s page now reads “This sale has ended.”",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "awakehost",
@@ -335,7 +368,7 @@
    "disk_gb": 320,
    "disk": "NVMe",
    "transfer_tb": 5,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday sale (Oct 13 – Nov 30), code BLACKFRIDAY30",
    "sale_mo": 69.99,
    "term_months": 1,
@@ -350,7 +383,11 @@
    "quote": "$69.99 first month",
    "source": "https://awakehost.com/black-friday/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/awakehost_com_black_friday_.txt"
+   "snapshot": "snapshots/awakehost_com_black_friday_.txt",
+   "ended_snapshot": "snapshots/awakehost_com_black_friday_ended_2026_12_09.txt",
+   "ended_quote": "Sale ended on 30 November 2026",
+   "ended_note": "Ended Nov 30, 2026. AwakeHost’s page now reads “This sale has ended.”",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "awakehost",
@@ -361,7 +398,7 @@
    "disk_gb": 640,
    "disk": "NVMe",
    "transfer_tb": 6,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday sale (Oct 13 – Nov 30), code BLACKFRIDAY30",
    "sale_mo": 139.99,
    "term_months": 1,
@@ -376,7 +413,11 @@
    "quote": "$139.99 first month",
    "source": "https://awakehost.com/black-friday/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/awakehost_com_black_friday_.txt"
+   "snapshot": "snapshots/awakehost_com_black_friday_.txt",
+   "ended_snapshot": "snapshots/awakehost_com_black_friday_ended_2026_12_09.txt",
+   "ended_quote": "Sale ended on 30 November 2026",
+   "ended_note": "Ended Nov 30, 2026. AwakeHost’s page now reads “This sale has ended.”",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "devoster",
@@ -387,7 +428,7 @@
    "disk_gb": 75,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday sale, live now: Nov 20 – Dec 2, 2026 (UTC), code BF2026",
    "sale_mo": 5.03,
    "term_months": 12,
@@ -402,7 +443,11 @@
    "quote": "$86.28 $60.40 first year",
    "source": "https://devoster.com/black-friday/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/devoster_com_black_friday_.txt"
+   "snapshot": "snapshots/devoster_com_black_friday_.txt",
+   "ended_snapshot": "snapshots/devoster_com_black_friday_ended_2026_12_09.txt",
+   "ended_quote": "Orders placed outside those dates are billed at the regular price.",
+   "ended_note": "Ended Dec 2, 2026 (23:59 UTC) by Devoster’s own stated window; its page still shows “Live now”, but orders after that date bill at the regular price.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "devoster",
@@ -413,7 +458,7 @@
    "disk_gb": 125,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday sale, live now: Nov 20 – Dec 2, 2026 (UTC), code BF2026",
    "sale_mo": 8.81,
    "term_months": 12,
@@ -428,7 +473,11 @@
    "quote": "$151.08 $105.76 first year",
    "source": "https://devoster.com/black-friday/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/devoster_com_black_friday_.txt"
+   "snapshot": "snapshots/devoster_com_black_friday_.txt",
+   "ended_snapshot": "snapshots/devoster_com_black_friday_ended_2026_12_09.txt",
+   "ended_quote": "Orders placed outside those dates are billed at the regular price.",
+   "ended_note": "Ended Dec 2, 2026 (23:59 UTC) by Devoster’s own stated window; its page still shows “Live now”, but orders after that date bill at the regular price.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "devoster",
@@ -439,7 +488,7 @@
    "disk_gb": 175,
    "disk": "NVMe",
    "transfer_tb": null,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday sale, live now: Nov 20 – Dec 2, 2026 (UTC), code BF2026",
    "sale_mo": 15.74,
    "term_months": 12,
@@ -454,7 +503,11 @@
    "quote": "$269.88 $188.92 first year",
    "source": "https://devoster.com/black-friday/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/devoster_com_black_friday_.txt"
+   "snapshot": "snapshots/devoster_com_black_friday_.txt",
+   "ended_snapshot": "snapshots/devoster_com_black_friday_ended_2026_12_09.txt",
+   "ended_quote": "Orders placed outside those dates are billed at the regular price.",
+   "ended_note": "Ended Dec 2, 2026 (23:59 UTC) by Devoster’s own stated window; its page still shows “Live now”, but orders after that date bill at the regular price.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "vm6",
@@ -465,7 +518,7 @@
    "disk_gb": 60,
    "disk": "NVMe",
    "transfer_tb": 5,
-   "status": "sold_out",
+   "status": "ended",
    "label": "Sold out as of 2026-11-29 (every code on the vendor page read “Sorry Sold Out”). Was Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
    "sale_mo": 3.01,
    "strike_mo": 6.69,
@@ -481,7 +534,11 @@
    "quote": "£27 a year",
    "source": "https://www.vm6.co.uk/promotions",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
+   "snapshot": "snapshots/www_vm6_co_uk_promotions.txt",
+   "ended_snapshot": "snapshots/www_vm6_co_uk_promotions_ended_2026_12_09.txt",
+   "ended_quote": "Sorry Sold Out",
+   "ended_note": "Sold out and past its Nov 30, 2026 end; every code still reads “Sorry Sold Out”.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "vm6",
@@ -492,7 +549,7 @@
    "disk_gb": 120,
    "disk": "NVMe",
    "transfer_tb": 8,
-   "status": "sold_out",
+   "status": "ended",
    "label": "Sold out as of 2026-11-29 (every code on the vendor page read “Sorry Sold Out”). Was Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
    "sale_mo": 5.42,
    "strike_mo": 12.05,
@@ -508,7 +565,11 @@
    "quote": "£48.60 a year",
    "source": "https://www.vm6.co.uk/promotions",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
+   "snapshot": "snapshots/www_vm6_co_uk_promotions.txt",
+   "ended_snapshot": "snapshots/www_vm6_co_uk_promotions_ended_2026_12_09.txt",
+   "ended_quote": "Sorry Sold Out",
+   "ended_note": "Sold out and past its Nov 30, 2026 end; every code still reads “Sorry Sold Out”.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "vm6",
@@ -519,7 +580,7 @@
    "disk_gb": 240,
    "disk": "NVMe",
    "transfer_tb": 12,
-   "status": "sold_out",
+   "status": "ended",
    "label": "Sold out as of 2026-11-29 (every code on the vendor page read “Sorry Sold Out”). Was Black Friday (ends Mon 30 Nov 2026 23:59 GMT), code BFVPS55 yearly",
    "sale_mo": 10.24,
    "strike_mo": 22.75,
@@ -535,7 +596,11 @@
    "quote": "£91.80 a year",
    "source": "https://www.vm6.co.uk/promotions",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_vm6_co_uk_promotions.txt"
+   "snapshot": "snapshots/www_vm6_co_uk_promotions.txt",
+   "ended_snapshot": "snapshots/www_vm6_co_uk_promotions_ended_2026_12_09.txt",
+   "ended_quote": "Sorry Sold Out",
+   "ended_note": "Sold out and past its Nov 30, 2026 end; every code still reads “Sorry Sold Out”.",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "racknerd",
@@ -546,7 +611,7 @@
    "disk_gb": 20,
    "disk": "SSD",
    "transfer_tb": 3,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
    "sale_mo": 1.33,
    "term_months": 12,
@@ -561,7 +626,11 @@
    "quote": "1 GB KVM VPS $ 15.98 /year",
    "source": "https://www.racknerd.com/specials/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt",
+   "ended_snapshot": "snapshots/www_racknerd_com_specials_ended_2026_12_09.txt",
+   "ended_quote": "$ 21.99 /year",
+   "ended_note": "Ended. racknerd.com/specials no longer shows the Black Friday prices (e.g. 1 GB $15.98/yr); it lists its regular specials again (1 GB $21.99/yr).",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "racknerd",
@@ -572,7 +641,7 @@
    "disk_gb": 30,
    "disk": "SSD",
    "transfer_tb": 6,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
    "sale_mo": 2.33,
    "term_months": 12,
@@ -587,7 +656,11 @@
    "quote": "2.5 GB KVM VPS $ 27.98 /year",
    "source": "https://www.racknerd.com/specials/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt",
+   "ended_snapshot": "snapshots/www_racknerd_com_specials_ended_2026_12_09.txt",
+   "ended_quote": "$ 21.99 /year",
+   "ended_note": "Ended. racknerd.com/specials no longer shows the Black Friday prices (e.g. 1 GB $15.98/yr); it lists its regular specials again (1 GB $21.99/yr).",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "racknerd",
@@ -598,7 +671,7 @@
    "disk_gb": 60,
    "disk": "SSD",
    "transfer_tb": 10,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
    "sale_mo": 4.0,
    "term_months": 12,
@@ -613,7 +686,11 @@
    "quote": "4 GB KVM VPS Most popular $ 47.98 /year",
    "source": "https://www.racknerd.com/specials/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt",
+   "ended_snapshot": "snapshots/www_racknerd_com_specials_ended_2026_12_09.txt",
+   "ended_quote": "$ 21.99 /year",
+   "ended_note": "Ended. racknerd.com/specials no longer shows the Black Friday prices (e.g. 1 GB $15.98/yr); it lists its regular specials again (1 GB $21.99/yr).",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "racknerd",
@@ -624,7 +701,7 @@
    "disk_gb": 85,
    "disk": "SSD",
    "transfer_tb": 15,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
    "sale_mo": 6.25,
    "term_months": 12,
@@ -639,7 +716,11 @@
    "quote": "6 GB KVM VPS $ 74.98 /year",
    "source": "https://www.racknerd.com/specials/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt",
+   "ended_snapshot": "snapshots/www_racknerd_com_specials_ended_2026_12_09.txt",
+   "ended_quote": "$ 21.99 /year",
+   "ended_note": "Ended. racknerd.com/specials no longer shows the Black Friday prices (e.g. 1 GB $15.98/yr); it lists its regular specials again (1 GB $21.99/yr).",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "racknerd",
@@ -650,7 +731,7 @@
    "disk_gb": 140,
    "disk": "SSD",
    "transfer_tb": 20,
-   "status": "live",
+   "status": "ended",
    "label": "Black Friday VPS Deals (racknerd.com/specials; page shows no end date)",
    "sale_mo": 7.92,
    "term_months": 12,
@@ -665,7 +746,11 @@
    "quote": "8 GB KVM VPS $ 94.98 /year",
    "source": "https://www.racknerd.com/specials/",
    "checked": "2026-11-29",
-   "snapshot": "snapshots/www_racknerd_com_specials_.txt"
+   "snapshot": "snapshots/www_racknerd_com_specials_.txt",
+   "ended_snapshot": "snapshots/www_racknerd_com_specials_ended_2026_12_09.txt",
+   "ended_quote": "$ 21.99 /year",
+   "ended_note": "Ended. racknerd.com/specials no longer shows the Black Friday prices (e.g. 1 GB $15.98/yr); it lists its regular specials again (1 GB $21.99/yr).",
+   "ended_checked": "2026-12-09"
   },
   {
    "provider_id": "dreamhost",
@@ -677,7 +762,7 @@
    "disk": "NVMe",
    "transfer_tb": null,
    "status": "live",
-   "label": "Black Friday sale, ends Nov 30 (page: “Black Friday · Ends Nov 30”), 2-year term",
+   "label": "Holiday Sale, ends Dec 21 (page: “Holiday Sale · Ends Dec 21”), 2-year term",
    "sale_mo": 3.99,
    "term_months": 24,
    "pay_today": 95.76,
@@ -688,9 +773,9 @@
    "renew_quote": "Auto-renews at $10.99 /mo after 2 years.",
    "renew_assumption": "Page: “The full term plus taxes are charged at checkout” (2 years × $3.99). It says it auto-renews at $10.99/mo after 2 years but not the renewal term; we assume the same 24 months billed up front.",
    "includes": "unmetered bandwidth (page), AMD EPYC, full root access",
-   "quote": "Stack 4 For lightweight apps and solo projects Black Friday First 2 years at $3.99 /mo",
+   "quote": "Stack 4 For lightweight apps and solo projects First 2 years at $3.99 /mo",
    "source": "https://www.dreamhost.com/hosting/vps/",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "snapshot": "snapshots/www_dreamhost_com_hosting_vps_.txt"
   },
   {
@@ -703,7 +788,7 @@
    "disk": "NVMe",
    "transfer_tb": null,
    "status": "live",
-   "label": "Black Friday sale, ends Nov 30 (page: “Black Friday · Ends Nov 30”), 2-year term",
+   "label": "Holiday Sale, ends Dec 21 (page: “Holiday Sale · Ends Dec 21”), 2-year term",
    "sale_mo": 6.99,
    "term_months": 24,
    "pay_today": 167.76,
@@ -714,9 +799,9 @@
    "renew_quote": "Auto-renews at $14.99 /mo after 2 years.",
    "renew_assumption": "Page: “The full term plus taxes are charged at checkout” (2 years × $6.99). It says it auto-renews at $14.99/mo after 2 years but not the renewal term; we assume the same 24 months billed up front.",
    "includes": "unmetered bandwidth (page), AMD EPYC, full root access",
-   "quote": "Stack 8 For apps running in production Black Friday First 2 years at $6.99 /mo",
+   "quote": "Stack 8 For apps running in production $6.99 /mo",
    "source": "https://www.dreamhost.com/hosting/vps/",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "snapshot": "snapshots/www_dreamhost_com_hosting_vps_.txt"
   },
   {
@@ -729,7 +814,7 @@
    "disk": "NVMe",
    "transfer_tb": null,
    "status": "live",
-   "label": "Black Friday sale, ends Nov 30 (page: “Black Friday · Ends Nov 30”), 2-year term",
+   "label": "Holiday Sale, ends Dec 21 (page: “Holiday Sale · Ends Dec 21”), 2-year term",
    "sale_mo": 11.99,
    "term_months": 24,
    "pay_today": 287.76,
@@ -740,9 +825,9 @@
    "renew_quote": "Auto-renews at $23.49 /mo after 2 years.",
    "renew_assumption": "Page: “The full term plus taxes are charged at checkout” (2 years × $11.99). It says it auto-renews at $23.49/mo after 2 years but not the renewal term; we assume the same 24 months billed up front.",
    "includes": "unmetered bandwidth (page), AMD EPYC, full root access",
-   "quote": "Stack 16 For demanding workloads and multiple services Black Friday First 2 years at $11.99 /mo",
+   "quote": "Stack 16 For demanding workloads and multiple services $11.99 /mo",
    "source": "https://www.dreamhost.com/hosting/vps/",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "snapshot": "snapshots/www_dreamhost_com_hosting_vps_.txt"
   },
   {
@@ -755,7 +840,7 @@
    "disk": "NVMe",
    "transfer_tb": null,
    "status": "live",
-   "label": "Black Friday sale, ends Nov 30 (page: “Black Friday · Ends Nov 30”), 2-year term",
+   "label": "Holiday Sale, ends Dec 21 (page: “Holiday Sale · Ends Dec 21”), 2-year term",
    "sale_mo": 23.99,
    "term_months": 24,
    "pay_today": 575.76,
@@ -766,9 +851,9 @@
    "renew_quote": "Auto-renews at $39.99 /mo after 2 years.",
    "renew_assumption": "Page: “The full term plus taxes are charged at checkout” (2 years × $23.99). It says it auto-renews at $39.99/mo after 2 years but not the renewal term; we assume the same 24 months billed up front.",
    "includes": "unmetered bandwidth (page), AMD EPYC, full root access",
-   "quote": "Black Friday First 2 years at $23.99 /mo",
+   "quote": "Stack 32 For high-traffic platforms and data-intensive apps $23.99 /mo",
    "source": "https://www.dreamhost.com/hosting/vps/",
-   "checked": "2026-11-29",
+   "checked": "2026-12-09",
    "snapshot": "snapshots/www_dreamhost_com_hosting_vps_.txt"
   }
  ],
@@ -903,23 +988,23 @@
  "watching": [
   {
    "provider": "netcup",
-   "status": "announced, no prices yet",
+   "status": "Black Week (Nov 24–28) is over; page still says “Stay tuned”, no VPS price",
    "url": "https://www.netcup.com/en/deals/black-friday",
-   "note": "Page says “Black Friday 2026 · Stay tuned”; its FAQ describes a Black Week (Nov 24–28) and says “the price of the promotion is permanently valid” (same price at renewal, except general price increases under its terms). No VPS deal or price shown yet. Re-read 2026-11-29: page still says “Stay tuned”; no VPS price shown.",
+   "note": "Re-read 2026-12-09: the Black Friday page still says “Stay tuned” and lists no VPS price. Its FAQ says Black Friday deals run until 8 pm CET on Black Friday, which has passed. Not in the table.",
    "renews_same": "yes"
   },
   {
    "provider": "Contabo",
-   "status": "Black Friday product listed: Cloud VPS Plus 2, renewal price not stated",
+   "status": "Cloud VPS Plus 2 Black Friday listing no longer shown",
    "url": "https://contabo.com/en-us/black-friday/",
-   "note": "Its Black Friday page (re-read 2026-11-29) still lists Cloud VPS Plus 2 (2 AMD EPYC vCPU / 4 GB RAM / 75 GB NVMe) at €9.00/mo for the first 24 months including taxes, still marked “this weekend only”. The page does not state the price after the first term, so it is not in the table.",
+   "note": "Re-read 2026-12-09: its Black Friday page now reads “Ready for Black Friday at Contabo?” with a newsletter sign-up, and no longer lists the Cloud VPS Plus 2 at €9.00/mo (listed Nov 29, renewal price never stated). Not in the table.",
    "renews_same": "unknown"
   },
   {
    "provider": "Devoster",
-   "status": "live, rows above",
+   "status": "ended Dec 2, rows above (Ended)",
    "url": "https://devoster.com/black-friday/",
-   "note": "Page says “Live now”; runs Nov 20 – Dec 2, 2026 (UTC) with code BF2026.",
+   "note": "Ran Nov 20 – Dec 2, 2026 (UTC) with code BF2026; the window has passed (see Ended table).",
    "renews_same": "no"
   },
   {
@@ -974,25 +1059,21 @@
  ],
  "rechecks": [
   {
-   "date": "2026-11-30",
-   "label": "Cyber Monday"
+   "date": "2026-12-14",
+   "label": "Hostinger sale end"
   },
   {
-   "date": "2026-12-02",
-   "label": "Devoster sale end"
+   "date": "2026-12-21",
+   "label": "DreamHost Holiday Sale end"
   }
  ],
  "changed_since": {
-  "date": "2026-11-07",
+  "date": "2026-11-29",
   "items": [
-   "Nov 29 afternoon re-read of Hostinger, RackNerd, DreamHost, ScalaHosting, AwakeHost, Devoster, VM6, Contabo and netcup: sale and renewal prices unchanged from the morning check. VM6 E4/E8/E16 codes still read “Sorry Sold Out”. Contabo Cloud VPS Plus 2 is still listed at €9.00/mo for the first 24 months and still marked “this weekend only” (renewal price still not stated). netcup still says “Stay tuned”.",
-   "Nov 29: Every VM6 promo code on the vendor page (E4, E8 and E16, annual and biennial) read “Sorry Sold Out”. The historical sale and renewal prices stay in the table, labeled sold out, and are no longer counted as lowest cash cost or as still selling. Of the 7 vendors in this guide, only RackNerd is still selling a price that does not expire.",
-   "RackNerd now headlines these as “Black Friday VPS Deals” with different plans and prices: 1 GB $21.99 → $15.98/yr, 4 GB $59.99 → $47.98/yr (now 4 vCPU, 60 GB, 10 TB), 6 GB $89.99 → $74.98/yr, 8 GB $119.99 → $94.98/yr (now 6 vCPU, 140 GB). The 2 GB plan ($35.99) is now a 2.5 GB plan at $27.98/yr. Renewal wording unchanged.",
-   "DreamHost added: its VPS page now shows a Black Friday sale (ends Nov 30): first 2 years at $3.99/mo for Stack 4 (2 vCPU / 4 GB), auto-renewing at $10.99/mo after 2 years; Stack 8, 16 and 32 are listed too. The full 24-month term is charged at checkout. Our ledger rows for DreamHost Stack 4 and 16 (3-month intro $8.99 and $22.99, read Nov 7) were not re-read; the page no longer shows that intro.",
-   "Devoster’s sale is now live (it was announced on Nov 7): Nov 20 – Dec 2, 2026 (UTC), code BF2026.",
-   "Contabo added a Black Friday product (Cloud VPS Plus 2, €9.00/mo for the first 24 months, “this weekend only”). It does not state the price after that term, so it is under Watching, not in the table.",
-   "Bluehost rows removed: its page now shows a bot-verification screen to our checker, so we can’t re-read it.",
-   "Hostinger, ScalaHosting, AwakeHost and VM6 prices and renewal quotes were re-read and are unchanged."
+   "Dec 9 re-read of every vendor page in this guide. Still selling: Hostinger (sale to Dec 14, prices and renewals unchanged; its renewal wording is now “for 24 months” instead of “for the same term”) and DreamHost (now a “Holiday Sale · Ends Dec 21”; same prices, so the end date moved from Nov 30 to Dec 21).",
+   "Ended: AwakeHost (sale ended Nov 30), ScalaHosting (Dec 1) and Devoster (Dec 2) by their own stated dates; RackNerd’s page no longer shows its Black Friday prices (regular specials again: 1 GB $21.99/yr); VM6 stays sold out. These rows moved to an Ended table and are no longer counted as still selling or as lowest cash cost.",
+   "Contabo’s Black Friday page no longer lists the Cloud VPS Plus 2; netcup still shows “Stay tuned” with no VPS price."
   ]
- }
+ },
+ "checked_no_bf_date": "2026-11-29"
 }
