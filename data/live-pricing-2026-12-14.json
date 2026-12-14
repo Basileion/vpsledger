@@ -1,0 +1,239 @@
+{
+ "read": "2026-12-14",
+ "digitalocean": {
+  "source": "https://www.digitalocean.com/pricing/droplets",
+  "docs": {
+   "bandwidth": "https://docs.digitalocean.com/platform/billing/bandwidth/",
+   "backups": "https://docs.digitalocean.com/products/backups/details/pricing/"
+  },
+  "label": "Basic (shared CPU) Droplets",
+  "transferUnit": "GiB",
+  "backupPct": 20,
+  "rows": [
+   {
+    "ram": "512 MiB",
+    "vcpu": 1,
+    "disk": "10 GiB",
+    "transfer": "500 GiB",
+    "price": 4
+   },
+   {
+    "ram": "1 GiB",
+    "vcpu": 1,
+    "disk": "25 GiB",
+    "transfer": "1,000 GiB",
+    "price": 6
+   },
+   {
+    "ram": "2 GiB",
+    "vcpu": 1,
+    "disk": "50 GiB",
+    "transfer": "2,000 GiB",
+    "price": 12
+   },
+   {
+    "ram": "2 GiB",
+    "vcpu": 2,
+    "disk": "60 GiB",
+    "transfer": "3,000 GiB",
+    "price": 18
+   },
+   {
+    "ram": "4 GiB",
+    "vcpu": 2,
+    "disk": "80 GiB",
+    "transfer": "4,000 GiB",
+    "price": 24
+   },
+   {
+    "ram": "8 GiB",
+    "vcpu": 4,
+    "disk": "160 GiB",
+    "transfer": "5,000 GiB",
+    "price": 48
+   },
+   {
+    "ram": "16 GiB",
+    "vcpu": 8,
+    "disk": "320 GiB",
+    "transfer": "6,000 GiB",
+    "price": 96
+   }
+  ]
+ },
+ "vultr": {
+  "source": "https://api.vultr.com/v2/plans?type=vc2",
+  "docs": {
+   "backups": "https://docs.vultr.com/support/platform/billing/how-much-does-it-cost-to-enable-automatic-backups",
+   "overage": "https://docs.vultr.com/support/platform/billing/what-is-the-bandwidth-overage-rate"
+  },
+  "label": "Cloud Compute (regular, vc2)",
+  "backupPct": 20,
+  "rows": [
+   {
+    "id": "vc2-1c-0.5gb-v6",
+    "ram": "512 MB",
+    "vcpu": 1,
+    "disk": "10 GB",
+    "transfer": "512 GB",
+    "price": 2.5,
+    "locations": 2
+   },
+   {
+    "id": "vc2-1c-0.5gb",
+    "ram": "512 MB",
+    "vcpu": 1,
+    "disk": "10 GB",
+    "transfer": "512 GB",
+    "price": 3.5,
+    "locations": 1
+   },
+   {
+    "id": "vc2-1c-1gb",
+    "ram": "1 GB",
+    "vcpu": 1,
+    "disk": "25 GB",
+    "transfer": "1024 GB",
+    "price": 5,
+    "locations": 30
+   },
+   {
+    "id": "vc2-1c-2gb",
+    "ram": "2 GB",
+    "vcpu": 1,
+    "disk": "55 GB",
+    "transfer": "2048 GB",
+    "price": 10,
+    "locations": 31
+   },
+   {
+    "id": "vc2-2c-2gb",
+    "ram": "2 GB",
+    "vcpu": 2,
+    "disk": "65 GB",
+    "transfer": "3072 GB",
+    "price": 15,
+    "locations": 31
+   },
+   {
+    "id": "vc2-2c-4gb",
+    "ram": "4 GB",
+    "vcpu": 2,
+    "disk": "80 GB",
+    "transfer": "3072 GB",
+    "price": 20,
+    "locations": 31
+   },
+   {
+    "id": "vc2-4c-8gb",
+    "ram": "8 GB",
+    "vcpu": 4,
+    "disk": "160 GB",
+    "transfer": "4096 GB",
+    "price": 40,
+    "locations": 31
+   },
+   {
+    "id": "vc2-6c-16gb",
+    "ram": "16 GB",
+    "vcpu": 6,
+    "disk": "320 GB",
+    "transfer": "5120 GB",
+    "price": 80,
+    "locations": 31
+   },
+   {
+    "id": "vc2-8c-32gb",
+    "ram": "32 GB",
+    "vcpu": 8,
+    "disk": "640 GB",
+    "transfer": "6144 GB",
+    "price": 160,
+    "locations": 31
+   }
+  ]
+ },
+ "linode": {
+  "source": "https://api.linode.com/v4/linode/types",
+  "docs": {
+   "transfer": "https://api.linode.com/v4/network-transfer/prices",
+   "netdoc": "https://techdocs.akamai.com/cloud-computing/docs/network-transfer-usage-and-costs",
+   "pricing": "https://www.linode.com/pricing/"
+  },
+  "label": "Shared CPU (Nanode / Linode)",
+  "rows": [
+   {
+    "id": "g6-nanode-1",
+    "name": "Nanode 1GB",
+    "ram": "1 GB",
+    "vcpu": 1,
+    "disk": "25 GB",
+    "transfer": "1000 GB",
+    "price": 5,
+    "backup": 2,
+    "jakarta": 6,
+    "saoPaulo": 7
+   },
+   {
+    "id": "g6-standard-1",
+    "name": "Linode 2GB",
+    "ram": "2 GB",
+    "vcpu": 1,
+    "disk": "50 GB",
+    "transfer": "2000 GB",
+    "price": 12,
+    "backup": 2.5,
+    "jakarta": 14.4,
+    "saoPaulo": 16.8
+   },
+   {
+    "id": "g6-standard-2",
+    "name": "Linode 4GB",
+    "ram": "4 GB",
+    "vcpu": 2,
+    "disk": "80 GB",
+    "transfer": "4000 GB",
+    "price": 24,
+    "backup": 5,
+    "jakarta": 28.8,
+    "saoPaulo": 33.6
+   },
+   {
+    "id": "g6-standard-4",
+    "name": "Linode 8GB",
+    "ram": "8 GB",
+    "vcpu": 4,
+    "disk": "160 GB",
+    "transfer": "5000 GB",
+    "price": 48,
+    "backup": 10,
+    "jakarta": 57.6,
+    "saoPaulo": 67.2
+   },
+   {
+    "id": "g6-standard-6",
+    "name": "Linode 16GB",
+    "ram": "16 GB",
+    "vcpu": 6,
+    "disk": "320 GB",
+    "transfer": "8000 GB",
+    "price": 96,
+    "backup": 20,
+    "jakarta": 115.2,
+    "saoPaulo": 134.4
+   },
+   {
+    "id": "g6-standard-8",
+    "name": "Linode 32GB",
+    "ram": "32 GB",
+    "vcpu": 8,
+    "disk": "640 GB",
+    "transfer": "16000 GB",
+    "price": 192,
+    "backup": 40,
+    "jakarta": 230.4,
+    "saoPaulo": 268.8
+   }
+  ]
+ }
+}

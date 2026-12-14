@@ -25,7 +25,7 @@
 - checked: 2026-10-31
 - ipv4: 0 (unverified)
 - backup: see plan% (verified)
-- overage: 0.005 (unverified)
+- overage: 0.005 (verified)
 
 ### Hetzner
 - id: hetzner

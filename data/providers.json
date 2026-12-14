@@ -49,8 +49,9 @@
    "backup_s": "verified",
    "backup_n": "Backups priced per plan via official API",
    "overage": 0.005,
-   "overage_s": "unverified",
-   "overage_n": "$0.005/GB overage (confirm)"
+   "overage_s": "verified",
+   "overage_n": "$0.005/GB outbound beyond the pooled allowance in most regions (Linode network-transfer price API, read 2026-12-14); Jakarta $0.015, Sao Paulo $0.007",
+   "overage_src": "https://api.linode.com/v4/network-transfer/prices"
   }
  },
  {

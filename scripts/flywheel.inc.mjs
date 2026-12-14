@@ -1,6 +1,7 @@
 // Programmatic SEO + GEO flywheel for VPSLedger. Cross-links O11y Watch where relevant.
 import bfPage from './bf.inc.mjs';
 import hzPage from './hz2026.inc.mjs';
+import liveEnrichFn from './live-pricing.inc.mjs';
 export default function flywheel(ctx){
 const {STUDY,providers,plans,changes,P,page:page0,W,SITE,NAME,esc,usd,yr,tco,ver,verBuy=ver,unavail=()=>false,lastChecked,EG,SPECS,equiv,rankFor,mailBox,meth,asOf,FX,FX_EUR_USD,tag,aff,soldTxt=()=>'Sold out',regionShort=()=>'',hzUsNote=()=>''}=ctx;
 const HZ26='/guides/hetzner-price-increase-2026';const hz26Box=`<div class="panel" style="border-style:dashed"><div class="eyebrow">Hetzner 2026 price changes</div><p><b>Already on Hetzner?</b> Prices rose on Apr 1 and again on Jun 15, 2026 for new orders and any rescale. <a href="${HZ26}">Keep, rescale or move: the sourced timeline and true-cost math</a>.</p></div>`;
@@ -17,6 +18,7 @@ const crumbLd=(parts)=>({'@context':'https://schema.org','@type':'BreadcrumbList
 const keyStats=(items)=>`<div class="panel"><div class="eyebrow">Key stats</div><ul style="margin:10px 0 0;padding-left:18px">${items.map(([k,v])=>`<li><b>${esc(k)}:</b> ${esc(v)}</li>`).join('')}</ul><p class="note" style="margin-top:10px">Last verified ${lastChecked}. ${meth}.</p></div>`;
 const cite=(label)=>`<div class="panel"><h3 class="h3">Cite this</h3><p class="note">CC BY 4.0 — please attribute “${NAME}” with a link to ${SITE}/.</p><pre style="white-space:pre-wrap;font-size:12px">${esc(`Data: ${label}. Source: ${NAME} (${SITE}). License: CC BY 4.0.`)}</pre></div>`;
 const o11yNote=(topic)=>`<div class="panel" style="border-style:dashed"><div class="eyebrow">Related · observability cost</div><p class="mut">Monitoring your VPS fleet? See what observability costs on <a href="${O11Y}/guides/">O11y Watch pricing guides</a> (${topic}).</p></div>`;
+const LIVE=liveEnrichFn(ctx.root,esc);
 const hub=[];const altBuilt=new Set(); // RT-20261031-51: only link alternatives guides that exist
 
 // Cheapest by RAM
@@ -287,13 +289,15 @@ for(const pid of ['digitalocean','vultr','linode','ovhcloud','lightsail','hostin
     ['Last verified?', pr.checked],
     ['How are fees counted?', `IPv4 ${pr.fees.ipv4==null?'not published':usd(pr.fees.ipv4)+'/mo'}; backups ${pr.fees.backup_pct!=null?pr.fees.backup_pct+'%':'see plan'}; overage ${pr.fees.overage==null?'not published':'$'+pr.fees.overage+'/GB'}.`],
   ];
-  page({file,og:'p-'+pid,title:`${pr.name} VPS pricing (${pr.checked.slice(0,4)}) — true monthly cost | ${NAME}`,desc:answer.slice(0,155),ld:[
+  const LX=LIVE[pid];
+  if(LX){faq.splice(0,faq.length,...LX.faq,faq[2]);}
+  page({file,og:'p-'+pid,title:LX?LX.title:`${pr.name} VPS pricing (${pr.checked.slice(0,4)}) — true monthly cost | ${NAME}`,desc:LX?LX.desc:answer.slice(0,155),ld:[
     ORG, crumbLd([{label:'Home',href:'/'},{label:'Guides',href:'/guides/'},{label:`${pr.name} pricing`,href:'/'+file}]),
     {'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}
   ],body:`
 ${crumbs([{href:'/',label:'Home'},{href:'/guides/',label:'Guides'},{href:'/'+file,label:`${pr.name} pricing`}])}
-<section class="hero"><div class="eyebrow">Provider pricing · checked ${esc(pr.checked)}</div><h1>${esc(pr.name)} VPS pricing</h1>
-<p class="lede"><b>Answer:</b> ${esc(answer)}</p></section>
+<section class="hero"><div class="eyebrow">${LX?esc(LX.eyebrow):'Provider pricing · checked '+esc(pr.checked)}</div><h1>${LX?esc(LX.h1):esc(pr.name)+' VPS pricing'}</h1>
+<p class="lede"><b>Answer:</b> ${esc(LX?LX.answer:answer)}</p></section>
 ${keyStats([
   ['Cheapest orderable true / mo', cheapest?`${cheapest.p.plan} — ${usd(cheapest.t.total)}`:'none orderable (all tracked plans sold out)'],
   ['Verified plans', String(vps.length)],
@@ -301,6 +305,7 @@ ${keyStats([
   ['Last verified', pr.checked],
   ['Source', pr.source],
 ])}
+${LX?LX.html+'<h2>VPSLedger true-cost view</h2><p class="mut">Our ledger adds backups and overage at '+EG+' TB egress, so you see what you actually pay for the tracked plans:</p>':''}
 <div class="tbl"><table><thead><tr><th>Plan</th><th class="n">vCPU</th><th class="n">RAM</th><th class="n">List</th><th class="n">Intro</th><th class="n">True @${EG}TB</th><th>Status</th></tr></thead><tbody>
 ${vps.map(p=>{const t=tco(p,EG,true,true);return `<tr><td>${esc(p.plan)}</td><td class="n">${p.vcpu??'—'}</td><td class="n">${p.ram_gb??'—'}</td><td class="n">${p.currency==='EUR'?'€':'$'}${p.price_mo.toFixed(2)}</td><td class="n">${p.promo_mo?'$'+p.promo_mo.toFixed(2):'—'}</td><td class="n">${usd(t?.total)}</td><td>${tag(p.status,p)}</td></tr>`}).join('')}
 </tbody></table></div>
