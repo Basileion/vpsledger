@@ -136,3 +136,27 @@ body.embed main,#embed-main{padding-top:12px}
 @media(max-width:600px){.tbl.cards td>span{min-width:0;overflow-wrap:anywhere}.tbl.cards td.wrap,.tbl.cards td.q{min-width:0}}
 
 .bfbar{background:var(--surface);border-bottom:1px solid var(--line);font-size:.9rem}.bfbar .wrap{padding-top:8px;padding-bottom:8px}.bfbar a{text-decoration:none}.bfbar a:hover{text-decoration:underline}
+/* ACT-20261219-V2-01: Workload Sizing & Monthly Cost Calculator on /compare/ */
+.sizing{margin:0 0 var(--s5);padding:var(--s5)}
+.sz-title{font:600 var(--t-2xl)/1.15 var(--f-serif);letter-spacing:-.02em;margin:6px 0 8px}
+.sz-lede{font-size:var(--t-md);max-width:72ch;margin:0 0 var(--s4)}
+.sz-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:0 0 var(--s3)}
+.sz-plabel{align-self:center;font:600 var(--t-xs)/1.4 var(--f-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-right:4px}
+.sz-preset{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:44px;padding:8px 14px;border:1px solid var(--line-2);border-radius:var(--r-sm);background:var(--surface);color:var(--ink);cursor:pointer;font:500 13px/1.3 var(--f-sans);transition:border-color var(--dur),background-color var(--dur)}
+.sz-preset b{font-weight:600;font-size:14px}.sz-preset span{color:var(--mut);font-variant-numeric:tabular-nums}
+.sz-preset:hover{border-color:var(--ink);background:var(--surface-3)}
+.sz-preset[aria-pressed=true]{border-color:var(--acc);background:var(--acc-soft);box-shadow:inset 0 0 0 1px var(--acc)}
+.sz-controls{margin:0 0 var(--s3)}.sz-controls label{min-width:0}.sz-controls select,.sz-controls input{max-width:100%}
+.sz-bw{display:flex;gap:6px}.sz-bw input{width:96px;min-width:0;flex:1 1 80px}.sz-bw select{min-width:0;width:84px}
+.sz-summary{margin:var(--s3) 0 var(--s2);font-size:var(--t-sm);color:var(--ink-2)}.sz-summary b{font:600 var(--t-lg)/1.3 var(--f-serif);color:var(--ink)}
+.sz-tbl{margin-top:var(--s2)}.sz-tbl td .tag{margin-left:4px}
+.sizing .sz-tbl th,.sizing .sz-tbl td{padding:12px 10px}.sizing .sz-tbl th:first-child,.sizing .sz-tbl td:first-child{padding-left:14px}.sizing .sz-tbl th:last-child,.sizing .sz-tbl td:last-child{padding-right:14px}
+.sizing .sz-tbl td:nth-child(3),.sizing .sz-tbl td:nth-child(4),.sizing .sz-tbl td:nth-child(5){white-space:normal;min-width:104px}
+.sz-cmp{margin-left:6px;font-size:12px}
+.sz-tbl tr.sz-sep td{background:var(--surface-2);color:var(--mut);font-size:13px;white-space:normal}
+.sizing .note{margin:var(--s2) 0 0}.sz-excluded{color:var(--ink-2)}
+.sz-pairs-h{margin-top:var(--s5)}
+@media(max-width:600px){.sizing{padding:var(--s3)}.sz-title{font-size:24px}.sz-preset{flex:1 1 calc(50% - 8px)}.sz-controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sz-controls label:nth-child(3),.sz-controls label:nth-child(4),.sz-controls label.chk{grid-column:1/-1}.sz-controls label.chk input[type=checkbox]{width:18px;flex:0 0 18px}.sz-controls select,.sz-controls input{width:100%;min-width:0}.sz-bw input{width:auto}.sz-tbl tr.sz-sep td::before{content:none}.sz-tbl td[data-label="Plan"]{font-size:15px}}
+@media(max-width:600px){.sizing .sz-tbl td,.sizing .sz-tbl td:first-child,.sizing .sz-tbl td:last-child{padding:7px 0}}
+/* Compact the sizing table so all columns fit the content width on desktop; narrower screens scroll inside the table wrapper */
+@media(min-width:601px){.sizing .sz-tbl table{font-size:13px}.sizing .sz-tbl th,.sizing .sz-tbl td{padding:10px 6px}.sizing .sz-tbl th{letter-spacing:.04em;white-space:normal;vertical-align:bottom}.sizing .sz-tbl td:nth-child(2){white-space:normal;min-width:150px}.sizing .sz-tbl td:nth-child(3),.sizing .sz-tbl td:nth-child(4),.sizing .sz-tbl td:nth-child(5){min-width:0}.sizing .sz-tbl td:nth-child(4){max-width:96px}.sz-cmp{display:block;margin-left:0;margin-top:2px}}
