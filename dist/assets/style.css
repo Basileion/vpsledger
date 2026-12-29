@@ -160,3 +160,7 @@ body.embed main,#embed-main{padding-top:12px}
 @media(max-width:600px){.sizing .sz-tbl td,.sizing .sz-tbl td:first-child,.sizing .sz-tbl td:last-child{padding:7px 0}}
 /* Compact the sizing table so all columns fit the content width on desktop; narrower screens scroll inside the table wrapper */
 @media(min-width:601px){.sizing .sz-tbl table{font-size:13px}.sizing .sz-tbl th,.sizing .sz-tbl td{padding:10px 6px}.sizing .sz-tbl th{letter-spacing:.04em;white-space:normal;vertical-align:bottom}.sizing .sz-tbl td:nth-child(2){white-space:normal;min-width:150px}.sizing .sz-tbl td:nth-child(3),.sizing .sz-tbl td:nth-child(4),.sizing .sz-tbl td:nth-child(5){min-width:0}.sizing .sz-tbl td:nth-child(4){max-width:96px}.sz-cmp{display:block;margin-left:0;margin-top:2px}}
+
+/* GB-44 CRO 2026-12-29: 44px minimum tap targets on touch screens; hero CTA spacing */
+@media(pointer:coarse){.btn{min-height:44px}.signup input,.signup button,.filters input,.filters select{min-height:44px}}
+.hero .cta-row{margin-top:var(--s3)}
