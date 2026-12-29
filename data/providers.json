@@ -285,7 +285,7 @@
   "id": "fuerza",
   "name": "FUERZA",
   "source": "https://www.fuerza.cloud/vps/offers/",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "fees": {
    "ipv4": 0,
    "ipv4_s": "verified",
@@ -297,8 +297,8 @@
    "backup_src": "https://www.fuerza.cloud/vps/",
    "overage": null,
    "overage_s": "unverified",
-   "overage_n": "Short Stack and Double Stack include 1 TB/month of combined inbound and outbound traffic; each additional 1 TB block costs S$25 and is added automatically to the following month\u2019s invoice (FUERZA terms, read 2026-12-28). No USD rate is recorded, so totals above that allowance are not calculated. Allowances and overage for the larger plans are not published.",
-   "overage_src": "https://www.fuerza.cloud/terms/"
+   "overage_n": "All five standard Singapore plans include 1 TB/month of combined inbound and outbound traffic; each additional 1 TB block costs S$25 and is added automatically to the next invoice (FUERZA official catalog feed, read 2026-12-29). No USD rate is recorded, so totals above that allowance are not calculated.",
+   "overage_src": "https://www.fuerza.cloud/vps/catalog/hosting.json"
   }
  }
 ]

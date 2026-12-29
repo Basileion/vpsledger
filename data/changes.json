@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-29",
+    "observed": "2026-12-29",
+    "provider": "FUERZA",
+    "kind": "update",
+    "summary": "FUERZA confirmed, and its official catalog feed shows, that all five standard Singapore plans include 1 TB/month of combined inbound and outbound traffic and a 200 Mbps guaranteed connection, with additional 1 TB blocks at S$25. The 16, 24 and 32 GB plans are out of stock according to the feed checked 2026-12-29.",
+    "source": "https://www.fuerza.cloud/vps/catalog/hosting.json",
+    "plans": [
+      "fuerza-short-stack",
+      "fuerza-double-stack",
+      "fuerza-8-vcpu-16-gb",
+      "fuerza-12-vcpu-24-gb",
+      "fuerza-16-vcpu-32-gb"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "observed": "2026-12-29",
+    "provider": "YINNET",
+    "kind": "update",
+    "summary": "YINNET confirmed by email on 2026-12-29 the standard monthly base prices for 20 plans in the US, Japan, Singapore, South Korea and Taiwan. All match the starting prices on its public pages. Those plans remain unranked as verified because the public pages still show starting prices.",
+    "source": "https://www.yin-net.com/index.php?language=english&rp=/store/isp-vps",
+    "plans": [
+      "yinnet-us-vps-1",
+      "yinnet-us-vps-2",
+      "yinnet-us-vps-3",
+      "yinnet-us-vps-4",
+      "yinnet-japan-vps-1",
+      "yinnet-japan-vps-2",
+      "yinnet-japan-vps-3",
+      "yinnet-japan-vps-4",
+      "yinnet-singapore-vps-1",
+      "yinnet-singapore-vps-2",
+      "yinnet-singapore-vps-3",
+      "yinnet-singapore-vps-4",
+      "yinnet-south-korea-vps-1",
+      "yinnet-south-korea-vps-2",
+      "yinnet-south-korea-vps-3",
+      "yinnet-south-korea-vps-4",
+      "yinnet-taiwan-vps-1",
+      "yinnet-taiwan-vps-2",
+      "yinnet-taiwan-vps-3",
+      "yinnet-taiwan-vps-4"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "observed": "2026-12-29",
+    "provider": "YINNET",
+    "kind": "availability",
+    "summary": "Singapore VPS 2 is sold out: the official page showed 0 available on 2026-12-29, down from 1 on 2026-12-28.",
+    "source": "https://www.yin-net.com/index.php?language=english&rp=/store/sgvps",
+    "plans": [
+      "yinnet-singapore-vps-2"
+    ]
+  },
+  {
     "date": "2026-12-28",
     "observed": "2026-12-28",
     "provider": "YINNET",
