@@ -1,0 +1,145 @@
+Virtual servers, hosted in Singapore
+A home for
+your next build.
+Run your websites, applications, AI agents and self-hosted software on a VPS in Singapore. Choose the resources, Linux operating system and billing term that suit your project.
+Choose your VPS WhatsApp Paul
+Starting at $11.99 /month 4 vCPU · 8GB RAM · 160GB SSD. Billed monthly, before tax. VPS Offers
+Websites & stores Apps & containers AI agents & tools Tools for your team
+Built on server hardware from HPE Your choice of Linux. One dedicated public IPv4 and one public IPv6 included.
+Websites and stores
+Host a business website, a client project or an online store.
+Applications and APIs
+Run your application backend, APIs and containers.
+Databases and backends
+Set up a database or a backend for your own application.
+AI agents and tools
+Host AI assistants, chat interfaces and workflows connected to your chosen model provider.
+Tools for your team
+Self-host your code, files and collaboration tools.
+Your apps. Your AI tools. Your VPS.
+OpenClaw
+WordPress
+Docker
+Open WebUI
+Nextcloud
+PostgreSQL
+AnythingLLM
+Supabase
+GitLab
+MariaDB
+Choose software to suit your server’s resources. Application setup, licences and any model-provider usage are separate.
+Monthly Yearly 2 years
+4 vCPU
+8GB RAM
+160GB SSD
+1 dedicated IPv4 | 1 IPv6
+Monthly price
+$11.99 /mo
+$11.99 billed monthly
+Configure VPS Recommended
+8 vCPU
+16GB RAM
+320GB SSD
+$23.99 /mo
+$23.99 billed monthly
+Configure VPS
+12 vCPU
+24GB RAM
+480GB SSD
+$35.99 /mo
+$35.99 billed monthly
+16 vCPU
+32GB RAM
+640GB SSD
+$47.99 /mo
+$47.99 billed monthly
+Yearly and two-year terms are paid upfront. Monthly equivalents are shown for comparison. Prices exclude tax and optional upgrades.
+8 vCPU 16GB RAM
+Ubuntu LTS
+Monthly price $23.99 $23.99 /month
+No introductory renewal increase. We’ll notify you before any platform-wide price change applies at renewal.
+Continue to checkout
+Billing cycle Monthly $23.99 /mo Save 10% or more Yearly $20.99 /mo Save 20% or more 2 years $18.99 /mo
+Save at least 10% yearly or 20% every two years on your selected configuration. Both terms are paid upfront.
+Resources 4 vCPU 8GB RAM 8 vCPU 16GB RAM 12 vCPU 24GB RAM 16 vCPU 32GB RAM
+No more than two vCPUs per physical CPU core.
+RAM − GB +
+8GB included · Add RAM in 2GB steps
+SSD storage − GB +
+320GB included · next 50GB +$4/mo 320GB SSD
+Additional dedicated IPv4 − +
+US$1.50 each per month · up to 5 additional addresses
+Public IPs included 1 dedicated IPv4 | 1 IPv6
+Operating system
+Ubuntu
+Debian
+AlmaLinux
+Rocky Linux
+Apps to install Optional Choose apps Select any apps you’d like us to set up. Setup, licences and AI-provider usage are arranged separately from your VPS plan.
+Applications to request AI & automation
+OpenClaw Open WebUI AnythingLLM n8n
+Websites & stores
+WordPress WooCommerce
+Databases & backends
+PostgreSQL MySQL MariaDB Supabase
+Development & team tools
+Docker GitLab Nextcloud
+Select more than one, or leave this empty. Clear selection
+10 Gbps shared facility network
+Hardware HPE
+8 vCPU, 16GB RAM, 320GB SSD. $23.99 billed monthly, before tax.
+Resources for your workload
+Choose 4–16 vCPU with 8–32GB RAM. Included RAM and SSD storage scale with the CPU size. Add extra RAM in 2GB steps.
+SSD storage included
+Start with 160GB, rising to 640GB on the largest size. Add extra storage in 50GB steps.
+Public IPv4 and IPv6
+One dedicated public IPv4 and one public IPv6 address are included. We email your connection details when it’s ready.
+Your choice of Linux
+Select Ubuntu LTS, Debian, AlmaLinux or Rocky Linux. We prepare the server with your chosen operating system.
+Singapore hosting
+Your server runs in our Singapore facility, connected through the shared 10 Gbps facility network. Ping test · Download test
+Clear billing and renewal
+Pay monthly, yearly or every two years. No introductory renewal increase. We’ll notify you before any platform-wide price change applies at renewal.
+Clear
+Getting started Access & security Moving & resizing Backups & network Billing & cancellation
+Getting started
+What is included with my VPS? + The starting VPS has 4 vCPU, 8 GB RAM, 160 GB SSD and one dedicated public IPv4 and one public IPv6 address. Larger sizes and extra RAM or storage are available in the configurator. You choose the Linux operating system; we prepare the VPS and email your access details.
+Where is my VPS hosted? + Your VPS is hosted in Singapore. Changing your country or display currency does not move it. External services you connect may process data in other countries.
+Which operating systems can I choose? + Choose Ubuntu LTS, Debian, AlmaLinux or Rocky Linux. We prepare the selected operating system. Ask before ordering if you need another OS, a particular version or a custom installation.
+What can I run on it? + Run compatible Linux software such as websites, APIs, databases and self-hosted business tools, within your chosen resources. Check software requirements and licences first. App installation, migration and ongoing management can be arranged separately.
+What happens after I pay? + Our team prepares the selected configuration and emails the access details and first steps when it is ready. Your private order page keeps the order details and contact options together.
+Access & security
+How do I connect using SSH? + Use an SSH client on your computer with the public IP address, SSH port, account and authentication details supplied in your handover email. Tell us during setup if you want to use your own SSH public key. Never send your private key through an enquiry form or chat.
+Will I have root or administrator access? + You administer your VPS rather than sharing a website control panel. Tell us whether you need direct root login, a sudo account or SSH-key-only access so we can confirm the access arrangement before handover. App-specific accounts are separate from Linux administrator access.
+Who handles updates and security? + For a standard VPS, you manage the operating system, apps, updates, credentials and workload security. FUERZA manages its underlying hosting infrastructure. Ongoing updates, security work or application support require an agreed managed-service scope.
+Can I set up a firewall and HTTPS? + You can configure Linux firewall rules and use HTTPS certificates for compatible applications. Keep SSH access allowed while changing rules. If you want us to configure or maintain these for you, ask for that scope before setup.
+Can my team access the VPS? + You can create separate Linux or app accounts where the software supports them. Give each person only the access they need and keep credentials private.
+Moving & resizing
+Can you migrate an existing website or app? + Ask us to review the current setup, data size and access requirements before ordering migration work. We will confirm what can move, any charges and the cutover plan. Migration is not automatically included in the VPS resource price.
+Can I upgrade CPU or RAM later? + Contact us with your order reference and the size you need. We check availability, confirm the price and agree when to make the change. Do not assume a resize is instant or can happen without a restart.
+Can I add more SSD storage? + Yes. Extra storage is offered in 50 GB steps in the configurator. For an existing VPS, contact us to confirm the change and any disk or filesystem work. Storage expansion and shrinking a disk are different operations; do not assume an expanded disk can be reduced later.
+Which public IP addresses are included? + Every VPS includes one dedicated public IPv4 and one public IPv6 address at no extra charge. You can add up to five more dedicated IPv4 addresses. The configurator shows the monthly price per address. Your handover email lists your addresses and SSH details.
+Can I reinstall the OS or move to a smaller plan? + Contact us first so we can confirm the options, cost and schedule. Reinstallation can erase the existing environment; downsizing may require a migration. Keep a verified backup and agree the steps before any destructive change.
+Backups & network
+Are backups included? + Do not assume automatic backups are included with a standard VPS. Keep your own copies, or agree a backup service with us. The backup schedule, retention, storage and restore support must be confirmed separately.
+Can you restore a deleted file or failed app? + A restore depends on having a usable backup. Contact us promptly and avoid changes that could overwrite recoverable data. If you have an agreed backup service, we check its available restore points and scope; recovery is not guaranteed without a verified backup.
+Is the 10 Gbps network dedicated to my VPS? + No. 10 Gbps describes the shared facility network, not reserved throughput for each VPS. Actual transfer speed depends on shared use, your workload, the destination and the route between you.
+Are there bandwidth limits or traffic restrictions? + The configurator does not promise unlimited traffic or a dedicated transfer rate. Tell us about sustained high traffic, unusual port requirements or network-heavy workloads before ordering so we can confirm suitability and any applicable limits or charges.
+Who helps if the VPS is unreachable? + Contact the team with your order reference, when it started and the error you see. We check the hosting side and help identify the next step. App debugging and customer firewall changes may need separate support. Do not include passwords or private keys in the first message.
+Billing & cancellation
+How do monthly, yearly and two-year payments work? + Monthly pays for one month at a time. Yearly and two-year terms are paid upfront and may lower the monthly equivalent. Review the full amount due and billing interval before paying. The interval also applies at renewal.
+Are local prices estimates, and is tax included? + The VPS service prices are before applicable tax. Checkout confirms tax using your billing details. Customers with a billing address in Vietnam, Indonesia or Pakistan pay the fixed VND, IDR or PKR price shown. Checkout also supports USD, SGD and INR. Other displayed currency amounts are estimates. The page identifies the payment currency before you continue. OpenClaw prices also exclude applicable tax.
+Will my renewal price change? + There is no introductory renewal increase. Platform-wide changes may apply at a later renewal; we notify you before the changed rate applies. Changes to your resources, extras or billing term are confirmed separately.
+How do I cancel renewal? + Contact us before your next renewal with your order reference and ask to cancel renewal. Your service continues until the end of the paid term unless you agree otherwise. Save the data you need before the service ends. See our cancellation terms .
+Can I get a refund, and what happens to my data when service ends? + Unused time on a prepaid term is generally not refundable, except where required by law, a charge is incorrect or we cannot provide the service. Data may remain recoverable for up to 90 days after service ends, then workspace copies and backups are deleted within that period. Request earlier deletion if needed; billing records have separate retention rules. See the refund and data terms .
+No matching answers. Try another word or ask our team .
+1 Choose your configuration
+Set your resources, operating system and billing term. Review the complete server price before you continue.
+2 Complete your order
+Enter your contact and billing details, then review the final amount, including applicable tax, before paying through Stripe.
+3 Receive your access details
+We prepare your VPS and email the login details and first steps when it is ready. Paul is available through your order page if you need help.
+Talk to Paul about your VPS.
+Tell him what you’re hosting and the help you need. He’ll help you choose the right setup.
+WhatsApp Paul
+Related guides

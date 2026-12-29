@@ -261,5 +261,44 @@
    "overage_s": "verified",
    "overage_n": "Unmetered bandwidth, no overage"
   }
+ },
+ {
+  "id": "yinnet",
+  "name": "YINNET",
+  "source": "https://www.yin-net.com/index.php?language=english&rp=/store/deisp",
+  "checked": "2026-12-28",
+  "fees": {
+   "ipv4": 0,
+   "ipv4_s": "verified",
+   "ipv4_n": "One IPv4 included in every YINNET plan listed; Singapore and Taiwan plans also include IPv6.",
+   "ipv4_src": "https://www.yin-net.com/index.php?language=english&rp=/store/deisp",
+   "backup_pct": null,
+   "backup_s": "unverified",
+   "backup_n": "Backup inclusion and pricing not stated on the pricing pages.",
+   "overage": null,
+   "overage_s": "unverified",
+   "overage_n": "No overage rate published on the pricing pages. YINNET terms say that when traffic exceeds the allowance, service may be throttled or suspended, or additional traffic may be purchased.",
+   "overage_src": "https://www.yin-net.com/index.php?language=english&rp=/knowledgebase/1/Terms-of-Service.html"
+  }
+ },
+ {
+  "id": "fuerza",
+  "name": "FUERZA",
+  "source": "https://www.fuerza.cloud/vps/offers/",
+  "checked": "2026-12-28",
+  "fees": {
+   "ipv4": 0,
+   "ipv4_s": "verified",
+   "ipv4_n": "One dedicated public IPv4 and one public IPv6 included; additional dedicated IPv4 is US$1.50 each per month (up to 5 additional addresses on the /vps/ configurator).",
+   "ipv4_src": "https://www.fuerza.cloud/vps/",
+   "backup_pct": null,
+   "backup_s": "unverified",
+   "backup_n": "Do not assume automatic backups are included with a standard VPS; a backup service must be agreed separately and no backup price is published.",
+   "backup_src": "https://www.fuerza.cloud/vps/",
+   "overage": null,
+   "overage_s": "unverified",
+   "overage_n": "Short Stack and Double Stack include 1 TB/month of combined inbound and outbound traffic; each additional 1 TB block costs S$25 and is added automatically to the following month\u2019s invoice (FUERZA terms, read 2026-12-28). No USD rate is recorded, so totals above that allowance are not calculated. Allowances and overage for the larger plans are not published.",
+   "overage_src": "https://www.fuerza.cloud/terms/"
+  }
  }
 ]

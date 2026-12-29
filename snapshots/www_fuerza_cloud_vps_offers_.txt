@@ -1,0 +1,63 @@
+FUERZA VPS Offers · Singapore
+A small VPS for
+your next build.
+Host a WordPress site or run n8n on a Singapore VPS. Short Stack includes 2 vCPU, 4 GB RAM, 80 GB SSD and a dedicated public IPv4 address.
+See plans
+Use cases
+US$5.99 /month
+Billed monthly, before applicable tax.
+Processor 2 vCPU
+Memory 4 GB RAM
+Storage 80 GB SSD
+What can you run on Short Stack?
+Tools for small sites, apps, databases and automations.
+WordPress
+Docker
+Node.js
+PostgreSQL
+Python
+PHP
+MariaDB
+Nextcloud
+Gitea
+Grafana
+Prometheus
+.NET
+Activepieces
+Compare Singapore VPS plans
+For small builds
+Short Stack
+Personal sites, small apps and test environments.
+2 vCPU
+4 GB RAM
+80 GB SSD
+Get Short Stack
+For busier builds
+Double Stack
+More room for traffic, databases and multiple services.
+US$11.99 /month
+4 vCPU
+8 GB RAM
+160 GB SSD
+Get Double Stack
+Common questions
+Can I run WordPress and n8n together on a 4 GB VPS?
+Start with Short Stack (4 GB) for one cached WordPress site and a few light n8n workflows that rarely overlap. Consider Double Stack (8 GB) if WooCommerce checkout slows down when workflows run, or if several jobs process large files at once. Our WordPress and n8n sizing guide shows how to test both on your workload.
+Can I run an app and its database on the same VPS?
+One lightweight app and a small PostgreSQL or MySQL database can share Short Stack. The operating system, app and database all use the same 4 GB of RAM. Leave headroom for queries and background jobs when setting Docker memory limits.
+Can I run n8n or an AI agent?
+A few scheduled n8n workflows or a lightweight agent that calls a hosted AI model can fit. Browser automation, large files and simultaneous jobs need more resources. Your AI provider bills model usage separately. For help setting up an agent, see AI Computers .
+How much of the 80 GB SSD can I use?
+80 GB is the total disk size. Linux, logs and any container images you install use some of that space. Leave room for system updates and for your database to grow.
+Will I get a public IP for my domain?
+Short Stack includes one dedicated public IPv4 address and one public IPv6 address. Your VPS handover includes the IP addresses you can use for DNS and remote access.
+Who handles updates and backups?
+Short Stack is self-managed. FUERZA runs the hosting infrastructure. You update Linux and your apps, manage the firewall and keep backups of your files and databases outside the VPS.
+Can I move to Double Stack without downtime?
+Check with us before planning the move. Ask whether we can resize your VPS in place, whether the IP address will change, and how long your app might be offline. If you already need several busy services on one server, start with Double Stack.
+What does US$5.99 a month cover?
+The monthly price of US$5.99 covers 2 vCPU, 4 GB of RAM, 80 GB of SSD storage and public IPv4 and IPv6, before applicable tax.
+Talk to Paul about your VPS.
+Tell him what you’re hosting and he’ll help you choose a size.
+WhatsApp Paul
+Related guides
