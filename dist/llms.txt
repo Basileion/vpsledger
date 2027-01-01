@@ -1,6 +1,6 @@
 # VPSLedger
 
-> True monthly VPS cost (base + IPv4 + backups + overage), 96 plans, 72 verified, 17 providers, checked 2026-12-29.
+> True monthly VPS cost (base + IPv4 + backups + overage), 96 plans, 72 verified, 17 providers, checked 2027-01-01.
 
 ## Methodology
 Prices come only from each provider's own pricing page or official public API. Verified rows were hand-checked on the date shown. We never invent a price. EUR→USD uses ECB reference 1.1188 (2026-10-26). Details: https://vpsledger.pages.dev/methodology
@@ -59,7 +59,7 @@ Prices come only from each provider's own pricing page or official public API. V
 - Linode / Akamai Nanode 1 GB: $5.00/mo (https://api.linode.com/v4/linode/types, 2026-11-07)
 - AWS Lightsail Linux 0.5 GB: $5.00/mo (https://aws.amazon.com/lightsail/pricing/, 2026-11-07)
 - OVHcloud VPS-1: $5.35/mo (https://api.us.ovhcloud.com/v1/order/catalog/public/vps?ovhSubsidiary=US, 2026-10-31)
-- FUERZA Short Stack: $5.99/mo (https://www.fuerza.cloud/vps/offers/, 2026-12-29)
+- FUERZA Short Stack: $5.99/mo (https://www.fuerza.cloud/vps/offers/, 2027-01-01)
 - DigitalOcean Basic 1 GB: $6.00/mo (https://www.digitalocean.com/pricing/droplets, 2026-11-07)
 - UpCloud Premium 1 GB: $6.00/mo (https://upcloud.com/global/pricing/, 2026-10-31)
 - IONOS VPS S+: $6.00/mo (https://www.ionos.com/servers/vps, 2026-11-28)
