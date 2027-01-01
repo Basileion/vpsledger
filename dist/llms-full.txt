@@ -1,6 +1,6 @@
 # VPSLedger — full ledger
 
-96 plans, 72 verified, 17 providers. Checked through 2026-12-29. FX: 1.1188 USD/EUR on 2026-10-26.
+96 plans, 72 verified, 17 providers. Checked through 2027-01-01. FX: 1.1188 USD/EUR on 2026-10-26.
 
 ## Providers
 ### DigitalOcean
@@ -1109,61 +1109,61 @@
 
 ### FUERZA Short Stack
 - id: fuerza-short-stack
-- specs: 2 vCPU / 4 GB / 80 GB disk / 1 TB
+- specs: 2 vCPU / 4 GB / 60 GB disk / 1 TB
 - price_mo: 5.99 USD
 - promo_mo: none
 - status: verified
-- availability: in_stock (checked 2026-12-29)
+- availability: in_stock (checked 2027-01-01)
 - region: Singapore
-- source: https://www.fuerza.cloud/vps/offers/ (2026-12-29)
-- notes: Singapore. Monthly price $5.99 USD before tax. Price source: https://www.fuerza.cloud/vps/offers/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the following month’s invoice (https://www.fuerza.cloud/terms/, read 2026-12-28). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29).
+- source: https://www.fuerza.cloud/vps/offers/ (2027-01-01)
+- notes: Singapore. Monthly price $5.99 USD before tax. Price source: https://www.fuerza.cloud/vps/offers/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the following month’s invoice (https://www.fuerza.cloud/terms/, read 2026-12-28). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). Standard SSD size and availability confirmed by the FUERZA official catalog feed (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2027-01-01).
 
 ### FUERZA Double Stack
 - id: fuerza-double-stack
-- specs: 4 vCPU / 8 GB / 160 GB disk / 1 TB
+- specs: 4 vCPU / 8 GB / 120 GB disk / 1 TB
 - price_mo: 11.99 USD
 - promo_mo: none
 - status: verified
-- availability: in_stock (checked 2026-12-29)
+- availability: in_stock (checked 2027-01-01)
 - region: Singapore
-- source: https://www.fuerza.cloud/vps/offers/ (2026-12-29)
-- notes: Singapore. Monthly price $11.99 USD before tax. Price source: https://www.fuerza.cloud/vps/offers/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the following month’s invoice (https://www.fuerza.cloud/terms/, read 2026-12-28). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29).
+- source: https://www.fuerza.cloud/vps/offers/ (2027-01-01)
+- notes: Singapore. Monthly price $11.99 USD before tax. Price source: https://www.fuerza.cloud/vps/offers/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the following month’s invoice (https://www.fuerza.cloud/terms/, read 2026-12-28). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). Standard SSD size and availability confirmed by the FUERZA official catalog feed (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2027-01-01).
 
 ### FUERZA 8 vCPU / 16 GB
 - id: fuerza-8-vcpu-16-gb
-- specs: 8 vCPU / 16 GB / 320 GB disk / 1 TB
+- specs: 8 vCPU / 16 GB / 240 GB disk / 1 TB
 - price_mo: 23.99 USD
 - promo_mo: none
 - status: verified
-- availability: unavailable (checked 2026-12-29)
+- availability: in_stock (checked 2027-01-01)
 - region: Singapore
-- source: https://www.fuerza.cloud/vps/ (2026-12-29)
-- notes: Singapore. Monthly price $23.99 USD before tax. Price source: https://www.fuerza.cloud/vps/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the next invoice (FUERZA official catalog feed https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). Out of stock according to FUERZA official catalog feed (2026-12-29).
+- source: https://www.fuerza.cloud/vps/ (2027-01-01)
+- notes: Singapore. Monthly price $23.99 USD before tax. Price source: https://www.fuerza.cloud/vps/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the next invoice (FUERZA official catalog feed https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). Standard SSD size and availability confirmed by the FUERZA official catalog feed (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2027-01-01).
 
 ### FUERZA 12 vCPU / 24 GB
 - id: fuerza-12-vcpu-24-gb
-- specs: 12 vCPU / 24 GB / 480 GB disk / 1 TB
+- specs: 12 vCPU / 24 GB / 360 GB disk / 1 TB
 - price_mo: 35.99 USD
 - promo_mo: none
 - status: verified
-- availability: unavailable (checked 2026-12-29)
+- availability: in_stock (checked 2027-01-01)
 - region: Singapore
-- source: https://www.fuerza.cloud/vps/ (2026-12-29)
-- notes: Singapore. Monthly price $35.99 USD before tax. Price source: https://www.fuerza.cloud/vps/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the next invoice (FUERZA official catalog feed https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). Out of stock according to FUERZA official catalog feed (2026-12-29).
+- source: https://www.fuerza.cloud/vps/ (2027-01-01)
+- notes: Singapore. Monthly price $35.99 USD before tax. Price source: https://www.fuerza.cloud/vps/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the next invoice (FUERZA official catalog feed https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). Standard SSD size and availability confirmed by the FUERZA official catalog feed (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2027-01-01).
 
 ### FUERZA 16 vCPU / 32 GB
 - id: fuerza-16-vcpu-32-gb
-- specs: 16 vCPU / 32 GB / 640 GB disk / 1 TB
+- specs: 16 vCPU / 32 GB / 480 GB disk / 1 TB
 - price_mo: 47.99 USD
 - promo_mo: none
 - status: verified
-- availability: unavailable (checked 2026-12-29)
+- availability: in_stock (checked 2027-01-01)
 - region: Singapore
-- source: https://www.fuerza.cloud/vps/ (2026-12-29)
-- notes: Singapore. Monthly price $47.99 USD before tax. Price source: https://www.fuerza.cloud/vps/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the next invoice (FUERZA official catalog feed https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). Out of stock according to FUERZA official catalog feed (2026-12-29).
+- source: https://www.fuerza.cloud/vps/ (2027-01-01)
+- notes: Singapore. Monthly price $47.99 USD before tax. Price source: https://www.fuerza.cloud/vps/ (checked 2026-12-29). Includes one dedicated public IPv4 and one public IPv6. 1 TB/month combined inbound and outbound traffic; S$25 per additional 1 TB block, added automatically to the next invoice (FUERZA official catalog feed https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). FUERZA states a guaranteed 200 Mbps connection (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2026-12-29). Standard SSD size and availability confirmed by the FUERZA official catalog feed (https://www.fuerza.cloud/vps/catalog/hosting.json, read 2027-01-01).
 
 ## Data study: VPS price per GB RAM / per vCPU
-Across 72 verified VPS plans from 15 providers (checked through 2026-12-29), list price per GB of RAM ranges from $1.21/GB/mo (OVHcloud VPS-3) to $70.00/GB/mo (YINNET Malaysia VPS 1) — 57.9× apart; the median is $6.00/GB. Hetzner CX23 and Hetzner CX33 and FUERZA 8 vCPU / 16 GB and FUERZA 12 vCPU / 24 GB and FUERZA 16 vCPU / 32 GB would rank lower per GB but are sold out as of 2026-11-07, so they are left out of these figures. Per vCPU, OVHcloud VPS-3 is cheapest at $2.42/vCPU/mo vs a $7.00 median. Intro prices hide renewal jumps of up to +175% (DreamHost Stack 4).
+Across 72 verified VPS plans from 15 providers (checked through 2027-01-01), list price per GB of RAM ranges from $1.21/GB/mo (OVHcloud VPS-3) to $70.00/GB/mo (YINNET Malaysia VPS 1) — 57.9× apart; the median is $6.00/GB. Hetzner CX23 and Hetzner CX33 would rank lower per GB but are sold out as of 2026-11-07, so they are left out of these figures. Per vCPU, OVHcloud VPS-3 is cheapest at $2.42/vCPU/mo vs a $7.00 median. Intro prices hide renewal jumps of up to +175% (DreamHost Stack 4).
 - Page: https://vpsledger.pages.dev/study/vps-price-per-gb-ram
 - CSV: https://vpsledger.pages.dev/api/study-vps-price-per-gb.csv
 
